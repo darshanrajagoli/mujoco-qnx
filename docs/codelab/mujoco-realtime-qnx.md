@@ -3,10 +3,10 @@ title: Run MuJoCo Robot Physics in a Real-Time Loop on QNX 8.0
 summary: Cross-compile the MuJoCo physics engine for QNX 8.0, prove it with the upstream test suite, and drive a walking robot from a 500 Hz timer pulse with a neural-network brain in a separate process talking over QNX message passing.
 categories: Robotics, AI & ML
 tags: intermediate
-platforms: QEMU, x86_64, aarch64le
-published: 2026-12-15
+platforms: QEMU
+published: 2026-12-12
 featured: false
-status: draft
+status: published
 authors: Darshan Rajagoli
 feedback_link: https://github.com/qnx/codelabs/issues
 
@@ -15,7 +15,7 @@ feedback_link: https://github.com/qnx/codelabs/issues
 ## Overview
 Duration: 3:00
 
-[MuJoCo](https://github.com/google-deepmind/mujoco) is the physics engine behind much of today's robot-learning research. Policies are trained in it, then deployed to real robots. Those robots usually run a real-time OS, but MuJoCo has never been built for one.
+[MuJoCo](https://github.com/google-deepmind/mujoco) is the physics engine behind much of today's robot-learning research. Policies are trained in it, then deployed to real robots. Those robots usually run a real-time OS, but as far as we know MuJoCo had never been built for one.
 
 In this codelab you will:
 
