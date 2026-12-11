@@ -159,6 +159,8 @@ make -C build-files/ports/mujoco/nto-aarch64-le install -j$(nproc)
 | `-lregex` | googletest's POSIX regex lives in `libregex` on QNX |
 | `PRE_TEST` gtest discovery | cross-built tests can't run on the build host |
 
+Upstream: the port is proposed to QNX's port collection in [qnx-ports/build-files#376](https://github.com/qnx-ports/build-files/pull/376), and the codelab in [qnx/codelabs#128](https://github.com/qnx/codelabs/pull/128).
+
 Source changes ([`qnx-port.patch`](ports/mujoco/qnx-port.patch)): `localtime_r` and `<sys/link.h>` guards, plus the strtod fix above.
 
 ## Run the tests on QNX
