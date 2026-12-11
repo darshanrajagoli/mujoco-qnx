@@ -1,0 +1,58 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 18 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 6 tests from MujocoTest
+[ RUN      ] MujocoTest.EmptyPluginDisallowed
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] MujocoTest.EmptyPluginDisallowed (8 ms)
+[ RUN      ] MujocoTest.FirstPartyPlugins
+[       OK ] MujocoTest.FirstPartyPlugins (0 ms)
+[ RUN      ] MujocoTest.LoadAllPluginLibrariesSkipsUnloadableLibrary
+[       OK ] MujocoTest.LoadAllPluginLibrariesSkipsUnloadableLibrary (16 ms)
+[ RUN      ] MujocoTest.LoadPluginLibraryErrorNamesLibrary
+[       OK ] MujocoTest.LoadPluginLibraryErrorNamesLibrary (2 ms)
+[ RUN      ] MujocoTest.FindDecoderNullContentTypeCrash
+[       OK ] MujocoTest.FindDecoderNullContentTypeCrash (0 ms)
+[ RUN      ] MujocoTest.LoadAllPluginLibrariesUtf8Path
+[       OK ] MujocoTest.LoadAllPluginLibrariesUtf8Path (3 ms)
+[----------] 6 tests from MujocoTest (31 ms total)
+
+[----------] 12 tests from EnginePluginTest
+[ RUN      ] EnginePluginTest.NoAttributePlugin
+[       OK ] EnginePluginTest.NoAttributePlugin (30 ms)
+[ RUN      ] EnginePluginTest.MultiplePluginTableBlocks
+[       OK ] EnginePluginTest.MultiplePluginTableBlocks (0 ms)
+[ RUN      ] EnginePluginTest.RegisterIdenticalPlugin
+[       OK ] EnginePluginTest.RegisterIdenticalPlugin (0 ms)
+[ RUN      ] EnginePluginTest.SaveXml
+[       OK ] EnginePluginTest.SaveXml (68 ms)
+[ RUN      ] EnginePluginTest.ValidatePluginState
+[       OK ] EnginePluginTest.ValidatePluginState (37 ms)
+[ RUN      ] EnginePluginTest.SensorPlugin
+[       OK ] EnginePluginTest.SensorPlugin (50 ms)
+[ RUN      ] EnginePluginTest.ActuatorPlugin
+[       OK ] EnginePluginTest.ActuatorPlugin (47 ms)
+[ RUN      ] EnginePluginTest.FilteredActuatorPlugin
+[       OK ] EnginePluginTest.FilteredActuatorPlugin (45 ms)
+[ RUN      ] EnginePluginTest.RecompileAttachByReference
+[       OK ] EnginePluginTest.RecompileAttachByReference (256 ms)
+[ RUN      ] EnginePluginTest.ArchiveProviderRegistration
+[       OK ] EnginePluginTest.ArchiveProviderRegistration (0 ms)
+[ RUN      ] EnginePluginTest.ResetDataStatelessPluginNullMemcpy
+[       OK ] EnginePluginTest.ResetDataStatelessPluginNullMemcpy (1035 ms)
+[ RUN      ] EnginePluginTest.RegisterPluginDifferentAttributes
+[       OK ] EnginePluginTest.RegisterPluginDifferentAttributes (0 ms)
+[----------] 12 tests from EnginePluginTest (1574 ms total)
+
+[----------] Global test environment tear-down
+[==========] 18 tests from 2 test suites ran. (1606 ms total)
+[  PASSED  ] 18 tests.

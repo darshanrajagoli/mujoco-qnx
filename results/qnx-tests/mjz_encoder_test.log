@@ -1,0 +1,898 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 396 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 24 tests from MjzEncoderTest
+[ RUN      ] MjzEncoderTest.EncoderIsRegistered
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] MjzEncoderTest.EncoderIsRegistered (8 ms)
+[ RUN      ] MjzEncoderTest.EncodeReturnsPositiveByteCount
+[       OK ] MjzEncoderTest.EncodeReturnsPositiveByteCount (37 ms)
+[ RUN      ] MjzEncoderTest.RootFileInArchiveIsNamedModelXml
+[       OK ] MjzEncoderTest.RootFileInArchiveIsNamedModelXml (35 ms)
+[ RUN      ] MjzEncoderTest.ArchiveEntryNamesUseForwardSlashes
+[       OK ] MjzEncoderTest.ArchiveEntryNamesUseForwardSlashes (70 ms)
+[ RUN      ] MjzEncoderTest.RoundTrip
+[       OK ] MjzEncoderTest.RoundTrip (116 ms)
+[ RUN      ] MjzEncoderTest.RoundTripFromXmlString
+[       OK ] MjzEncoderTest.RoundTripFromXmlString (59 ms)
+[ RUN      ] MjzEncoderTest.RoundTripPreservesModelCounts
+[       OK ] MjzEncoderTest.RoundTripPreservesModelCounts (63 ms)
+[ RUN      ] MjzEncoderTest.RoundTripWithMeshFromVfs
+[       OK ] MjzEncoderTest.RoundTripWithMeshFromVfs (65 ms)
+[ RUN      ] MjzEncoderTest.RoundTripWithMeshFromDisk
+[       OK ] MjzEncoderTest.RoundTripWithMeshFromDisk (67 ms)
+[ RUN      ] MjzEncoderTest.RoundTripWithMeshInSubdirectory
+[       OK ] MjzEncoderTest.RoundTripWithMeshInSubdirectory (63 ms)
+[ RUN      ] MjzEncoderTest.RoundTripWithMeshdir
+[       OK ] MjzEncoderTest.RoundTripWithMeshdir (71 ms)
+[ RUN      ] MjzEncoderTest.RoundTripRewrittenFilesUnderMeshdir
+[       OK ] MjzEncoderTest.RoundTripRewrittenFilesUnderMeshdir (86 ms)
+[ RUN      ] MjzEncoderTest.RoundTripWithInclude
+[       OK ] MjzEncoderTest.RoundTripWithInclude (73 ms)
+[ RUN      ] MjzEncoderTest.RoundTripTransitiveInclude
+[       OK ] MjzEncoderTest.RoundTripTransitiveInclude (85 ms)
+[ RUN      ] MjzEncoderTest.RoundTripMixedDiskAndVfs
+[       OK ] MjzEncoderTest.RoundTripMixedDiskAndVfs (98 ms)
+[ RUN      ] MjzEncoderTest.AttachedSpecsWithCollidingAssetNames
+[       OK ] MjzEncoderTest.AttachedSpecsWithCollidingAssetNames (78 ms)
+[ RUN      ] MjzEncoderTest.RoundTripStripsUriPrefix
+[       OK ] MjzEncoderTest.RoundTripStripsUriPrefix (73 ms)
+[ RUN      ] MjzEncoderTest.RoundTripStripsUriWithSpecialChars
+[       OK ] MjzEncoderTest.RoundTripStripsUriWithSpecialChars (65 ms)
+[ RUN      ] MjzEncoderTest.RoundTripWithMeshdirOutsideArchive
+[       OK ] MjzEncoderTest.RoundTripWithMeshdirOutsideArchive (220 ms)
+[ RUN      ] MjzEncoderTest.RoundTripWithRepeatedSeparators
+[       OK ] MjzEncoderTest.RoundTripWithRepeatedSeparators (306 ms)
+[ RUN      ] MjzEncoderTest.DuplicateFileReferencesRewrite
+[       OK ] MjzEncoderTest.DuplicateFileReferencesRewrite (72 ms)
+[ RUN      ] MjzEncoderTest.CubefileUriRewrite
+[       OK ] MjzEncoderTest.CubefileUriRewrite (71 ms)
+[ RUN      ] MjzEncoderTest.RoundTripStrippathTrue
+[       OK ] MjzEncoderTest.RoundTripStrippathTrue (150 ms)
+[ RUN      ] MjzEncoderTest.RoundTripStrippathCollidingSubdirAssets
+[       OK ] MjzEncoderTest.RoundTripStrippathCollidingSubdirAssets (173 ms)
+[----------] 24 tests from MjzEncoderTest (2218 ms total)
+
+[----------] 372 tests from MjzEncoderParameterizedTests/MjzEncoderParameterizedTest
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__benchmark_testdata_humanoid_body_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__benchmark_testdata_humanoid_body_xml (234 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__benchmark_testdata_humanoid_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__benchmark_testdata_humanoid_xml (114 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__benchmark_testdata_boxpile_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__benchmark_testdata_boxpile_xml (98 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__benchmark_testdata_flag_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__benchmark_testdata_flag_xml (1934 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__benchmark_testdata_inertia_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__benchmark_testdata_inertia_xml (159 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__benchmark_testdata_2humanoid100_xml
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2031dbe740 "Attach conflict when attaching 'Humanoid' to '2 Humanoids and 100 objects', policy is 'warning'\nzfar: parent has 50 (default), child has 30, keeping parent value")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2031dbe740 "Attach conflict when attaching 'Humanoid' to '2 Humanoids and 100 objects', policy is 'warning'\nzfar: parent has 50 (default), child has 30, keeping parent value")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__benchmark_testdata_2humanoid100_xml (864 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__benchmark_testdata_cache_hits_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__benchmark_testdata_cache_hits_xml (4402 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__benchmark_testdata_humanoid200_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__benchmark_testdata_humanoid200_xml (4838 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__benchmark_testdata_2humanoid100_chol_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__benchmark_testdata_2humanoid100_chol_xml (672 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__plugin_sensor_testdata_touch_grid_test_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__plugin_sensor_testdata_touch_grid_test_xml (36 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__testdata_tendon_wrap_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__testdata_tendon_wrap_xml (26 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__testdata_flex_ipc_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__testdata_flex_ipc_xml (46 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__testdata_model_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__testdata_model_xml (474 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__testdata_delay_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__testdata_delay_xml (39 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__testdata_hammock_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__testdata_hammock_xml (218 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__testdata_catenary_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__testdata_catenary_xml (30 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__testdata_frustum_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__testdata_frustum_xml (46 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__testdata_flex_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__testdata_flex_xml (58 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_shapes_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_shapes_xml (691 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_texture_mapping_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_texture_mapping_xml (278 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_reflect_pbr_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_reflect_pbr_xml (51 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_pbr_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_pbr_xml (55 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_reflection_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_reflection_xml (50 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_colorspace_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_colorspace_xml (53 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_reflect_cube_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_reflect_cube_xml (51 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_infinite_plane_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_infinite_plane_xml (57 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_reflect_phong_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_reflect_phong_xml (49 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_lighting_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_lighting_xml (69 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_option_offset_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_option_offset_xml (65 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_emissive_bloom_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_emissive_bloom_xml (52 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_shadows_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__render_testdata_shadows_xml (47 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_rotations_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_rotations_xml (33 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_box_boxbox_bad0_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_box_boxbox_bad0_xml (42 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_box_boxbox_bad1_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_box_boxbox_bad1_xml (39 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_box_boxbox_duplicate_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_box_boxbox_duplicate_xml (35 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_box_boxbox_deep_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_box_boxbox_deep_xml (36 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_select_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_select_xml (46 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_vis_interact_boxes_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_vis_interact_boxes_xml (39 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_solver_humanoid_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_solver_humanoid_xml (64 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_solver_model_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_solver_model_xml (471 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_skingroup_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_skingroup_xml (52 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_activation_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_activation_xml (41 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_tendon_dampratio_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_tendon_dampratio_xml (29 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_refsite_free_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_refsite_free_xml (15 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_dampratio_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_dampratio_xml (28 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_damper_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_damper_xml (28 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_actuator_group_disable_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_actuator_group_disable_xml (56 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_sites_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_sites_xml (26 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_tendon_force_clamp_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_tendon_force_clamp_xml (24 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_refsite_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_refsite_xml (24 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_orientation_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_orientation_xml (49 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_actearly_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_actearly_xml (26 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_joint_force_clamp_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_actuation_joint_force_clamp_xml (26 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_vis_visualize_mocap_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_vis_visualize_mocap_xml (29 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_vis_visualize_frustum_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_vis_visualize_frustum_xml (56 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_vis_visualize_orthographic_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_vis_visualize_orthographic_xml (46 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_spin_recoil_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_spin_recoil_xml (70 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_primitive_spheres_cylinders_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_primitive_spheres_cylinders_xml (175 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_primitive_sphere_cylinder_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_primitive_sphere_cylinder_xml (30 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_island_tendon_wrap_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_island_tendon_wrap_xml (24 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_island_abacus_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_island_abacus_xml (27 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_island_island_efc_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_island_island_efc_xml (32 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_island_humanoid_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_island_humanoid_xml (77 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_island_2humanoid100_xml
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2031dbe740 "Attach conflict when attaching 'Humanoid' to '2 Humanoids and 100 objects', policy is 'warning'\nzfar: parent has 50 (default), child has 30, keeping parent value")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2031dbe740 "Attach conflict when attaching 'Humanoid' to '2 Humanoids and 100 objects', policy is 'warning'\nzfar: parent has 50 (default), child has 30, keeping parent value")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_island_2humanoid100_xml (817 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_passive_poly_stiffness_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_passive_poly_stiffness_xml (59 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collisions_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collisions_xml (33 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_inertia_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_inertia_xml (28 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_catenary_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_catenary_xml (31 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_armature_equivalence_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_armature_equivalence_xml (29 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_equality_site_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_equality_site_xml (30 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_equality_site_body_compare_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_equality_site_body_compare_xml (40 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_rfcamera_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_rfcamera_xml (66 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_contact_net_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_contact_net_xml (30 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_fromto_capsule_ellipsoid_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_fromto_capsule_ellipsoid_xml (161 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_contact_subtree_xml
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2031dbe740 "Attach conflict when attaching 'Humanoid' to 'contact subtree', policy is 'warning'\ntimestep: parent has 0.002 (default), child has 0.005, keeping parent value\nzfar: parent has 50 (default), child has 30, keeping parent value")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2031dbe740 "Attach conflict when attaching 'Humanoid' to 'contact subtree', policy is 'warning'\ntimestep: parent has 0.002 (default), child has 0.005, keeping parent value\nzfar: parent has 50 (default), child has 30, keeping parent value")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_contact_subtree_xml (118 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_humanoid_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_humanoid_xml (65 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_insidesite_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_insidesite_xml (25 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_contact_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_contact_xml (26 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_fromto_convex_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_fromto_convex_xml (43 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_contact_subtree_partial_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_contact_subtree_partial_xml (32 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_fromto_primitive_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_fromto_primitive_xml (37 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_fromto_body_body_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_fromto_body_body_xml (44 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_contact_sorted_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_contact_sorted_xml (26 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_camprojection_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sensor_camprojection_xml (28 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_tendon_springlength_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_tendon_springlength_xml (27 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_frame_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_frame_xml (28 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_weld_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_weld_xml (32 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_joint_limited_bilateral_margin_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_joint_limited_bilateral_margin_xml (29 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_dofless_tendon_limited_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_dofless_tendon_limited_xml (30 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_dofless_tendon_limitedmargin_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_dofless_tendon_limitedmargin_xml (31 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_jdotv_connect_2d_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_jdotv_connect_2d_xml (36 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_dofless_weld_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_dofless_weld_xml (32 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_dofless_tendon_frictional_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_dofless_tendon_frictional_xml (28 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_jdotv_weld_3d_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_jdotv_weld_3d_xml (27 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_jdotv_connect_3d_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_jdotv_connect_3d_xml (27 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_tendon_limited_bilateral_margin_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_tendon_limited_bilateral_margin_xml (26 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_surfacevel_turntable_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_surfacevel_turntable_xml (42 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_surfacevel_conveyor_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_surfacevel_conveyor_xml (44 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_dofless_contact_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_dofless_contact_xml (29 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_soft_weld_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_constraint_soft_weld_xml (29 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_dice_boxmesh_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_dice_boxmesh_xml (246 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_cylinder_box_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_cylinder_box_xml (30 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_box_boxmesh_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_box_boxmesh_xml (30 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_stacked_boxes_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_stacked_boxes_xml (425 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_capsule_mesh_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_capsule_mesh_xml (36 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_long_box_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_long_box_xml (26 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_frameless_contact_hfield_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_frameless_contact_hfield_xml (29 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_100spheremesh_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_100spheremesh_xml (361 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_dice_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_dice_xml (274 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_conemesh_box_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_conemesh_box_xml (178 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_edge_edge_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_edge_edge_xml (195 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_frameless_contact_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_frameless_contact_xml (34 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_multiple_objects_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_convex_multiple_objects_xml (102 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_mesh_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_mesh_xml (129 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_ray_swing_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_ray_swing_xml (41 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_sdf_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_sdf_xml (1553 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_stanford_bunny_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_stanford_bunny_xml (144 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_capsule_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_capsule_xml (43 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_box_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_box_xml (49 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_plane_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_plane_xml (48 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_cylinder_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_cylinder_xml (49 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_ellipsoid_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_ellipsoid_xml (48 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_flex_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_flex_xml (74 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_hfield_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_hfield_xml (50 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_sphere_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ray_sphere_xml (47 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_flex_setconst_xml
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2031dbf120 "flex 'elastic' is not rigid and has no equality constraints or passive forces\nElement name 'elastic', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2031dbf120 "flex 'inelastic' is not rigid and has no equality constraints or passive forces\nElement name 'inelastic', id 2")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2031dbf120 "flex 'elastic' is not rigid and has no equality constraints or passive forces\nElement name 'elastic', id 1, line 165")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2031dbf120 "flex 'inelastic' is not rigid and has no equality constraints or passive forces\nElement name 'inelastic', id 2, line 168")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_flex_setconst_xml (52 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_tendon2_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_tendon2_xml (44 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_flex_mocap_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_flex_mocap_xml (41 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_flex_edge_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_flex_edge_xml (42 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_scene_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_scene_xml (181 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_mocap_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_mocap_xml (38 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_init_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_init_xml (69 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_flex_static_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_flex_static_xml (64 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_tendon_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_tendon_xml (43 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_flex_nocnstr_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_flex_nocnstr_xml (40 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_hollow_vs_solid_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_hollow_vs_solid_xml (248 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_contact_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_contact_xml (47 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_sensor_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_sensor_xml (52 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_equality_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_equality_xml (51 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_static_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_static_xml (47 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_contactpair_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_contactpair_xml (46 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_flex_state_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_flex_state_xml (43 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_flex_contact_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_flex_contact_xml (61 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_init_island_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_init_island_xml (50 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_smooth_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_sleep_smooth_xml (50 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_driver_midphase_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_driver_midphase_xml (250 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_driver_planks_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_driver_planks_xml (214 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_driver_humanoid_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_collision_driver_humanoid_xml (90 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ellipsoidinertia_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_ellipsoidinertia_xml (50 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_connect_force_free_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_connect_force_free_xml (48 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_connect_multiple_constraints_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_connect_multiple_constraints_xml (51 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_connect_force_slide_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_connect_force_slide_xml (54 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_connect_torque_free_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_connect_torque_free_xml (49 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_connect_force_slide_rotated_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_connect_force_slide_rotated_xml (49 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_tendon_pulley_free_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_tendon_pulley_free_xml (52 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_tendon_wrap_free_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_tendon_wrap_free_xml (55 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_tendon_actuator_free_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_tendon_actuator_free_xml (54 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_tendon_limit_free_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_tendon_limit_free_xml (56 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_tendon_frictionloss_free_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_tendon_frictionloss_free_xml (53 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_tendon_fixed_slide_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_tendon_fixed_slide_xml (56 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_tendon_equality_free_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_tendon_equality_free_xml (44 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_tendon_spring_free_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_tendon_spring_free_xml (53 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_tfratio0_multiple_constraints_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_tfratio0_multiple_constraints_xml (49 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_force_torque_free_rotated_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_force_torque_free_rotated_xml (52 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_tfratio0_force_slide_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_tfratio0_force_slide_xml (40 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_force_free_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_force_free_xml (42 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_tfratio0_force_slide_rotated_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_tfratio0_force_slide_rotated_xml (40 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_tfratio0_force_free_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_tfratio0_force_free_xml (44 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_force_free_rotated_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_force_free_rotated_xml (46 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_tfratio0_torque_free_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_tfratio0_torque_free_xml (42 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_force_torque_lever_rotated_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_force_torque_lever_rotated_xml (45 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_force_torque_lever_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_force_torque_lever_xml (43 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_force_torque_free_rotated_tendon_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_force_torque_free_rotated_tendon_xml (52 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_force_torque_free_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_rne_post_weld_force_torque_free_xml (45 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_tendon_wrap_cylinder_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_tendon_wrap_cylinder_xml (54 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_1_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_1_xml (51 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_1_equiv_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_1_equiv_xml (44 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_offtree_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_offtree_xml (45 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_J2_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_J2_xml (42 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_tendon_wrap_chain_out_of_order0_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_tendon_wrap_chain_out_of_order0_xml (58 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_tendon_wrap_spool_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_tendon_wrap_spool_xml (67 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_0_compare_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_0_compare_xml (52 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_J0_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_J0_xml (45 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_J1_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_J1_xml (48 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_tendon_wrap_chain_out_of_order1_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_tendon_wrap_chain_out_of_order1_xml (49 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_4_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_4_xml (52 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_0_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_0_xml (53 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_1_compare_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_1_compare_xml (53 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_tendon_wrap_sphere_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_tendon_wrap_sphere_xml (52 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_tendon_wrap_chain_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_tendon_wrap_chain_xml (54 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_3_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_3_xml (47 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_J3_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_J3_xml (43 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_0_equiv_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_0_equiv_xml (47 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_2_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_ten_armature_2_xml (46 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_tendon_wrap_chain_out_of_order2_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_tendon_wrap_chain_out_of_order2_xml (50 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_tendon_wraps_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_core_smooth_tendon_wraps_xml (68 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_derivative_tumbling_thin_object_ellipsoid_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_derivative_tumbling_thin_object_ellipsoid_xml (48 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_derivative_dcmotor_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_derivative_dcmotor_xml (43 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_derivative_damped_pendulum_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_derivative_damped_pendulum_xml (57 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_derivative_tumbling_thin_object_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_derivative_tumbling_thin_object_xml (53 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_derivative_linear_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_derivative_linear_xml (47 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_derivative_damped_actuators_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_derivative_damped_actuators_xml (47 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_derivative_energy_conserving_pendulum_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_derivative_energy_conserving_pendulum_xml (46 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_hammock_humanoid_body_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_hammock_humanoid_body_xml (198 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_hammock_hammock_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_hammock_hammock_xml (363 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_connect_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__engine_testdata_connect_xml (62 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_inertia_convex_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_inertia_convex_xml (58 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_duplicate_vertices_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_duplicate_vertices_xml (46 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_mesh_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_mesh_xml (43 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_torus_quads_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_torus_quads_xml (70 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_rigid_flex_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_rigid_flex_xml (569 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_22_ascii_vol_gmshApp_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_22_ascii_vol_gmshApp_xml (243 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_discardvisual_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_discardvisual_xml (70 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_flex_line_obj_xml
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2031dbf120 "flex 'line' is not rigid and has no equality constraints or passive forces\nElement name 'line', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2031dbf120 "flex 'line' is not rigid and has no equality constraints or passive forces\nElement name 'line', id 0, line 32")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_flex_line_obj_xml (69 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_skin_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_skin_xml (70 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_auto_limits_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_auto_limits_xml (62 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_dedup_assets_parent_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_dedup_assets_parent_xml (412 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_22_binary_vol_gmshApp_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_22_binary_vol_gmshApp_xml (225 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_keyframe_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_keyframe_xml (72 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_frame2_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_frame2_xml (67 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_textured_torus_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_textured_torus_xml (365 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_with_mesh_def_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_with_mesh_def_xml (110 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_22_ascii_vol_gmshApp_missing_dim_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_22_ascii_vol_gmshApp_missing_dim_xml (234 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_hfield_xml_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_hfield_xml_xml (66 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_flipped_torus_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_flipped_torus_xml (69 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_41_ascii_surf_gmshApp_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_41_ascii_surf_gmshApp_xml (233 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_discardvisual_false_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_discardvisual_false_xml (95 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_hfield_png_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_hfield_png_xml (75 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_dedup_assets_child_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_dedup_assets_child_xml (204 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_inertia_shell_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_inertia_shell_xml (58 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_inertia_concave_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_inertia_concave_xml (482 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_freejoint_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_freejoint_xml (75 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_fitmesh_inertiabox_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_fitmesh_inertiabox_xml (152 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_torus_maxhullvert_default_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_torus_maxhullvert_default_xml (92 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_41_binary_vol_gmshApp_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_41_binary_vol_gmshApp_xml (253 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_22_ascii_surf_gmshApp_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_22_ascii_surf_gmshApp_xml (246 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_textured_torus_flex_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_textured_torus_flex_xml (509 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_41_ascii_vol_gmshApp_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_41_ascii_vol_gmshApp_xml (244 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_robot_arm_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_robot_arm_xml (79 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_torus_shell_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_torus_shell_xml (92 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_fitmesh_aabb_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_fitmesh_aabb_xml (163 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_duplicate_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_duplicate_xml (81 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_frame1_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_frame1_xml (82 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_41_binary_surf_gmshApp_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_41_binary_surf_gmshApp_xml (251 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_makemesh_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_makemesh_xml (2095 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_lengthrange_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_lengthrange_xml (110 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_torus_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_torus_xml (70 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_torus_maxhullvert_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_torus_maxhullvert_xml (65 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_inertia_compare_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_inertia_compare_xml (65 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_xml (59 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_22_binary_surf_gmshApp_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_cube_22_binary_surf_gmshApp_xml (239 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_capsule_inertia_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_capsule_inertia_xml (77 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_dzhanibekov_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__user_testdata_dzhanibekov_xml (58 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_meshdir_test_model_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_meshdir_test_model_xml (61 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_disk_mesh_model_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_disk_mesh_model_xml (64 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_subdir_mesh_model_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_subdir_mesh_model_xml (58 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_meshdir_rewrite_test_model_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_meshdir_rewrite_test_model_xml (69 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_asset_collision_test_child_b_child_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_asset_collision_test_child_b_child_xml (60 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_asset_collision_test_child_a_child_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_asset_collision_test_child_a_child_xml (64 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_transitive_test_parent_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_transitive_test_parent_xml (66 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_transitive_test_child_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_transitive_test_child_xml (64 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_transitive_test_grandchild_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_transitive_test_grandchild_xml (64 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_include_test_parent_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_include_test_parent_xml (71 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_include_test_child_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_mjz_testdata_include_test_child_xml (65 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_testdata_many_dependencies_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_testdata_many_dependencies_xml (78 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_testdata_child_unmergable_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_testdata_child_unmergable_xml (62 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_testdata_parent_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_testdata_parent_xml (88 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_testdata_child_mergable_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_testdata_child_mergable_xml (98 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_testdata_child_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_testdata_child_xml (140 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_testdata_schema_location_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_testdata_schema_location_xml (144 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_testdata_hfield_png_nonrgb_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_testdata_hfield_png_nonrgb_xml (67 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_testdata_lights_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/__xml_testdata_lights_xml (67 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___adhesion_fridge_door_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___adhesion_fridge_door_xml (89 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___adhesion_active_adhesion_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___adhesion_active_adhesion_xml (70 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___adhesion_sand_castle_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___adhesion_sand_castle_xml (3599 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___humanoid_humanoid_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___humanoid_humanoid_xml (106 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___humanoid_humanoid100_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___humanoid_humanoid100_xml (771 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___humanoid_22_humanoids_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___humanoid_22_humanoids_xml (1189 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___slider_crank_slider_crank_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___slider_crank_slider_crank_xml (76 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___welcome_welcome_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___welcome_welcome_xml (339 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_sdf_mesh_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_sdf_mesh_xml (2154 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_sdf_scene_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_sdf_scene_xml (207 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_sdf_mug_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_sdf_mug_xml (5196 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_sdf_gear_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_sdf_gear_xml (807 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_sdf_bowl_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_sdf_bowl_xml (2295 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_sdf_nutbolt_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_sdf_nutbolt_xml (1031 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_sdf_torus_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_sdf_torus_xml (1981 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_sdf_primitives_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_sdf_primitives_xml (2097 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_actuator_pid_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_actuator_pid_xml (114 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_sensor_touch_grid_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plugin_sensor_touch_grid_xml (139 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___surfacevel_carousel_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___surfacevel_carousel_xml (612 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___surfacevel_treadmill_xml
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2031dbe740 "Attach conflict when attaching 'humanoid' to 'Treadmill', policy is 'warning'\ntimestep: parent has 0.002 (default), child has 0.005, keeping parent value\nzfar: parent has 50 (default), child has 30, keeping parent value")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___surfacevel_treadmill_xml (157 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___balloons_balloons_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___balloons_balloons_xml (134 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___speculative_flipper_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___speculative_flipper_xml (123 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___speculative_newton_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___speculative_newton_xml (135 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___speculative_chain_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___speculative_chain_xml (130 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___tactile_tactile_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___tactile_tactile_xml (750 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___tendon_winch_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___tendon_winch_xml (46 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___tendon_idler_elbow_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___tendon_idler_elbow_xml (60 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___tendon_arm_arm26_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___tendon_arm_arm26_xml (304 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___car_car_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___car_car_xml (75 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plastic_torsion_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plastic_torsion_xml (396 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plastic_foil_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plastic_foil_xml (352 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plastic_roller_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plastic_roller_xml (659 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plastic_wire_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plastic_wire_xml (234 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plastic_clay_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plastic_clay_xml (1880 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plastic_paper_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___plastic_paper_xml (704 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___cards_house_of_cards_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___cards_house_of_cards_xml (1445 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___cards_cards_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___cards_cards_xml (2191 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___sleep_dominos_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___sleep_dominos_xml (277 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___sleep_humanoid_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___sleep_humanoid_xml (67 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_stonehenge_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_stonehenge_xml (219 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_leaves_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_leaves_xml (7860 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_particle_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_particle_xml (5064 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_particle_free2d_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_particle_free2d_xml (268 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_scene_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_scene_xml (203 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_newton_cradle_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_newton_cradle_xml (64 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_particle_free_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_particle_free_xml (203 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_tendon_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_tendon_xml (70 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_bowl_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_bowl_xml (62 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_helix_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_helix_xml (39 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_cylinder_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_cylinder_xml (37 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_container_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_container_xml (46 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_bunnies_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___replicate_bunnies_xml (4857 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___cube_cube_3x3x3_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___cube_cube_3x3x3_xml (1715 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___arch_hyperbolic_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___arch_hyperbolic_xml (108 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___arch_roman_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___arch_roman_xml (78 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___arch_gothic_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___arch_gothic_xml (56 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___hammock_hammock_xml
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2031dbe740 "Attach conflict when attaching 'humanoid' to 'Hammock', policy is 'warning'\ntimestep: parent has 0.001, child has 0.005, keeping parent value")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___hammock_hammock_xml (266 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_quadratic_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_quadratic_xml (255 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_bunny_with_uv_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_bunny_with_uv_xml (1081 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_pancake_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_pancake_xml (199 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_coil_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_coil_xml (274 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_basket_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_basket_xml (270 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_plate_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_plate_xml (227 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_jelly_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_jelly_xml (271 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_scene_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_scene_xml (167 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_cloth_sdf_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_cloth_sdf_xml (1807 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_trilinear_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_trilinear_xml (248 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_strain_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_strain_xml (322 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_sphere_full_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_sphere_full_xml (285 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_gripper_trilinear_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_gripper_trilinear_xml (250 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_pinch_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_pinch_xml (285 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_mannequin_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_mannequin_xml (77 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_sphere_radial_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_sphere_radial_xml (271 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_bag_hoop_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_bag_hoop_xml (603 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_cable_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_cable_xml (182 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_hollow_vs_solid_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_hollow_vs_solid_xml (397 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_bunny_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_bunny_xml (884 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_press_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_press_xml (201 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_bunny_shell_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_bunny_shell_xml (431 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_flag_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_flag_xml (155 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_poncho_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_poncho_xml (444 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_mechanisms_cantilever_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_mechanisms_cantilever_xml (249 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_mechanisms_scene_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_mechanisms_scene_xml (60 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_mechanisms_dipper_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_mechanisms_dipper_xml (78 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_mechanisms_slidercrank_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_mechanisms_slidercrank_xml (77 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_floppy_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_floppy_xml (696 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_gripper_2d_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_gripper_2d_xml (315 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_sphere_trilinear_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_sphere_trilinear_xml (373 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_belt_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_belt_xml (295 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_gripper_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_gripper_xml (612 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_drape_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_drape_xml (580 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_trampoline_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_trampoline_xml (221 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_softbox_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_softbox_xml (412 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_curved_rods_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_curved_rods_xml (317 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_pulley_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_pulley_xml (328 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_poncho_edgeequality_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_poncho_edgeequality_xml (425 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_bunny_multicell_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_bunny_multicell_xml (391 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_bag_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_bag_xml (647 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_bunny_quadratic_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___flex_bunny_quadratic_xml (920 ms)
+[ RUN      ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___mug_mug_xml
+[       OK ] MjzEncoderParameterizedTests/MjzEncoderParameterizedTest.WriteReadCompare/___model___mug_mug_xml (738 ms)
+[----------] 372 tests from MjzEncoderParameterizedTests/MjzEncoderParameterizedTest (111854 ms total)
+
+[----------] Global test environment tear-down
+[==========] 396 tests from 2 test suites ran. (114073 ms total)
+[  PASSED  ] 396 tests.

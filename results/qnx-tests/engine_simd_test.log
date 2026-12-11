@@ -1,0 +1,33 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 7 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 7 tests from EngineSimdTest
+[ RUN      ] EngineSimdTest.AbsMatchesFabs
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] EngineSimdTest.AbsMatchesFabs (4 ms)
+[ RUN      ] EngineSimdTest.DefaultBackendMatchesScalar
+[       OK ] EngineSimdTest.DefaultBackendMatchesScalar (1 ms)
+[ RUN      ] EngineSimdTest.VectorExtensionsBackendMatchesScalar
+[       OK ] EngineSimdTest.VectorExtensionsBackendMatchesScalar (0 ms)
+[ RUN      ] EngineSimdTest.MinMaxSignedZeroAndNanSemantics
+[       OK ] EngineSimdTest.MinMaxSignedZeroAndNanSemantics (0 ms)
+[ RUN      ] EngineSimdTest.SumReductionTreeIsPairwise02Plus13
+[       OK ] EngineSimdTest.SumReductionTreeIsPairwise02Plus13 (0 ms)
+[ RUN      ] EngineSimdTest.AddSeqMatchesLeftToRightScalarOrder
+[       OK ] EngineSimdTest.AddSeqMatchesLeftToRightScalarOrder (0 ms)
+[ RUN      ] EngineSimdTest.FmaForcedOnAndOffParity
+[       OK ] EngineSimdTest.FmaForcedOnAndOffParity (0 ms)
+[----------] 7 tests from EngineSimdTest (8 ms total)
+
+[----------] Global test environment tear-down
+[==========] 7 tests from 1 test suite ran. (8 ms total)
+[  PASSED  ] 7 tests.

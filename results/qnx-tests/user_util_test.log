@@ -1,0 +1,87 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 34 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 34 tests from UserUtilTest
+[ RUN      ] UserUtilTest.PathReduce
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] UserUtilTest.PathReduce (8 ms)
+[ RUN      ] UserUtilTest.PathReduce2
+[       OK ] UserUtilTest.PathReduce2 (0 ms)
+[ RUN      ] UserUtilTest.PathReduce3
+[       OK ] UserUtilTest.PathReduce3 (0 ms)
+[ RUN      ] UserUtilTest.PathReduceWin
+[       OK ] UserUtilTest.PathReduceWin (0 ms)
+[ RUN      ] UserUtilTest.PathReduceRepeatedSeparators
+[       OK ] UserUtilTest.PathReduceRepeatedSeparators (0 ms)
+[ RUN      ] UserUtilTest.PathReduceProvider
+[       OK ] UserUtilTest.PathReduceProvider (0 ms)
+[ RUN      ] UserUtilTest.IsAbs
+[       OK ] UserUtilTest.IsAbs (0 ms)
+[ RUN      ] UserUtilTest.Combine
+[       OK ] UserUtilTest.Combine (0 ms)
+[ RUN      ] UserUtilTest.Combine2
+[       OK ] UserUtilTest.Combine2 (0 ms)
+[ RUN      ] UserUtilTest.Combine3
+[       OK ] UserUtilTest.Combine3 (0 ms)
+[ RUN      ] UserUtilTest.CombineAbs
+[       OK ] UserUtilTest.CombineAbs (0 ms)
+[ RUN      ] UserUtilTest.Ext
+[       OK ] UserUtilTest.Ext (0 ms)
+[ RUN      ] UserUtilTest.ExtEmpty
+[       OK ] UserUtilTest.ExtEmpty (0 ms)
+[ RUN      ] UserUtilTest.StripExt
+[       OK ] UserUtilTest.StripExt (0 ms)
+[ RUN      ] UserUtilTest.StripPath
+[       OK ] UserUtilTest.StripPath (0 ms)
+[ RUN      ] UserUtilTest.StripPathEmpty
+[       OK ] UserUtilTest.StripPathEmpty (0 ms)
+[ RUN      ] UserUtilTest.StripPathWin
+[       OK ] UserUtilTest.StripPathWin (0 ms)
+[ RUN      ] UserUtilTest.StrLower
+[       OK ] UserUtilTest.StrLower (0 ms)
+[ RUN      ] UserUtilTest.StringToVectorFloat
+[       OK ] UserUtilTest.StringToVectorFloat (0 ms)
+[ RUN      ] UserUtilTest.StringToVectorPreservesErrno
+[       OK ] UserUtilTest.StringToVectorPreservesErrno (0 ms)
+[ RUN      ] UserUtilTest.StringToVectorEmpty
+[       OK ] UserUtilTest.StringToVectorEmpty (0 ms)
+[ RUN      ] UserUtilTest.StringToVectorError
+[       OK ] UserUtilTest.StringToVectorError (0 ms)
+[ RUN      ] UserUtilTest.StringToVectorInt
+[       OK ] UserUtilTest.StringToVectorInt (0 ms)
+[ RUN      ] UserUtilTest.StringToVectorString
+[       OK ] UserUtilTest.StringToVectorString (0 ms)
+[ RUN      ] UserUtilTest.StringToVectorInvalidNumber
+[       OK ] UserUtilTest.StringToVectorInvalidNumber (0 ms)
+[ RUN      ] UserUtilTest.StringToVectorNan
+[       OK ] UserUtilTest.StringToVectorNan (0 ms)
+[ RUN      ] UserUtilTest.StringToVectorRange
+[       OK ] UserUtilTest.StringToVectorRange (0 ms)
+[ RUN      ] UserUtilTest.StringToVectorSubnormalAndUnderflow
+[       OK ] UserUtilTest.StringToVectorSubnormalAndUnderflow (0 ms)
+[ RUN      ] UserUtilTest.VectorToString
+[       OK ] UserUtilTest.VectorToString (0 ms)
+[ RUN      ] UserUtilTest.VectorToStringEmpty
+[       OK ] UserUtilTest.VectorToStringEmpty (0 ms)
+[ RUN      ] UserUtilTest.EigendecomposeConvergence
+[       OK ] UserUtilTest.EigendecomposeConvergence (97 ms)
+[ RUN      ] UserUtilTest.Eig3ConvergesAtAnyScale
+[       OK ] UserUtilTest.Eig3ConvergesAtAnyScale (0 ms)
+[ RUN      ] UserUtilTest.Eig3RepeatedEigenvalues
+[       OK ] UserUtilTest.Eig3RepeatedEigenvalues (3 ms)
+[ RUN      ] UserUtilTest.Eig3Tolerance
+[       OK ] UserUtilTest.Eig3Tolerance (0 ms)
+[----------] 34 tests from UserUtilTest (113 ms total)
+
+[----------] Global test environment tear-down
+[==========] 34 tests from 1 test suite ran. (113 ms total)
+[  PASSED  ] 34 tests.

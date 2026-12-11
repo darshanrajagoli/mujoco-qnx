@@ -1,0 +1,44 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 5 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 4 tests from MujocoTestTest
+[ RUN      ] MujocoTestTest.MjUserWarningFailsTest
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:81:
+    Function call: Warn(@4319d6f020 "Warning.")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MujocoTestTest.MjUserWarningFailsTest (6 ms)
+[ RUN      ] MujocoTestTest.BenignWarningDoesNotFailTest
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4319d6f100 "flex 'soft' is not rigid and has no equality constraints or passive forces")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MujocoTestTest.BenignWarningDoesNotFailTest (0 ms)
+[ RUN      ] MujocoTestTest.MjUserErrorFailsTest
+[       OK ] MujocoTestTest.MjUserErrorFailsTest (0 ms)
+[ RUN      ] MujocoTestTest.MockFilesystemTest
+[       OK ] MujocoTestTest.MockFilesystemTest (0 ms)
+[----------] 4 tests from MujocoTestTest (7 ms total)
+
+[----------] 1 test from MujocoErrorTestGuardTest
+[ RUN      ] MujocoErrorTestGuardTest.NestedErrorGuards
+[       OK ] MujocoErrorTestGuardTest.NestedErrorGuards (0 ms)
+[----------] 1 test from MujocoErrorTestGuardTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 2 test suites ran. (7 ms total)
+[  PASSED  ] 5 tests.

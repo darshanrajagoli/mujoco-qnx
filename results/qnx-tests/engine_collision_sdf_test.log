@@ -1,0 +1,43 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 9 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 9 tests from SdfTest
+[ RUN      ] SdfTest.SdfPrimitive
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] SdfTest.SdfPrimitive (58 ms)
+[ RUN      ] SdfTest.FlexSdfCollision
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4567413120 "flex 'test' is not rigid and has no equality constraints or passive forces\nElement name 'test', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] SdfTest.FlexSdfCollision (965 ms)
+[ RUN      ] SdfTest.OctreeAnalyticGradientMatchesFiniteDiff
+[       OK ] SdfTest.OctreeAnalyticGradientMatchesFiniteDiff (336 ms)
+[ RUN      ] SdfTest.PenetrationContactPositionIsMidpoint
+[       OK ] SdfTest.PenetrationContactPositionIsMidpoint (326 ms)
+[ RUN      ] SdfTest.SdfCollisionExcessContactsNoCrash
+[       OK ] SdfTest.SdfCollisionExcessContactsNoCrash (300 ms)
+[ RUN      ] SdfTest.MeshSdfSmallInitPointsDoesNotOverflowArena
+[       OK ] SdfTest.MeshSdfSmallInitPointsDoesNotOverflowArena (330 ms)
+[ RUN      ] SdfTest.PlaneSdfSmallInitPointsDoesNotOverflowArena
+[       OK ] SdfTest.PlaneSdfSmallInitPointsDoesNotOverflowArena (323 ms)
+[ RUN      ] SdfTest.PrimitiveGradientAndDistanceSingularities
+[       OK ] SdfTest.PrimitiveGradientAndDistanceSingularities (42 ms)
+[ RUN      ] SdfTest.ObtuseMeshTriangleNotPrunedByCircumradius
+[       OK ] SdfTest.ObtuseMeshTriangleNotPrunedByCircumradius (427 ms)
+[----------] 9 tests from SdfTest (3114 ms total)
+
+[----------] Global test environment tear-down
+[==========] 9 tests from 1 test suite ran. (3114 ms total)
+[  PASSED  ] 9 tests.

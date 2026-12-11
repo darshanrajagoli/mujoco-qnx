@@ -1,0 +1,845 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 371 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 371 tests from AllModels/WriteReadCompareTest
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/mesh_obj_xml_0
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/mesh_obj_xml_0 (87 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid_body_xml_1
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid_body_xml_1 (378 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid_xml_2
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid_xml_2 (155 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/boxpile_xml_3
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/boxpile_xml_3 (127 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/flag_xml_4
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/flag_xml_4 (1804 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/inertia_xml_5
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/inertia_xml_5 (195 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/2humanoid100_xml_6
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@57a593c510 "Attach conflict when attaching 'Humanoid' to '2 Humanoids and 100 objects', policy is 'warning'\nzfar: parent has 50 (default), child has 30, keeping parent value")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@57a593c510 "Attach conflict when attaching 'Humanoid' to '2 Humanoids and 100 objects', policy is 'warning'\nzfar: parent has 50 (default), child has 30, keeping parent value")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/2humanoid100_xml_6 (1190 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cache_hits_xml_7
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cache_hits_xml_7 (4971 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid200_xml_8
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid200_xml_8 (19948 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/2humanoid100_chol_xml_9
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/2humanoid100_chol_xml_9 (962 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/touch_grid_test_xml_10
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/touch_grid_test_xml_10 (46 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wrap_xml_11
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wrap_xml_11 (38 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_ipc_xml_12
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_ipc_xml_12 (65 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/model_xml_13
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/model_xml_13 (577 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/delay_xml_14
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/delay_xml_14 (49 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/hammock_xml_15
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/hammock_xml_15 (399 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/catenary_xml_16
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/catenary_xml_16 (43 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/frustum_xml_17
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/frustum_xml_17 (80 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_xml_18
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_xml_18 (110 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/shapes_xml_19
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/shapes_xml_19 (764 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/texture_mapping_xml_20
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/texture_mapping_xml_20 (351 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/reflect_pbr_xml_21
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/reflect_pbr_xml_21 (56 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/pbr_xml_22
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/pbr_xml_22 (62 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/reflection_xml_23
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/reflection_xml_23 (55 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/colorspace_xml_24
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/colorspace_xml_24 (51 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/reflect_cube_xml_25
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/reflect_cube_xml_25 (49 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/infinite_plane_xml_26
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/infinite_plane_xml_26 (53 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/reflect_phong_xml_27
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/reflect_phong_xml_27 (54 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/lighting_xml_28
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/lighting_xml_28 (72 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/option_offset_xml_29
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/option_offset_xml_29 (76 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/emissive_bloom_xml_30
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/emissive_bloom_xml_30 (65 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/shadows_xml_31
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/shadows_xml_31 (64 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/rotations_xml_32
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/rotations_xml_32 (55 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/boxbox_bad0_xml_33
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/boxbox_bad0_xml_33 (54 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/boxbox_bad1_xml_34
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/boxbox_bad1_xml_34 (43 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/boxbox_duplicate_xml_35
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/boxbox_duplicate_xml_35 (42 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/boxbox_deep_xml_36
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/boxbox_deep_xml_36 (47 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/select_xml_37
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/select_xml_37 (53 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/boxes_xml_38
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/boxes_xml_38 (46 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid_xml_39
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid_xml_39 (95 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/model_xml_40
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/model_xml_40 (543 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/skingroup_xml_41
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/skingroup_xml_41 (79 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/activation_xml_42
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/activation_xml_42 (69 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_dampratio_xml_43
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_dampratio_xml_43 (54 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/refsite_free_xml_44
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/refsite_free_xml_44 (8 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/dampratio_xml_45
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/dampratio_xml_45 (57 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/damper_xml_46
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/damper_xml_46 (58 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/actuator_group_disable_xml_47
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/actuator_group_disable_xml_47 (130 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/sites_xml_48
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/sites_xml_48 (50 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_force_clamp_xml_49
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_force_clamp_xml_49 (49 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/refsite_xml_50
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/refsite_xml_50 (62 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/orientation_xml_51
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/orientation_xml_51 (91 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/actearly_xml_52
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/actearly_xml_52 (48 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/joint_force_clamp_xml_53
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/joint_force_clamp_xml_53 (48 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/mocap_xml_54
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/mocap_xml_54 (46 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/frustum_xml_55
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/frustum_xml_55 (87 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/orthographic_xml_56
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/orthographic_xml_56 (75 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/spin_recoil_xml_57
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/spin_recoil_xml_57 (119 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/spheres_cylinders_xml_58
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/spheres_cylinders_xml_58 (298 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/sphere_cylinder_xml_59
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/sphere_cylinder_xml_59 (60 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wrap_xml_60
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wrap_xml_60 (51 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/abacus_xml_61
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/abacus_xml_61 (51 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/island_efc_xml_62
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/island_efc_xml_62 (54 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid_xml_63
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid_xml_63 (103 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/2humanoid100_xml_64
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@57a593c510 "Attach conflict when attaching 'Humanoid' to '2 Humanoids and 100 objects', policy is 'warning'\nzfar: parent has 50 (default), child has 30, keeping parent value")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@57a593c510 "Attach conflict when attaching 'Humanoid' to '2 Humanoids and 100 objects', policy is 'warning'\nzfar: parent has 50 (default), child has 30, keeping parent value")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/2humanoid100_xml_64 (1050 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/poly_stiffness_xml_65
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/poly_stiffness_xml_65 (95 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/collisions_xml_66
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/collisions_xml_66 (60 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/inertia_xml_67
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/inertia_xml_67 (62 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/catenary_xml_68
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/catenary_xml_68 (65 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/armature_equivalence_xml_69
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/armature_equivalence_xml_69 (61 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/equality_site_xml_70
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/equality_site_xml_70 (66 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/equality_site_body_compare_xml_71
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/equality_site_body_compare_xml_71 (80 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/rfcamera_xml_72
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/rfcamera_xml_72 (96 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/contact_net_xml_73
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/contact_net_xml_73 (64 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/fromto_capsule_ellipsoid_xml_74
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/fromto_capsule_ellipsoid_xml_74 (296 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/contact_subtree_xml_75
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@57a593c510 "Attach conflict when attaching 'Humanoid' to 'contact subtree', policy is 'warning'\ntimestep: parent has 0.002 (default), child has 0.005, keeping parent value\nzfar: parent has 50 (default), child has 30, keeping parent value")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@57a593c510 "Attach conflict when attaching 'Humanoid' to 'contact subtree', policy is 'warning'\ntimestep: parent has 0.002 (default), child has 0.005, keeping parent value\nzfar: parent has 50 (default), child has 30, keeping parent value")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/contact_subtree_xml_75 (168 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid_xml_76
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid_xml_76 (122 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/insidesite_xml_77
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/insidesite_xml_77 (59 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/contact_xml_78
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/contact_xml_78 (67 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/fromto_convex_xml_79
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/fromto_convex_xml_79 (89 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/contact_subtree_partial_xml_80
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/contact_subtree_partial_xml_80 (61 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/fromto_primitive_xml_81
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/fromto_primitive_xml_81 (79 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/contact_sorted_xml_82
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/contact_sorted_xml_82 (65 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/camprojection_xml_83
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/camprojection_xml_83 (56 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_springlength_xml_84
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_springlength_xml_84 (56 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/frame_xml_85
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/frame_xml_85 (66 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/weld_xml_86
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/weld_xml_86 (72 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/joint_limited_bilateral_margin_xml_87
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/joint_limited_bilateral_margin_xml_87 (56 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/dofless_tendon_limited_xml_88
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/dofless_tendon_limited_xml_88 (66 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/dofless_tendon_limitedmargin_xml_89
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/dofless_tendon_limitedmargin_xml_89 (72 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/jdotv_connect_2d_xml_90
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/jdotv_connect_2d_xml_90 (61 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/dofless_weld_xml_91
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/dofless_weld_xml_91 (61 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/dofless_tendon_frictional_xml_92
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/dofless_tendon_frictional_xml_92 (55 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/jdotv_weld_3d_xml_93
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/jdotv_weld_3d_xml_93 (57 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/jdotv_connect_3d_xml_94
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/jdotv_connect_3d_xml_94 (60 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_limited_bilateral_margin_xml_95
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_limited_bilateral_margin_xml_95 (68 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/surfacevel_turntable_xml_96
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/surfacevel_turntable_xml_96 (86 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/surfacevel_conveyor_xml_97
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/surfacevel_conveyor_xml_97 (81 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/dofless_contact_xml_98
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/dofless_contact_xml_98 (64 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/soft_weld_xml_99
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/soft_weld_xml_99 (57 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/dice_boxmesh_xml_100
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/dice_boxmesh_xml_100 (373 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cylinder_box_xml_101
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cylinder_box_xml_101 (42 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/box_boxmesh_xml_102
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/box_boxmesh_xml_102 (40 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/stacked_boxes_xml_103
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/stacked_boxes_xml_103 (548 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/capsule_mesh_xml_104
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/capsule_mesh_xml_104 (47 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/long_box_xml_105
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/long_box_xml_105 (42 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/frameless_contact_hfield_xml_106
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/frameless_contact_hfield_xml_106 (52 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/100spheremesh_xml_107
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/100spheremesh_xml_107 (422 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/dice_xml_108
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/dice_xml_108 (352 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/conemesh_box_xml_109
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/conemesh_box_xml_109 (271 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/edge_edge_xml_110
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/edge_edge_xml_110 (285 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/frameless_contact_xml_111
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/frameless_contact_xml_111 (46 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/multiple_objects_xml_112
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/multiple_objects_xml_112 (138 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/mesh_xml_113
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/mesh_xml_113 (97 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/ray_swing_xml_114
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/ray_swing_xml_114 (56 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/sdf_xml_115
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/sdf_xml_115 (1722 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/stanford_bunny_xml_116
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/stanford_bunny_xml_116 (90 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/capsule_xml_117
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/capsule_xml_117 (45 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/box_xml_118
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/box_xml_118 (54 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/plane_xml_119
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/plane_xml_119 (41 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cylinder_xml_120
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cylinder_xml_120 (46 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/ellipsoid_xml_121
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/ellipsoid_xml_121 (43 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_xml_122
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_xml_122 (65 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/hfield_xml_123
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/hfield_xml_123 (43 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/sphere_xml_124
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/sphere_xml_124 (51 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_setconst_xml_125
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@57a593cef0 "flex 'elastic' is not rigid and has no equality constraints or passive forces\nElement name 'elastic', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@57a593cef0 "flex 'inelastic' is not rigid and has no equality constraints or passive forces\nElement name 'inelastic', id 2")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@57a593cef0 "flex 'elastic' is not rigid and has no equality constraints or passive forces\nElement name 'elastic', id 1, line 165")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@57a593cef0 "flex 'inelastic' is not rigid and has no equality constraints or passive forces\nElement name 'inelastic', id 2, line 168")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_setconst_xml_125 (64 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon2_xml_126
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon2_xml_126 (45 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_mocap_xml_127
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_mocap_xml_127 (49 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_edge_xml_128
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_edge_xml_128 (59 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/scene_xml_129
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/scene_xml_129 (293 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/mocap_xml_130
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/mocap_xml_130 (41 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/init_xml_131
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/init_xml_131 (53 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_static_xml_132
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_static_xml_132 (45 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_xml_133
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_xml_133 (54 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_nocnstr_xml_134
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_nocnstr_xml_134 (44 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/hollow_vs_solid_xml_135
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/hollow_vs_solid_xml_135 (375 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/contact_xml_136
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/contact_xml_136 (49 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/sensor_xml_137
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/sensor_xml_137 (49 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/equality_xml_138
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/equality_xml_138 (49 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/static_xml_139
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/static_xml_139 (44 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/contactpair_xml_140
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/contactpair_xml_140 (46 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_state_xml_141
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_state_xml_141 (42 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_contact_xml_142
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_contact_xml_142 (47 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/init_island_xml_143
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/init_island_xml_143 (47 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/smooth_xml_144
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/smooth_xml_144 (43 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/midphase_xml_145
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/midphase_xml_145 (183 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/planks_xml_146
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/planks_xml_146 (314 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid_xml_147
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid_xml_147 (90 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/ellipsoidinertia_xml_148
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/ellipsoidinertia_xml_148 (39 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/force_free_xml_149
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/force_free_xml_149 (45 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/multiple_constraints_xml_150
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/multiple_constraints_xml_150 (43 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/force_slide_xml_151
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/force_slide_xml_151 (37 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/torque_free_xml_152
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/torque_free_xml_152 (42 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/force_slide_rotated_xml_153
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/force_slide_rotated_xml_153 (42 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/pulley_free_xml_154
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/pulley_free_xml_154 (44 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/wrap_free_xml_155
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/wrap_free_xml_155 (43 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/actuator_free_xml_156
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/actuator_free_xml_156 (47 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/limit_free_xml_157
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/limit_free_xml_157 (49 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/frictionloss_free_xml_158
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/frictionloss_free_xml_158 (42 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/fixed_slide_xml_159
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/fixed_slide_xml_159 (46 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/equality_free_xml_160
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/equality_free_xml_160 (39 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/spring_free_xml_161
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/spring_free_xml_161 (46 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tfratio0_multiple_constraints_xml_162
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tfratio0_multiple_constraints_xml_162 (47 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/force_torque_free_rotated_xml_163
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/force_torque_free_rotated_xml_163 (45 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tfratio0_force_slide_xml_164
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tfratio0_force_slide_xml_164 (44 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/force_free_xml_165
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/force_free_xml_165 (44 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tfratio0_force_slide_rotated_xml_166
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tfratio0_force_slide_rotated_xml_166 (45 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tfratio0_force_free_xml_167
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tfratio0_force_free_xml_167 (46 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/force_free_rotated_xml_168
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/force_free_rotated_xml_168 (41 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tfratio0_torque_free_xml_169
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tfratio0_torque_free_xml_169 (37 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/force_torque_lever_rotated_xml_170
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/force_torque_lever_rotated_xml_170 (38 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/force_torque_lever_xml_171
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/force_torque_lever_xml_171 (39 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/force_torque_free_rotated_tendon_xml_172
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/force_torque_free_rotated_tendon_xml_172 (46 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/force_torque_free_xml_173
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/force_torque_free_xml_173 (39 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wrap_cylinder_xml_174
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wrap_cylinder_xml_174 (45 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_1_xml_175
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_1_xml_175 (43 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_1_equiv_xml_176
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_1_equiv_xml_176 (42 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_offtree_xml_177
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_offtree_xml_177 (47 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_J2_xml_178
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_J2_xml_178 (38 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wrap_chain_out_of_order0_xml_179
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wrap_chain_out_of_order0_xml_179 (43 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wrap_spool_xml_180
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wrap_spool_xml_180 (53 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_0_compare_xml_181
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_0_compare_xml_181 (45 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_J0_xml_182
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_J0_xml_182 (49 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_J1_xml_183
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_J1_xml_183 (41 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wrap_chain_out_of_order1_xml_184
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wrap_chain_out_of_order1_xml_184 (50 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_4_xml_185
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_4_xml_185 (45 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_0_xml_186
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_0_xml_186 (39 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_1_compare_xml_187
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_1_compare_xml_187 (41 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wrap_sphere_xml_188
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wrap_sphere_xml_188 (47 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wrap_chain_xml_189
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wrap_chain_xml_189 (54 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_3_xml_190
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_3_xml_190 (53 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_J3_xml_191
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_J3_xml_191 (39 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_0_equiv_xml_192
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_0_equiv_xml_192 (39 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_2_xml_193
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/ten_armature_2_xml_193 (42 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wrap_chain_out_of_order2_xml_194
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wrap_chain_out_of_order2_xml_194 (47 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wraps_xml_195
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_wraps_xml_195 (69 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tumbling_thin_object_ellipsoid_xml_196
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tumbling_thin_object_ellipsoid_xml_196 (44 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/dcmotor_xml_197
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/dcmotor_xml_197 (40 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/damped_pendulum_xml_198
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/damped_pendulum_xml_198 (40 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tumbling_thin_object_xml_199
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tumbling_thin_object_xml_199 (39 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/linear_xml_200
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/linear_xml_200 (39 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/damped_actuators_xml_201
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/damped_actuators_xml_201 (39 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/energy_conserving_pendulum_xml_202
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/energy_conserving_pendulum_xml_202 (40 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid_body_xml_203
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid_body_xml_203 (320 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/hammock_xml_204
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/hammock_xml_204 (589 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/connect_xml_205
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/connect_xml_205 (53 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/inertia_convex_xml_206
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/inertia_convex_xml_206 (58 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/duplicate_vertices_xml_207
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/duplicate_vertices_xml_207 (64 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/mesh_xml_208
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/mesh_xml_208 (56 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/torus_quads_xml_209
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/torus_quads_xml_209 (58 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/rigid_flex_xml_210
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/rigid_flex_xml_210 (445 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_22_ascii_vol_gmshApp_xml_211
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_22_ascii_vol_gmshApp_xml_211 (320 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/discardvisual_xml_212
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/discardvisual_xml_212 (56 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_line_obj_xml_213
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@57a593cef0 "flex 'line' is not rigid and has no equality constraints or passive forces\nElement name 'line', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@57a593cef0 "flex 'line' is not rigid and has no equality constraints or passive forces\nElement name 'line', id 0, line 32")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/flex_line_obj_xml_213 (55 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_skin_xml_214
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_skin_xml_214 (58 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/auto_limits_xml_215
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/auto_limits_xml_215 (56 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/dedup_assets_parent_xml_216
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/dedup_assets_parent_xml_216 (231 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_22_binary_vol_gmshApp_xml_217
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_22_binary_vol_gmshApp_xml_217 (306 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/keyframe_xml_218
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/keyframe_xml_218 (47 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/frame2_xml_219
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/frame2_xml_219 (50 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/textured_torus_xml_220
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/textured_torus_xml_220 (115 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_with_mesh_def_xml_221
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_with_mesh_def_xml_221 (54 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_22_ascii_vol_gmshApp_missing_dim_xml_222
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_22_ascii_vol_gmshApp_missing_dim_xml_222 (342 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/hfield_xml_xml_223
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/hfield_xml_xml_223 (49 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/flipped_torus_xml_224
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/flipped_torus_xml_224 (75 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_41_ascii_surf_gmshApp_xml_225
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_41_ascii_surf_gmshApp_xml_225 (312 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/discardvisual_false_xml_226
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/discardvisual_false_xml_226 (91 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/hfield_png_xml_227
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/hfield_png_xml_227 (47 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/dedup_assets_child_xml_228
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/dedup_assets_child_xml_228 (102 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/inertia_shell_xml_229
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/inertia_shell_xml_229 (62 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/inertia_concave_xml_230
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/inertia_concave_xml_230 (207 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/freejoint_xml_231
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/freejoint_xml_231 (47 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/fitmesh_inertiabox_xml_232
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/fitmesh_inertiabox_xml_232 (101 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/torus_maxhullvert_default_xml_233
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/torus_maxhullvert_default_xml_233 (64 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_41_binary_vol_gmshApp_xml_234
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_41_binary_vol_gmshApp_xml_234 (336 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_22_ascii_surf_gmshApp_xml_235
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_22_ascii_surf_gmshApp_xml_235 (339 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/textured_torus_flex_xml_236
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/textured_torus_flex_xml_236 (346 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_41_ascii_vol_gmshApp_xml_237
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_41_ascii_vol_gmshApp_xml_237 (324 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/robot_arm_xml_238
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/robot_arm_xml_238 (47 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/torus_shell_xml_239
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/torus_shell_xml_239 (50 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/fitmesh_aabb_xml_240
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/fitmesh_aabb_xml_240 (99 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/duplicate_xml_241
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/duplicate_xml_241 (67 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/frame1_xml_242
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/frame1_xml_242 (49 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_41_binary_surf_gmshApp_xml_243
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_41_binary_surf_gmshApp_xml_243 (323 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/makemesh_xml_244
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/makemesh_xml_244 (1815 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/lengthrange_xml_245
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/lengthrange_xml_245 (112 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/torus_xml_246
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/torus_xml_246 (69 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/torus_maxhullvert_xml_247
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/torus_maxhullvert_xml_247 (69 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/inertia_compare_xml_248
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/inertia_compare_xml_248 (88 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_xml_249
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_xml_249 (66 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_22_binary_surf_gmshApp_xml_250
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_22_binary_surf_gmshApp_xml_250 (353 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/capsule_inertia_xml_251
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/capsule_inertia_xml_251 (66 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/dzhanibekov_xml_252
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/dzhanibekov_xml_252 (65 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/model_xml_253
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/model_xml_253 (59 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/model_xml_254
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/model_xml_254 (67 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/model_xml_255
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/model_xml_255 (61 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/model_xml_256
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/model_xml_256 (75 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/child_xml_257
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/child_xml_257 (59 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/child_xml_258
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/child_xml_258 (60 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/parent_xml_259
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/parent_xml_259 (59 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/child_xml_260
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/child_xml_260 (61 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/grandchild_xml_261
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/grandchild_xml_261 (60 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/parent_xml_262
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/parent_xml_262 (62 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/child_xml_263
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/child_xml_263 (62 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/many_dependencies_xml_264
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/many_dependencies_xml_264 (87 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/child_unmergable_xml_265
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/child_unmergable_xml_265 (68 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/parent_xml_266
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/parent_xml_266 (101 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/child_mergable_xml_267
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/child_mergable_xml_267 (79 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/child_xml_268
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/child_xml_268 (74 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/schema_location_xml_269
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/schema_location_xml_269 (69 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/hfield_png_nonrgb_xml_270
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/hfield_png_nonrgb_xml_270 (74 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/lights_xml_271
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/lights_xml_271 (68 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/fridge_door_xml_272
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/fridge_door_xml_272 (97 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/active_adhesion_xml_273
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/active_adhesion_xml_273 (59 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/sand_castle_xml_274
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/sand_castle_xml_274 (4088 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid_xml_275
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid_xml_275 (112 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid100_xml_276
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid100_xml_276 (949 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/22_humanoids_xml_277
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/22_humanoids_xml_277 (1314 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/slider_crank_xml_278
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/slider_crank_xml_278 (66 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/welcome_xml_279
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/welcome_xml_279 (344 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/mesh_xml_280
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/mesh_xml_280 (2322 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/scene_xml_281
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/scene_xml_281 (318 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/mug_xml_282
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/mug_xml_282 (3803 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/gear_xml_283
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/gear_xml_283 (1067 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/bowl_xml_284
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/bowl_xml_284 (2670 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/nutbolt_xml_285
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/nutbolt_xml_285 (1349 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/torus_xml_286
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/torus_xml_286 (2267 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/primitives_xml_287
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/primitives_xml_287 (2316 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/pid_xml_288
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/pid_xml_288 (91 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/touch_grid_xml_289
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/touch_grid_xml_289 (142 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/carousel_xml_290
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/carousel_xml_290 (669 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/treadmill_xml_291
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@57a593c510 "Attach conflict when attaching 'humanoid' to 'Treadmill', policy is 'warning'\ntimestep: parent has 0.002 (default), child has 0.005, keeping parent value\nzfar: parent has 50 (default), child has 30, keeping parent value")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/treadmill_xml_291 (165 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/balloons_xml_292
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/balloons_xml_292 (138 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/flipper_xml_293
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/flipper_xml_293 (172 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/newton_xml_294
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/newton_xml_294 (144 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/chain_xml_295
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/chain_xml_295 (159 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tactile_xml_296
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tactile_xml_296 (783 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/winch_xml_297
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/winch_xml_297 (50 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/idler_elbow_xml_298
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/idler_elbow_xml_298 (62 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/arm26_xml_299
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/arm26_xml_299 (378 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/car_xml_300
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/car_xml_300 (79 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/torsion_xml_301
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/torsion_xml_301 (517 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/foil_xml_302
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/foil_xml_302 (417 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/roller_xml_303
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/roller_xml_303 (761 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/wire_xml_304
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/wire_xml_304 (322 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/clay_xml_305
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/clay_xml_305 (1634 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/paper_xml_306
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/paper_xml_306 (808 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/house_of_cards_xml_307
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/house_of_cards_xml_307 (1258 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cards_xml_308
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cards_xml_308 (1883 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/dominos_xml_309
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/dominos_xml_309 (413 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid_xml_310
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/humanoid_xml_310 (112 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/stonehenge_xml_311
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/stonehenge_xml_311 (301 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/leaves_xml_312
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/leaves_xml_312 (7344 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/particle_xml_313
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/particle_xml_313 (6084 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/particle_free2d_xml_314
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/particle_free2d_xml_314 (421 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/scene_xml_315
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/scene_xml_315 (375 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/newton_cradle_xml_316
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/newton_cradle_xml_316 (130 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/particle_free_xml_317
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/particle_free_xml_317 (341 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_xml_318
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/tendon_xml_318 (214 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/bowl_xml_319
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/bowl_xml_319 (115 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cylinder_xml_320
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cylinder_xml_320 (94 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/container_xml_321
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/container_xml_321 (121 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/bunnies_xml_322
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/bunnies_xml_322 (5300 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_3x3x3_xml_323
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cube_3x3x3_xml_323 (2145 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/hyperbolic_xml_324
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/hyperbolic_xml_324 (180 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/roman_xml_325
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/roman_xml_325 (132 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/gothic_xml_326
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/gothic_xml_326 (110 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/hammock_xml_327
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@57a593c510 "Attach conflict when attaching 'humanoid' to 'Hammock', policy is 'warning'\ntimestep: parent has 0.001, child has 0.005, keeping parent value")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/hammock_xml_327 (479 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/quadratic_xml_328
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/quadratic_xml_328 (370 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/bunny_with_uv_xml_329
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/bunny_with_uv_xml_329 (1039 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/pancake_xml_330
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/pancake_xml_330 (331 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/coil_xml_331
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/coil_xml_331 (445 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/basket_xml_332
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/basket_xml_332 (438 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/plate_xml_333
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/plate_xml_333 (373 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/jelly_xml_334
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/jelly_xml_334 (488 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/scene_xml_335
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/scene_xml_335 (320 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cloth_sdf_xml_336
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cloth_sdf_xml_336 (1745 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/trilinear_xml_337
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/trilinear_xml_337 (332 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/strain_xml_338
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/strain_xml_338 (454 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/sphere_full_xml_339
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/sphere_full_xml_339 (338 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/gripper_trilinear_xml_340
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/gripper_trilinear_xml_340 (344 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/pinch_xml_341
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/pinch_xml_341 (431 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/mannequin_xml_342
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/mannequin_xml_342 (89 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/sphere_radial_xml_343
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/sphere_radial_xml_343 (371 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/bag_hoop_xml_344
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/bag_hoop_xml_344 (838 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cable_xml_345
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cable_xml_345 (281 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/hollow_vs_solid_xml_346
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/hollow_vs_solid_xml_346 (560 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/bunny_xml_347
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/bunny_xml_347 (938 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/press_xml_348
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/press_xml_348 (303 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/bunny_shell_xml_349
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/bunny_shell_xml_349 (492 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/flag_xml_350
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/flag_xml_350 (134 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/poncho_xml_351
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/poncho_xml_351 (505 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/cantilever_xml_352
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/cantilever_xml_352 (239 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/scene_xml_353
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/scene_xml_353 (90 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/dipper_xml_354
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/dipper_xml_354 (98 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/slidercrank_xml_355
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/slidercrank_xml_355 (105 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/floppy_xml_356
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/floppy_xml_356 (906 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/gripper_2d_xml_357
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/gripper_2d_xml_357 (422 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/sphere_trilinear_xml_358
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/sphere_trilinear_xml_358 (347 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/belt_xml_359
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/belt_xml_359 (356 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/gripper_xml_360
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/gripper_xml_360 (654 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/drape_xml_361
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/drape_xml_361 (671 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/trampoline_xml_362
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/trampoline_xml_362 (339 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/softbox_xml_363
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/softbox_xml_363 (526 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/curved_rods_xml_364
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/curved_rods_xml_364 (447 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/pulley_xml_365
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/pulley_xml_365 (409 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/poncho_edgeequality_xml_366
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/poncho_edgeequality_xml_366 (517 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/bunny_multicell_xml_367
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/bunny_multicell_xml_367 (544 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/bag_xml_368
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/bag_xml_368 (843 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/bunny_quadratic_xml_369
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/bunny_quadratic_xml_369 (1023 ms)
+[ RUN      ] AllModels/WriteReadCompareTest.WriteReadCompare/mug_xml_370
+[       OK ] AllModels/WriteReadCompareTest.WriteReadCompare/mug_xml_370 (475 ms)
+[----------] 371 tests from AllModels/WriteReadCompareTest (139085 ms total)
+
+[----------] Global test environment tear-down
+[==========] 371 tests from 1 test suite ran. (139086 ms total)
+[  PASSED  ] 371 tests.

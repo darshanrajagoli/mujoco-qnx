@@ -1,0 +1,322 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 129 tests from 10 test suites.
+[----------] Global test environment set-up.
+[----------] 27 tests from UserModelTest
+[ RUN      ] UserModelTest.WeldRootID
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] UserModelTest.WeldRootID (52 ms)
+[ RUN      ] UserModelTest.RepeatedNames
+[       OK ] UserModelTest.RepeatedNames (0 ms)
+[ RUN      ] UserModelTest.SameFrame
+[       OK ] UserModelTest.SameFrame (56 ms)
+[ RUN      ] UserModelTest.ActuatorSparsity
+[       OK ] UserModelTest.ActuatorSparsity (29 ms)
+[ RUN      ] UserModelTest.FixedTendonSparsity
+[       OK ] UserModelTest.FixedTendonSparsity (31 ms)
+[ RUN      ] UserModelTest.TendonType
+[       OK ] UserModelTest.TendonType (34 ms)
+[ RUN      ] UserModelTest.SpoolCompiles
+[       OK ] UserModelTest.SpoolCompiles (161 ms)
+[ RUN      ] UserModelTest.SpoolLoadInsideCylinder
+[       OK ] UserModelTest.SpoolLoadInsideCylinder (43 ms)
+[ RUN      ] UserModelTest.SpoolErrors
+[       OK ] UserModelTest.SpoolErrors (2 ms)
+[ RUN      ] UserModelTest.SpoolRoundTrip
+[       OK ] UserModelTest.SpoolRoundTrip (223 ms)
+[ RUN      ] UserModelTest.SpoolRoundTripLargeTurns
+[       OK ] UserModelTest.SpoolRoundTripLargeTurns (65 ms)
+[ RUN      ] UserModelTest.SpoolRoundTripRotatedAxes
+[       OK ] UserModelTest.SpoolRoundTripRotatedAxes (73 ms)
+[ RUN      ] UserModelTest.SpoolSpec
+[       OK ] UserModelTest.SpoolSpec (138 ms)
+[ RUN      ] UserModelTest.NestedZeroMassBodiesOK
+[       OK ] UserModelTest.NestedZeroMassBodiesOK (31 ms)
+[ RUN      ] UserModelTest.NestedZeroMassBodiesWithJointOK
+[       OK ] UserModelTest.NestedZeroMassBodiesWithJointOK (32 ms)
+[ RUN      ] UserModelTest.NestedZeroMassBodiesFail
+[       OK ] UserModelTest.NestedZeroMassBodiesFail (0 ms)
+[ RUN      ] UserModelTest.MeanInertiaDeprecated
+[       OK ] UserModelTest.MeanInertiaDeprecated (147 ms)
+[ RUN      ] UserModelTest.SetTotalMassDeprecated
+[       OK ] UserModelTest.SetTotalMassDeprecated (69 ms)
+[ RUN      ] UserModelTest.ConvexHullForCollisionMeshes
+[       OK ] UserModelTest.ConvexHullForCollisionMeshes (32 ms)
+[ RUN      ] UserModelTest.MeshExtremaValidIndices
+[       OK ] UserModelTest.MeshExtremaValidIndices (33 ms)
+[ RUN      ] UserModelTest.ConvexHullForPairCollisionMeshes
+[       OK ] UserModelTest.ConvexHullForPairCollisionMeshes (35 ms)
+[ RUN      ] UserModelTest.SdfAttributeErrorDoesNotLeak
+[       OK ] UserModelTest.SdfAttributeErrorDoesNotLeak (0 ms)
+[ RUN      ] UserModelTest.SdfAttributeTrailingCharacters
+[       OK ] UserModelTest.SdfAttributeTrailingCharacters (0 ms)
+[ RUN      ] UserModelTest.SdfAttributeErrorInWorkerThread
+[       OK ] UserModelTest.SdfAttributeErrorInWorkerThread (3 ms)
+[ RUN      ] UserModelTest.SdfInitErrorDoesNotLeak
+[       OK ] UserModelTest.SdfInitErrorDoesNotLeak (42 ms)
+[ RUN      ] UserModelTest.DeleteDefaultErasesFromDefMap
+[       OK ] UserModelTest.DeleteDefaultErasesFromDefMap (0 ms)
+[ RUN      ] UserModelTest.CopyBackMaterialPbrAndTexuniform
+[       OK ] UserModelTest.CopyBackMaterialPbrAndTexuniform (35 ms)
+[----------] 27 tests from UserModelTest (1386 ms total)
+
+[----------] 9 tests from UserDataTest
+[ RUN      ] UserDataTest.AutoNUserBody
+[       OK ] UserDataTest.AutoNUserBody (30 ms)
+[ RUN      ] UserDataTest.AutoNUserJoint
+[       OK ] UserDataTest.AutoNUserJoint (33 ms)
+[ RUN      ] UserDataTest.AutoNUserGeom
+[       OK ] UserDataTest.AutoNUserGeom (35 ms)
+[ RUN      ] UserDataTest.AutoNUserSite
+[       OK ] UserDataTest.AutoNUserSite (32 ms)
+[ RUN      ] UserDataTest.AutoNUserCamera
+[       OK ] UserDataTest.AutoNUserCamera (33 ms)
+[ RUN      ] UserDataTest.AutoNUserTendon
+[       OK ] UserDataTest.AutoNUserTendon (34 ms)
+[ RUN      ] UserDataTest.AutoNUserActuator
+[       OK ] UserDataTest.AutoNUserActuator (31 ms)
+[ RUN      ] UserDataTest.AutoNUserSensor
+[       OK ] UserDataTest.AutoNUserSensor (28 ms)
+[ RUN      ] UserDataTest.DuplicateNames
+[       OK ] UserDataTest.DuplicateNames (2 ms)
+[----------] 9 tests from UserDataTest (265 ms total)
+
+[----------] 21 tests from FuseStaticTest
+[ RUN      ] FuseStaticTest.FuseStaticEquivalent
+[       OK ] FuseStaticTest.FuseStaticEquivalent (82 ms)
+[ RUN      ] FuseStaticTest.FuseStaticActuatorReferencedBody
+[       OK ] FuseStaticTest.FuseStaticActuatorReferencedBody (27 ms)
+[ RUN      ] FuseStaticTest.FuseStaticLightReferencedBody
+[       OK ] FuseStaticTest.FuseStaticLightReferencedBody (27 ms)
+[ RUN      ] FuseStaticTest.FuseStaticForceSensorReferencedBody
+[       OK ] FuseStaticTest.FuseStaticForceSensorReferencedBody (31 ms)
+[ RUN      ] FuseStaticTest.FuseStaticBodyIdsAfterFuse
+[       OK ] FuseStaticTest.FuseStaticBodyIdsAfterFuse (28 ms)
+[ RUN      ] FuseStaticTest.FuseStaticElementIdsAfterFuse
+[       OK ] FuseStaticTest.FuseStaticElementIdsAfterFuse (36 ms)
+[ RUN      ] FuseStaticTest.FuseStaticOperation
+[       OK ] FuseStaticTest.FuseStaticOperation (86 ms)
+[ RUN      ] FuseStaticTest.FuseStaticKeepsBody
+[       OK ] FuseStaticTest.FuseStaticKeepsBody (30 ms)
+[ RUN      ] FuseStaticTest.FuseStaticBoundMass
+[       OK ] FuseStaticTest.FuseStaticBoundMass (155 ms)
+[ RUN      ] FuseStaticTest.FuseStaticSkinReferencedBody
+[       OK ] FuseStaticTest.FuseStaticSkinReferencedBody (32 ms)
+[ RUN      ] FuseStaticTest.FuseStaticFlexReferencedBody
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@3cc70052c0 "flex 'flex' is not rigid and has no equality constraints or passive forces\nElement name 'flex', id 0, line 25")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] FuseStaticTest.FuseStaticFlexReferencedBody (29 ms)
+[ RUN      ] FuseStaticTest.FuseStaticCameraInBody
+[       OK ] FuseStaticTest.FuseStaticCameraInBody (29 ms)
+[ RUN      ] FuseStaticTest.FuseStaticLightInBody
+[       OK ] FuseStaticTest.FuseStaticLightInBody (28 ms)
+[ RUN      ] FuseStaticTest.FuseStaticFrames
+[       OK ] FuseStaticTest.FuseStaticFrames (212 ms)
+[ RUN      ] FuseStaticTest.FuseStaticInertia
+[       OK ] FuseStaticTest.FuseStaticInertia (2153 ms)
+[ RUN      ] FuseStaticTest.FuseStaticMasslessInertial
+[       OK ] FuseStaticTest.FuseStaticMasslessInertial (479 ms)
+[ RUN      ] FuseStaticTest.FuseStaticAlignFree
+[       OK ] FuseStaticTest.FuseStaticAlignFree (83 ms)
+[ RUN      ] FuseStaticTest.FuseStaticGravcomp
+[       OK ] FuseStaticTest.FuseStaticGravcomp (861 ms)
+[ RUN      ] FuseStaticTest.FuseStaticFluid
+[       OK ] FuseStaticTest.FuseStaticFluid (1109 ms)
+[ RUN      ] FuseStaticTest.FuseStaticPlugin
+[       OK ] FuseStaticTest.FuseStaticPlugin (230 ms)
+[ RUN      ] FuseStaticTest.FuseStaticSleepPolicy
+[       OK ] FuseStaticTest.FuseStaticSleepPolicy (0 ms)
+[----------] 21 tests from FuseStaticTest (5763 ms total)
+
+[----------] 9 tests from DiscardVisualTest
+[ RUN      ] DiscardVisualTest.DiscardVisualKeepsInertia
+[       OK ] DiscardVisualTest.DiscardVisualKeepsInertia (38 ms)
+[ RUN      ] DiscardVisualTest.DiscardVisualEquivalent
+[       OK ] DiscardVisualTest.DiscardVisualEquivalent (117 ms)
+[ RUN      ] DiscardVisualTest.FindElementAfterDiscard
+[       OK ] DiscardVisualTest.FindElementAfterDiscard (56 ms)
+[ RUN      ] DiscardVisualTest.DiscardVisualOperation
+[       OK ] DiscardVisualTest.DiscardVisualOperation (158 ms)
+[ RUN      ] DiscardVisualTest.DiscardVisualKeepsReferencedAssets
+[       OK ] DiscardVisualTest.DiscardVisualKeepsReferencedAssets (39 ms)
+[ RUN      ] DiscardVisualTest.DiscardVisualInertiaFromGeomTrue
+[       OK ] DiscardVisualTest.DiscardVisualInertiaFromGeomTrue (63 ms)
+[ RUN      ] DiscardVisualTest.DiscardVisualReadsAssetsIfNeeded
+[       OK ] DiscardVisualTest.DiscardVisualReadsAssetsIfNeeded (31 ms)
+[ RUN      ] DiscardVisualTest.DiscardVisualThenError
+[       OK ] DiscardVisualTest.DiscardVisualThenError (30 ms)
+[ RUN      ] DiscardVisualTest.DiscardVisualDeletesPluginInstances
+[       OK ] DiscardVisualTest.DiscardVisualDeletesPluginInstances (929 ms)
+[----------] 9 tests from DiscardVisualTest (1466 ms total)
+
+[----------] 7 tests from DedupAssetsTest
+[ RUN      ] DedupAssetsTest.DedupAssets
+[       OK ] DedupAssetsTest.DedupAssets (144 ms)
+[ RUN      ] DedupAssetsTest.DedupAssetsAfterCompile
+[       OK ] DedupAssetsTest.DedupAssetsAfterCompile (133 ms)
+[ RUN      ] DedupAssetsTest.DedupAssetsKeepsDistinct
+[       OK ] DedupAssetsTest.DedupAssetsKeepsDistinct (1493 ms)
+[ RUN      ] DedupAssetsTest.DedupAssetsKeepsProviderFiles
+[       OK ] DedupAssetsTest.DedupAssetsKeepsProviderFiles (0 ms)
+[ RUN      ] DedupAssetsTest.DedupAssetsRepeatedName
+[       OK ] DedupAssetsTest.DedupAssetsRepeatedName (0 ms)
+[ RUN      ] DedupAssetsTest.DedupAssetsOfAttachedSpec
+[       OK ] DedupAssetsTest.DedupAssetsOfAttachedSpec (0 ms)
+[ RUN      ] DedupAssetsTest.DedupAssetsAttached
+[       OK ] DedupAssetsTest.DedupAssetsAttached (152 ms)
+[----------] 7 tests from DedupAssetsTest (1925 ms total)
+
+[----------] 1 test from LengthRangeTest
+[ RUN      ] LengthRangeTest.LengthRangeThreading
+[       OK ] LengthRangeTest.LengthRangeThreading (103 ms)
+[----------] 1 test from LengthRangeTest (103 ms total)
+
+[----------] 10 tests from MujocoTest
+[ RUN      ] MujocoTest.ResolvePluginMissingInstanceThrowsError
+[       OK ] MujocoTest.ResolvePluginMissingInstanceThrowsError (0 ms)
+[ RUN      ] MujocoTest.Modeldir
+[       OK ] MujocoTest.Modeldir (15 ms)
+[ RUN      ] MujocoTest.NestedMeshDir
+[       OK ] MujocoTest.NestedMeshDir (53 ms)
+[ RUN      ] MujocoTest.PathsResolvedPerAttachedModel
+[       OK ] MujocoTest.PathsResolvedPerAttachedModel (41 ms)
+[ RUN      ] MujocoTest.PathsAbsoluteAndScheme
+[       OK ] MujocoTest.PathsAbsoluteAndScheme (21 ms)
+[ RUN      ] MujocoTest.PathsStripped
+[       OK ] MujocoTest.PathsStripped (19 ms)
+[ RUN      ] MujocoTest.TextureContentType
+[       OK ] MujocoTest.TextureContentType (20 ms)
+[ RUN      ] MujocoTest.TextureContentTypeAttached
+[       OK ] MujocoTest.TextureContentTypeAttached (38 ms)
+[ RUN      ] MujocoTest.ConvertSpringdamper
+[       OK ] MujocoTest.ConvertSpringdamper (12 ms)
+[ RUN      ] MujocoTest.DeleteJointAndActuatorKeepsKeyframes
+[       OK ] MujocoTest.DeleteJointAndActuatorKeepsKeyframes (38 ms)
+[----------] 10 tests from MujocoTest (262 ms total)
+
+[----------] 1 test from DelayBufferTest
+[ RUN      ] DelayBufferTest.ActuatorDelayBufferSizes
+[       OK ] DelayBufferTest.ActuatorDelayBufferSizes (13 ms)
+[----------] 1 test from DelayBufferTest (13 ms total)
+
+[----------] 43 tests from FrameScaleTest
+[ RUN      ] FrameScaleTest.IdentityScale
+[       OK ] FrameScaleTest.IdentityScale (37 ms)
+[ RUN      ] FrameScaleTest.Pendulum
+[       OK ] FrameScaleTest.Pendulum (36 ms)
+[ RUN      ] FrameScaleTest.NestedTranslatedFrames
+[       OK ] FrameScaleTest.NestedTranslatedFrames (11 ms)
+[ RUN      ] FrameScaleTest.MixedPolicies
+[       OK ] FrameScaleTest.MixedPolicies (25 ms)
+[ RUN      ] FrameScaleTest.MassScale
+[       OK ] FrameScaleTest.MassScale (70 ms)
+[ RUN      ] FrameScaleTest.NestedMassScale
+[       OK ] FrameScaleTest.NestedMassScale (33 ms)
+[ RUN      ] FrameScaleTest.NoAccumulation
+[       OK ] FrameScaleTest.NoAccumulation (46 ms)
+[ RUN      ] FrameScaleTest.SavesCompiled
+[       OK ] FrameScaleTest.SavesCompiled (34 ms)
+[ RUN      ] FrameScaleTest.MeshInstances
+[       OK ] FrameScaleTest.MeshInstances (38 ms)
+[ RUN      ] FrameScaleTest.MeshInstancesSave
+[       OK ] FrameScaleTest.MeshInstancesSave (66 ms)
+[ RUN      ] FrameScaleTest.MeshInstancesRecompile
+[       OK ] FrameScaleTest.MeshInstancesRecompile (124 ms)
+[ RUN      ] FrameScaleTest.MeshInstanceName
+[       OK ] FrameScaleTest.MeshInstanceName (0 ms)
+[ RUN      ] FrameScaleTest.MeshInstancesDiscardVisual
+[       OK ] FrameScaleTest.MeshInstancesDiscardVisual (34 ms)
+[ RUN      ] FrameScaleTest.MeshInstancesDelete
+[       OK ] FrameScaleTest.MeshInstancesDelete (31 ms)
+[ RUN      ] FrameScaleTest.MeshInstanceMakeFlex
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@3cc70054c0 "flex 'flex' is not rigid and has no equality constraints or passive forces\nElement name 'flex', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@3cc70054c0 "flex 'flex' is not rigid and has no equality constraints or passive forces\nElement name 'flex', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] FrameScaleTest.MeshInstanceMakeFlex (41 ms)
+[ RUN      ] FrameScaleTest.HFieldInstances
+[       OK ] FrameScaleTest.HFieldInstances (24 ms)
+[ RUN      ] FrameScaleTest.ShellMeshMass
+[       OK ] FrameScaleTest.ShellMeshMass (16 ms)
+[ RUN      ] FrameScaleTest.Flexes
+[       OK ] FrameScaleTest.Flexes (37 ms)
+[ RUN      ] FrameScaleTest.FlexSimilarity
+[       OK ] FrameScaleTest.FlexSimilarity (70 ms)
+[ RUN      ] FrameScaleTest.Skins
+[       OK ] FrameScaleTest.Skins (29 ms)
+[ RUN      ] FrameScaleTest.Similarity
+[       OK ] FrameScaleTest.Similarity (65 ms)
+[ RUN      ] FrameScaleTest.MassScaleSimilarity
+[       OK ] FrameScaleTest.MassScaleSimilarity (52 ms)
+[ RUN      ] FrameScaleTest.Actuators
+[       OK ] FrameScaleTest.Actuators (24 ms)
+[ RUN      ] FrameScaleTest.Boundary
+[       OK ] FrameScaleTest.Boundary (11 ms)
+[ RUN      ] FrameScaleTest.SimilarityWithActuators
+[       OK ] FrameScaleTest.SimilarityWithActuators (70 ms)
+[ RUN      ] FrameScaleTest.UserActuator
+[       OK ] FrameScaleTest.UserActuator (12 ms)
+[ RUN      ] FrameScaleTest.Keyframes
+[       OK ] FrameScaleTest.Keyframes (12 ms)
+[ RUN      ] FrameScaleTest.CopyBack
+[       OK ] FrameScaleTest.CopyBack (23 ms)
+[ RUN      ] FrameScaleTest.CopyBackFromtoRadius
+[       OK ] FrameScaleTest.CopyBackFromtoRadius (12 ms)
+[ RUN      ] FrameScaleTest.MassScaleCopyBack
+[       OK ] FrameScaleTest.MassScaleCopyBack (12 ms)
+[ RUN      ] FrameScaleTest.Inertials
+[       OK ] FrameScaleTest.Inertials (73 ms)
+[ RUN      ] FrameScaleTest.AnisotropicPolicy
+[       OK ] FrameScaleTest.AnisotropicPolicy (11 ms)
+[ RUN      ] FrameScaleTest.AnisotropicShapes
+[       OK ] FrameScaleTest.AnisotropicShapes (14 ms)
+[ RUN      ] FrameScaleTest.AnisotropicErrors
+[       OK ] FrameScaleTest.AnisotropicErrors (0 ms)
+[ RUN      ] FrameScaleTest.AnisotropicJoints
+[       OK ] FrameScaleTest.AnisotropicJoints (16 ms)
+[ RUN      ] FrameScaleTest.AnisotropicMesh
+[       OK ] FrameScaleTest.AnisotropicMesh (57 ms)
+[ RUN      ] FrameScaleTest.AnisotropicInertia
+[       OK ] FrameScaleTest.AnisotropicInertia (36 ms)
+[ RUN      ] FrameScaleTest.AnisotropicFromtoCopyBack
+[       OK ] FrameScaleTest.AnisotropicFromtoCopyBack (25 ms)
+[ RUN      ] FrameScaleTest.AnisotropicRoundTrip
+[       OK ] FrameScaleTest.AnisotropicRoundTrip (57 ms)
+[ RUN      ] FrameScaleTest.AnisotropicSkin
+[       OK ] FrameScaleTest.AnisotropicSkin (12 ms)
+[ RUN      ] FrameScaleTest.FlexBoxSectionSize
+[       OK ] FrameScaleTest.FlexBoxSectionSize (31 ms)
+[ RUN      ] FrameScaleTest.SiteWeldTorqueScaleAndSensors
+[       OK ] FrameScaleTest.SiteWeldTorqueScaleAndSensors (26 ms)
+[ RUN      ] FrameScaleTest.AnisotropicActuatorSensorAndDCMotorGeometry
+[       OK ] FrameScaleTest.AnisotropicActuatorSensorAndDCMotorGeometry (25 ms)
+[----------] 43 tests from FrameScaleTest (1512 ms total)
+
+[----------] 1 test from MaterialTest
+[ RUN      ] MaterialTest.TextureFromSpec
+[       OK ] MaterialTest.TextureFromSpec (27 ms)
+[----------] 1 test from MaterialTest (27 ms total)
+
+[----------] Global test environment tear-down
+[==========] 129 tests from 10 test suites ran. (12729 ms total)
+[  PASSED  ] 129 tests.

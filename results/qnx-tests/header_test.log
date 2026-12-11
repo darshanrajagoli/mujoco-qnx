@@ -1,0 +1,45 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 13 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 13 tests from HeaderTest
+[ RUN      ] HeaderTest.IntsHaveAtLeast31Bits
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] HeaderTest.IntsHaveAtLeast31Bits (5 ms)
+[ RUN      ] HeaderTest.MjOptionFields
+[       OK ] HeaderTest.MjOptionFields (0 ms)
+[ RUN      ] HeaderTest.MjStatisticFields
+[       OK ] HeaderTest.MjStatisticFields (0 ms)
+[ RUN      ] HeaderTest.MjVisualFields
+[       OK ] HeaderTest.MjVisualFields (0 ms)
+[ RUN      ] HeaderTest.MjModelIntsOrdered
+[       OK ] HeaderTest.MjModelIntsOrdered (0 ms)
+[ RUN      ] HeaderTest.MjModelPointersOrdered
+[       OK ] HeaderTest.MjModelPointersOrdered (0 ms)
+[ RUN      ] HeaderTest.MjModelSetConstOrdered
+[       OK ] HeaderTest.MjModelSetConstOrdered (0 ms)
+[ RUN      ] HeaderTest.MjDataPointersOrdered
+[       OK ] HeaderTest.MjDataPointersOrdered (0 ms)
+[ RUN      ] HeaderTest.MjDataArenaPointersSolverOrdered
+[       OK ] HeaderTest.MjDataArenaPointersSolverOrdered (0 ms)
+[ RUN      ] HeaderTest.MjDataArenaPointersDualOrdered
+[       OK ] HeaderTest.MjDataArenaPointersDualOrdered (0 ms)
+[ RUN      ] HeaderTest.MjDataArenaPointersIslandOrdered
+[       OK ] HeaderTest.MjDataArenaPointersIslandOrdered (0 ms)
+[ RUN      ] HeaderTest.MjDataScalarsOrdered
+[       OK ] HeaderTest.MjDataScalarsOrdered (0 ms)
+[ RUN      ] HeaderTest.MjDataVectorsOrdered
+[       OK ] HeaderTest.MjDataVectorsOrdered (0 ms)
+[----------] 13 tests from HeaderTest (6 ms total)
+
+[----------] Global test environment tear-down
+[==========] 13 tests from 1 test suite ran. (7 ms total)
+[  PASSED  ] 13 tests.

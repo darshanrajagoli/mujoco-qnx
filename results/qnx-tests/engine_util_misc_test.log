@@ -1,0 +1,195 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 82 tests from 5 test suites.
+[----------] Global test environment set-up.
+[----------] 33 tests from UtilMiscTest
+[ RUN      ] UtilMiscTest.PrintsMemoryWarning
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] UtilMiscTest.PrintsMemoryWarning (7 ms)
+[ RUN      ] UtilMiscTest.Sigmoid
+[       OK ] UtilMiscTest.Sigmoid (0 ms)
+[ RUN      ] UtilMiscTest.SpringDamperDampingRegimes
+[       OK ] UtilMiscTest.SpringDamperDampingRegimes (0 ms)
+[ RUN      ] UtilMiscTest.SpringDamperInvariantToTimeUnits
+[       OK ] UtilMiscTest.SpringDamperInvariantToTimeUnits (0 ms)
+[ RUN      ] UtilMiscTest.SpringDamperStrongOverdamping
+[       OK ] UtilMiscTest.SpringDamperStrongOverdamping (0 ms)
+[ RUN      ] UtilMiscTest.SpringDamperZeroStiffness
+[       OK ] UtilMiscTest.SpringDamperZeroStiffness (0 ms)
+[ RUN      ] UtilMiscTest.SpringDamperNonpositiveDamping
+[       OK ] UtilMiscTest.SpringDamperNonpositiveDamping (0 ms)
+[ RUN      ] UtilMiscTest.SphereWrap
+[       OK ] UtilMiscTest.SphereWrap (44 ms)
+[ RUN      ] UtilMiscTest.WrapInside
+[       OK ] UtilMiscTest.WrapInside (0 ms)
+[ RUN      ] UtilMiscTest.WrapCircleOnset
+[       OK ] UtilMiscTest.WrapCircleOnset (0 ms)
+[ RUN      ] UtilMiscTest.WrapCircleOnsetUlp
+[       OK ] UtilMiscTest.WrapCircleOnsetUlp (0 ms)
+[ RUN      ] UtilMiscTest.WrapCircleSidesiteFullWrap
+[       OK ] UtilMiscTest.WrapCircleSidesiteFullWrap (0 ms)
+[ RUN      ] UtilMiscTest.WrapCircleSidesiteSelectsArc
+[       OK ] UtilMiscTest.WrapCircleSidesiteSelectsArc (0 ms)
+[ RUN      ] UtilMiscTest.WrapCircleSidesiteHomotopy
+[       OK ] UtilMiscTest.WrapCircleSidesiteHomotopy (2 ms)
+[ RUN      ] UtilMiscTest.WrapCircleSidesiteNoSpuriousWrap
+[       OK ] UtilMiscTest.WrapCircleSidesiteNoSpuriousWrap (0 ms)
+[ RUN      ] UtilMiscTest.WrapCircleSidesiteThroughCenter
+[       OK ] UtilMiscTest.WrapCircleSidesiteThroughCenter (0 ms)
+[ RUN      ] UtilMiscTest.WrapCircleSidesiteContinuity
+[       OK ] UtilMiscTest.WrapCircleSidesiteContinuity (3 ms)
+[ RUN      ] UtilMiscTest.WrapChainSingleMatchesWrap
+[       OK ] UtilMiscTest.WrapChainSingleMatchesWrap (14 ms)
+[ RUN      ] UtilMiscTest.WrapChainTwoCircles
+[       OK ] UtilMiscTest.WrapChainTwoCircles (0 ms)
+[ RUN      ] UtilMiscTest.WrapChainOracle
+[       OK ] UtilMiscTest.WrapChainOracle (0 ms)
+[ RUN      ] UtilMiscTest.WrapChainPinch
+[       OK ] UtilMiscTest.WrapChainPinch (0 ms)
+[ RUN      ] UtilMiscTest.WrapChainDegenerate
+[       OK ] UtilMiscTest.WrapChainDegenerate (0 ms)
+[ RUN      ] UtilMiscTest.WrapChainCircle
+[       OK ] UtilMiscTest.WrapChainCircle (0 ms)
+[ RUN      ] UtilMiscTest.SmoothMuscleDynamics
+[       OK ] UtilMiscTest.SmoothMuscleDynamics (0 ms)
+[ RUN      ] UtilMiscTest.MuscleGainLength
+[       OK ] UtilMiscTest.MuscleGainLength (0 ms)
+[ RUN      ] UtilMiscTest.MjuSparseMap
+[       OK ] UtilMiscTest.MjuSparseMap (0 ms)
+[ RUN      ] UtilMiscTest.MjuSparseLower2SymMap
+[       OK ] UtilMiscTest.MjuSparseLower2SymMap (0 ms)
+[ RUN      ] UtilMiscTest.MjuSparseLower2SymMapPartial
+[       OK ] UtilMiscTest.MjuSparseLower2SymMapPartial (0 ms)
+[ RUN      ] UtilMiscTest.MjuIsZero
+[       OK ] UtilMiscTest.MjuIsZero (0 ms)
+[ RUN      ] UtilMiscTest.MjuIsZeroByte
+[       OK ] UtilMiscTest.MjuIsZeroByte (0 ms)
+[ RUN      ] UtilMiscTest.Round
+[       OK ] UtilMiscTest.Round (0 ms)
+[ RUN      ] UtilMiscTest.EncodeDecodePyramidDim1
+[       OK ] UtilMiscTest.EncodeDecodePyramidDim1 (0 ms)
+[ RUN      ] UtilMiscTest.Type2StrAndStr2TypeRoundTrip
+[       OK ] UtilMiscTest.Type2StrAndStr2TypeRoundTrip (0 ms)
+[----------] 33 tests from UtilMiscTest (78 ms total)
+
+[----------] 7 tests from InterpolationTest
+[ RUN      ] InterpolationTest.mju_evalBasisArray
+[       OK ] InterpolationTest.mju_evalBasisArray (0 ms)
+[ RUN      ] InterpolationTest.mju_cellLookup_SingleCell
+[       OK ] InterpolationTest.mju_cellLookup_SingleCell (0 ms)
+[ RUN      ] InterpolationTest.mju_cellLookup_MultiCell
+[       OK ] InterpolationTest.mju_cellLookup_MultiCell (0 ms)
+[ RUN      ] InterpolationTest.mju_cellLookup_Boundary
+[       OK ] InterpolationTest.mju_cellLookup_Boundary (0 ms)
+[ RUN      ] InterpolationTest.mju_cellLookup_EmptyCellExtrapolation
+[       OK ] InterpolationTest.mju_cellLookup_EmptyCellExtrapolation (0 ms)
+[ RUN      ] InterpolationTest.mju_defGradient
+[       OK ] InterpolationTest.mju_defGradient (0 ms)
+[ RUN      ] InterpolationTest.mju_flexInterpState_MultiCell
+[       OK ] InterpolationTest.mju_flexInterpState_MultiCell (0 ms)
+[----------] 7 tests from InterpolationTest (1 ms total)
+
+[----------] 24 tests from Base64Test
+[ RUN      ] Base64Test.mju_encodeBase64
+[       OK ] Base64Test.mju_encodeBase64 (0 ms)
+[ RUN      ] Base64Test.mju_encodeBase64_align0
+[       OK ] Base64Test.mju_encodeBase64_align0 (0 ms)
+[ RUN      ] Base64Test.mju_encodeBase64_align1
+[       OK ] Base64Test.mju_encodeBase64_align1 (0 ms)
+[ RUN      ] Base64Test.mju_encodeBase64_align2
+[       OK ] Base64Test.mju_encodeBase64_align2 (0 ms)
+[ RUN      ] Base64Test.mju_encodeBase64_null
+[       OK ] Base64Test.mju_encodeBase64_null (0 ms)
+[ RUN      ] Base64Test.mju_encodeBase64_ones
+[       OK ] Base64Test.mju_encodeBase64_ones (0 ms)
+[ RUN      ] Base64Test.mju_isValidBase64_emptyStr
+[       OK ] Base64Test.mju_isValidBase64_emptyStr (0 ms)
+[ RUN      ] Base64Test.mju_isValidBase64_invalid1
+[       OK ] Base64Test.mju_isValidBase64_invalid1 (0 ms)
+[ RUN      ] Base64Test.mju_isValidBase64_invalid2
+[       OK ] Base64Test.mju_isValidBase64_invalid2 (0 ms)
+[ RUN      ] Base64Test.mju_isValidBase64_invalid3
+[       OK ] Base64Test.mju_isValidBase64_invalid3 (0 ms)
+[ RUN      ] Base64Test.mju_isValidBase64_invalid5
+[       OK ] Base64Test.mju_isValidBase64_invalid5 (0 ms)
+[ RUN      ] Base64Test.mju_isValidBase64_invalid6
+[       OK ] Base64Test.mju_isValidBase64_invalid6 (0 ms)
+[ RUN      ] Base64Test.mju_isValidBase64_invalid7
+[       OK ] Base64Test.mju_isValidBase64_invalid7 (0 ms)
+[ RUN      ] Base64Test.mju_isValidBase64_valid1
+[       OK ] Base64Test.mju_isValidBase64_valid1 (0 ms)
+[ RUN      ] Base64Test.mju_isValidBase64_valid2
+[       OK ] Base64Test.mju_isValidBase64_valid2 (0 ms)
+[ RUN      ] Base64Test.mju_isValidBase64_valid3
+[       OK ] Base64Test.mju_isValidBase64_valid3 (0 ms)
+[ RUN      ] Base64Test.mju_isValidBase64_valid4
+[       OK ] Base64Test.mju_isValidBase64_valid4 (0 ms)
+[ RUN      ] Base64Test.mju_decodeBase64
+[       OK ] Base64Test.mju_decodeBase64 (0 ms)
+[ RUN      ] Base64Test.mju_decodeBase6_align0
+[       OK ] Base64Test.mju_decodeBase6_align0 (0 ms)
+[ RUN      ] Base64Test.mju_decodeBase64_align1
+[       OK ] Base64Test.mju_decodeBase64_align1 (0 ms)
+[ RUN      ] Base64Test.mju_decodeBase64_align2
+[       OK ] Base64Test.mju_decodeBase64_align2 (0 ms)
+[ RUN      ] Base64Test.mju_decodeBase64_null
+[       OK ] Base64Test.mju_decodeBase64_null (0 ms)
+[ RUN      ] Base64Test.mju_decodeBase64_ones
+[       OK ] Base64Test.mju_decodeBase64_ones (0 ms)
+[ RUN      ] Base64Test.decodeAndEncode
+[       OK ] Base64Test.decodeAndEncode (0 ms)
+[----------] 24 tests from Base64Test (2 ms total)
+
+[----------] 11 tests from HistoryTest
+[ RUN      ] HistoryTest.Init
+[       OK ] HistoryTest.Init (0 ms)
+[ RUN      ] HistoryTest.Init_Vector
+[       OK ] HistoryTest.Init_Vector (0 ms)
+[ RUN      ] HistoryTest.Append
+[       OK ] HistoryTest.Append (0 ms)
+[ RUN      ] HistoryTest.Append_Multiple
+[       OK ] HistoryTest.Append_Multiple (0 ms)
+[ RUN      ] HistoryTest.ReadVector_ExactMatch
+[       OK ] HistoryTest.ReadVector_ExactMatch (0 ms)
+[ RUN      ] HistoryTest.ReadVector_ZOH
+[       OK ] HistoryTest.ReadVector_ZOH (0 ms)
+[ RUN      ] HistoryTest.ReadVector_Linear
+[       OK ] HistoryTest.ReadVector_Linear (0 ms)
+[ RUN      ] HistoryTest.InsertOutOfOrder
+[       OK ] HistoryTest.InsertOutOfOrder (0 ms)
+[ RUN      ] HistoryTest.InsertReplaceOnCollision
+[       OK ] HistoryTest.InsertReplaceOnCollision (0 ms)
+[ RUN      ] HistoryTest.Init_NonMonotonic
+[       OK ] HistoryTest.Init_NonMonotonic (0 ms)
+[ RUN      ] HistoryTest.CubicInterpolation
+[       OK ] HistoryTest.CubicInterpolation (0 ms)
+[----------] 11 tests from HistoryTest (3 ms total)
+
+[----------] 7 tests from FaceStateTest
+[ RUN      ] FaceStateTest.NodeIndicesSingleCell
+[       OK ] FaceStateTest.NodeIndicesSingleCell (0 ms)
+[ RUN      ] FaceStateTest.NodeIndicesMultiCell
+[       OK ] FaceStateTest.NodeIndicesMultiCell (0 ms)
+[ RUN      ] FaceStateTest.NodeIndicesNonCubicGrid
+[       OK ] FaceStateTest.NodeIndicesNonCubicGrid (0 ms)
+[ RUN      ] FaceStateTest.DataGathering
+[       OK ] FaceStateTest.DataGathering (0 ms)
+[ RUN      ] FaceStateTest.IdentityRotationAxisAligned
+[       OK ] FaceStateTest.IdentityRotationAxisAligned (0 ms)
+[ RUN      ] FaceStateTest.RotatedCubeRotation
+[       OK ] FaceStateTest.RotatedCubeRotation (0 ms)
+[ RUN      ] FaceStateTest.RotationConsistencyWith3D
+[       OK ] FaceStateTest.RotationConsistencyWith3D (0 ms)
+[----------] 7 tests from FaceStateTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 82 tests from 5 test suites ran. (89 ms total)
+[  PASSED  ] 82 tests.

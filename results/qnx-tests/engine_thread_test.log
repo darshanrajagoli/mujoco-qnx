@@ -1,0 +1,31 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from ThreadTest
+[ RUN      ] ThreadTest.SingleAndMultiThreadedMatch
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] ThreadTest.SingleAndMultiThreadedMatch (1743 ms)
+[ RUN      ] ThreadTest.IslandSingleAndMultiThreadedMatch
+[       OK ] ThreadTest.IslandSingleAndMultiThreadedMatch (1524 ms)
+[ RUN      ] ThreadTest.ResetAndCopyPreserveThreadPoolAndClearStack
+[       OK ] ThreadTest.ResetAndCopyPreserveThreadPoolAndClearStack (68 ms)
+[ RUN      ] ThreadTest.DispatchTaskCountsAndStealing
+[       OK ] ThreadTest.DispatchTaskCountsAndStealing (73 ms)
+[ RUN      ] ThreadTest.DispatchMainThreadRunsTasks
+[       OK ] ThreadTest.DispatchMainThreadRunsTasks (63 ms)
+[ RUN      ] ThreadTest.DispatchStartsEachThreadOnItsHomeSlice
+[       OK ] ThreadTest.DispatchStartsEachThreadOnItsHomeSlice (57 ms)
+[----------] 6 tests from ThreadTest (3532 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (3532 ms total)
+[  PASSED  ] 6 tests.

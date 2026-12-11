@@ -1,0 +1,179 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 80 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 80 tests from MjGjkTest
+[ RUN      ] MjGjkTest.SphereSphereDist
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] MjGjkTest.SphereSphereDist (45 ms)
+[ RUN      ] MjGjkTest.SphereSphereDistCutoff
+[       OK ] MjGjkTest.SphereSphereDistCutoff (38 ms)
+[ RUN      ] MjGjkTest.SphereSphereNoDist
+[       OK ] MjGjkTest.SphereSphereNoDist (40 ms)
+[ RUN      ] MjGjkTest.SphereSphereIntersect
+[       OK ] MjGjkTest.SphereSphereIntersect (35 ms)
+[ RUN      ] MjGjkTest.BoxBoxDepth
+[       OK ] MjGjkTest.BoxBoxDepth (42 ms)
+[ RUN      ] MjGjkTest.BoxBoxDepth2
+[       OK ] MjGjkTest.BoxBoxDepth2 (37 ms)
+[ RUN      ] MjGjkTest.BoxBoxDepth3
+[       OK ] MjGjkTest.BoxBoxDepth3 (42 ms)
+[ RUN      ] MjGjkTest.BoxBoxSize05
+[       OK ] MjGjkTest.BoxBoxSize05 (38 ms)
+[ RUN      ] MjGjkTest.BoxBoxSize05b
+[       OK ] MjGjkTest.BoxBoxSize05b (43 ms)
+[ RUN      ] MjGjkTest.BoxBoxSize05c
+[       OK ] MjGjkTest.BoxBoxSize05c (36 ms)
+[ RUN      ] MjGjkTest.BoxBoxTouching
+[       OK ] MjGjkTest.BoxBoxTouching (36 ms)
+[ RUN      ] MjGjkTest.BoxBoxMultiCCD
+[       OK ] MjGjkTest.BoxBoxMultiCCD (39 ms)
+[ RUN      ] MjGjkTest.BoxBoxMultiCCD2
+[       OK ] MjGjkTest.BoxBoxMultiCCD2 (41 ms)
+[ RUN      ] MjGjkTest.BoxBoxMultiCCD3
+[       OK ] MjGjkTest.BoxBoxMultiCCD3 (40 ms)
+[ RUN      ] MjGjkTest.BoxBoxMultiCCD4
+[       OK ] MjGjkTest.BoxBoxMultiCCD4 (44 ms)
+[ RUN      ] MjGjkTest.BoxBoxMultiCCD5
+[       OK ] MjGjkTest.BoxBoxMultiCCD5 (43 ms)
+[ RUN      ] MjGjkTest.BoxBoxMultiCCD6
+[       OK ] MjGjkTest.BoxBoxMultiCCD6 (37 ms)
+[ RUN      ] MjGjkTest.BoxBoxMultiCCD7
+[       OK ] MjGjkTest.BoxBoxMultiCCD7 (37 ms)
+[ RUN      ] MjGjkTest.BoxBoxMultiCCD8
+[       OK ] MjGjkTest.BoxBoxMultiCCD8 (41 ms)
+[ RUN      ] MjGjkTest.BoxBoxMultiCCD9
+[       OK ] MjGjkTest.BoxBoxMultiCCD9 (48 ms)
+[ RUN      ] MjGjkTest.BoxBoxMultiCCD10
+[       OK ] MjGjkTest.BoxBoxMultiCCD10 (62 ms)
+[ RUN      ] MjGjkTest.BoxBoxMultiCCD11
+[       OK ] MjGjkTest.BoxBoxMultiCCD11 (59 ms)
+[ RUN      ] MjGjkTest.BoxBoxMultiCCD12
+[       OK ] MjGjkTest.BoxBoxMultiCCD12 (54 ms)
+[ RUN      ] MjGjkTest.BoxBoxMultiCCD13
+[       OK ] MjGjkTest.BoxBoxMultiCCD13 (58 ms)
+[ RUN      ] MjGjkTest.BoxBoxMultiCCD14
+[       OK ] MjGjkTest.BoxBoxMultiCCD14 (59 ms)
+[ RUN      ] MjGjkTest.BoxBoxMultiCCD15
+[       OK ] MjGjkTest.BoxBoxMultiCCD15 (53 ms)
+[ RUN      ] MjGjkTest.SmallBoxMesh
+[       OK ] MjGjkTest.SmallBoxMesh (52 ms)
+[ RUN      ] MjGjkTest.BoxMesh
+[       OK ] MjGjkTest.BoxMesh (50 ms)
+[ RUN      ] MjGjkTest.BoxMesh2
+[       OK ] MjGjkTest.BoxMesh2 (76 ms)
+[ RUN      ] MjGjkTest.BoxMeshPrune
+[       OK ] MjGjkTest.BoxMeshPrune (80 ms)
+[ RUN      ] MjGjkTest.MeshMesh
+[       OK ] MjGjkTest.MeshMesh (52 ms)
+[ RUN      ] MjGjkTest.MeshMeshPrune
+[       OK ] MjGjkTest.MeshMeshPrune (46 ms)
+[ RUN      ] MjGjkTest.BoxEdge
+[       OK ] MjGjkTest.BoxEdge (49 ms)
+[ RUN      ] MjGjkTest.BoxEdge2
+[       OK ] MjGjkTest.BoxEdge2 (50 ms)
+[ RUN      ] MjGjkTest.BoxEdgeEdge
+[       OK ] MjGjkTest.BoxEdgeEdge (42 ms)
+[ RUN      ] MjGjkTest.MeshEdge
+[       OK ] MjGjkTest.MeshEdge (41 ms)
+[ RUN      ] MjGjkTest.MeshEdge2
+[       OK ] MjGjkTest.MeshEdge2 (42 ms)
+[ RUN      ] MjGjkTest.EllipsoidEllipsoidPenetrating
+[       OK ] MjGjkTest.EllipsoidEllipsoidPenetrating (47 ms)
+[ RUN      ] MjGjkTest.EllipsoidEllipsoid
+[       OK ] MjGjkTest.EllipsoidEllipsoid (44 ms)
+[ RUN      ] MjGjkTest.EllipsoidEllipsoidSlowConvergence
+[       OK ] MjGjkTest.EllipsoidEllipsoidSlowConvergence (41 ms)
+[ RUN      ] MjGjkTest.BoxBox
+[       OK ] MjGjkTest.BoxBox (39 ms)
+[ RUN      ] MjGjkTest.BoxBoxLarge
+[       OK ] MjGjkTest.BoxBoxLarge (40 ms)
+[ RUN      ] MjGjkTest.LongBox
+[       OK ] MjGjkTest.LongBox (46 ms)
+[ RUN      ] MjGjkTest.EllipsoidEllipsoidIntersect
+[       OK ] MjGjkTest.EllipsoidEllipsoidIntersect (47 ms)
+[ RUN      ] MjGjkTest.CapsuleCapsule
+[       OK ] MjGjkTest.CapsuleCapsule (56 ms)
+[ RUN      ] MjGjkTest.CylinderBoxMargin
+[       OK ] MjGjkTest.CylinderBoxMargin (47 ms)
+[ RUN      ] MjGjkTest.BoxEdgeFlipped
+[       OK ] MjGjkTest.BoxEdgeFlipped (49 ms)
+[ RUN      ] MjGjkTest.ThinBoxGrazing
+[       OK ] MjGjkTest.ThinBoxGrazing (41 ms)
+[ RUN      ] MjGjkTest.CylinderBoxBackFaceEdge
+[       OK ] MjGjkTest.CylinderBoxBackFaceEdge (42 ms)
+[ RUN      ] MjGjkTest.CorrectFaceMultiCCD
+[       OK ] MjGjkTest.CorrectFaceMultiCCD (48 ms)
+[ RUN      ] MjGjkTest.CapsuleMeshMultiCCDShallow
+[       OK ] MjGjkTest.CapsuleMeshMultiCCDShallow (42 ms)
+[ RUN      ] MjGjkTest.CapsuleMeshMultiCCDEpaFallback
+[       OK ] MjGjkTest.CapsuleMeshMultiCCDEpaFallback (44 ms)
+[ RUN      ] MjGjkTest.CapsuleMeshMultiCCDReversed
+[       OK ] MjGjkTest.CapsuleMeshMultiCCDReversed (42 ms)
+[ RUN      ] MjGjkTest.CapsuleCylinderMultiCCD
+[       OK ] MjGjkTest.CapsuleCylinderMultiCCD (44 ms)
+[ RUN      ] MjGjkTest.CapsuleMeshMultiCCDClipped
+[       OK ] MjGjkTest.CapsuleMeshMultiCCDClipped (43 ms)
+[ RUN      ] MjGjkTest.CapsuleMeshMultiCCDTilted
+[       OK ] MjGjkTest.CapsuleMeshMultiCCDTilted (52 ms)
+[ RUN      ] MjGjkTest.Polytope3CoplanarSupport
+[       OK ] MjGjkTest.Polytope3CoplanarSupport (42 ms)
+[ RUN      ] MjGjkTest.GeomDistanceBelowTolerance
+[       OK ] MjGjkTest.GeomDistanceBelowTolerance (43 ms)
+[ RUN      ] MjGjkTest.MultiCCDEdgeClipEmpty
+[       OK ] MjGjkTest.MultiCCDEdgeClipEmpty (43 ms)
+[ RUN      ] MjGjkTest.TiltedBoxBoxMultiCCD
+[       OK ] MjGjkTest.TiltedBoxBoxMultiCCD (45 ms)
+[ RUN      ] MjGjkTest.BoxBoxMarginShallowMultiCCD
+[       OK ] MjGjkTest.BoxBoxMarginShallowMultiCCD (45 ms)
+[ RUN      ] MjGjkTest.BoxBoxMarginTouchingMultiCCD
+[       OK ] MjGjkTest.BoxBoxMarginTouchingMultiCCD (43 ms)
+[ RUN      ] MjGjkTest.BoxBoxMarginDeepMultiCCD
+[       OK ] MjGjkTest.BoxBoxMarginDeepMultiCCD (40 ms)
+[ RUN      ] MjGjkTest.BoxEdgeMarginMultiCCD
+[       OK ] MjGjkTest.BoxEdgeMarginMultiCCD (42 ms)
+[ RUN      ] MjGjkTest.CylinderBoxMarginMultiCCD
+[       OK ] MjGjkTest.CylinderBoxMarginMultiCCD (133 ms)
+[ RUN      ] MjGjkTest.CapsuleMeshMarginMultiCCD
+[       OK ] MjGjkTest.CapsuleMeshMarginMultiCCD (48 ms)
+[ RUN      ] MjGjkTest.MeshMeshMarginMultiCCD
+[       OK ] MjGjkTest.MeshMeshMarginMultiCCD (45 ms)
+[ RUN      ] MjGjkTest.TiltedBoxMeshMarginMultiCCD
+[       OK ] MjGjkTest.TiltedBoxMeshMarginMultiCCD (44 ms)
+[ RUN      ] MjGjkTest.CapsuleEllipsoidSmallSimplex
+[       OK ] MjGjkTest.CapsuleEllipsoidSmallSimplex (43 ms)
+[ RUN      ] MjGjkTest.BoxBoxMultiCCD16
+[       OK ] MjGjkTest.BoxBoxMultiCCD16 (44 ms)
+[ RUN      ] MjGjkTest.BoxBoxMultiCCD17
+[       OK ] MjGjkTest.BoxBoxMultiCCD17 (44 ms)
+[ RUN      ] MjGjkTest.BoxBoxMultiCCD18
+[       OK ] MjGjkTest.BoxBoxMultiCCD18 (41 ms)
+[ RUN      ] MjGjkTest.BoxBoxConcentric
+[       OK ] MjGjkTest.BoxBoxConcentric (43 ms)
+[ RUN      ] MjGjkTest.CylinderCylinderNearlyConcentric
+[       OK ] MjGjkTest.CylinderCylinderNearlyConcentric (48 ms)
+[ RUN      ] MjGjkTest.BoxNormalsFaceDiagonal
+[       OK ] MjGjkTest.BoxNormalsFaceDiagonal (46 ms)
+[ RUN      ] MjGjkTest.MeshBoxConcentric
+[       OK ] MjGjkTest.MeshBoxConcentric (51 ms)
+[ RUN      ] MjGjkTest.AnisotropicMeshBoxConcentric
+[       OK ] MjGjkTest.AnisotropicMeshBoxConcentric (47 ms)
+[ RUN      ] MjGjkTest.TouchingEllipsoids
+[       OK ] MjGjkTest.TouchingEllipsoids (49 ms)
+[ RUN      ] MjGjkTest.CylinderEdgeWitnessAngle
+[       OK ] MjGjkTest.CylinderEdgeWitnessAngle (48 ms)
+[ RUN      ] MjGjkTest.CylinderOnBoxAtRest
+[       OK ] MjGjkTest.CylinderOnBoxAtRest (49 ms)
+[----------] 80 tests from MjGjkTest (3809 ms total)
+
+[----------] Global test environment tear-down
+[==========] 80 tests from 1 test suite ran. (3809 ms total)
+[  PASSED  ] 80 tests.

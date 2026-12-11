@@ -1,0 +1,41 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 11 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 11 tests from MjzArchiveProviderTest
+[ RUN      ] MjzArchiveProviderTest.ProviderIsRegistered
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] MjzArchiveProviderTest.ProviderIsRegistered (8 ms)
+[ RUN      ] MjzArchiveProviderTest.OpenAndReadDiskArchiveMembers
+[       OK ] MjzArchiveProviderTest.OpenAndReadDiskArchiveMembers (9 ms)
+[ RUN      ] MjzArchiveProviderTest.OpenNonExistentMemberFails
+[       OK ] MjzArchiveProviderTest.OpenNonExistentMemberFails (2 ms)
+[ RUN      ] MjzArchiveProviderTest.OpenAndReadNonDiskArchive
+[       OK ] MjzArchiveProviderTest.OpenAndReadNonDiskArchive (36 ms)
+[ RUN      ] MjzArchiveProviderTest.RelativePathsAndPathReduction
+[       OK ] MjzArchiveProviderTest.RelativePathsAndPathReduction (3 ms)
+[ RUN      ] MjzArchiveProviderTest.DotsInDirectoryName
+[       OK ] MjzArchiveProviderTest.DotsInDirectoryName (15 ms)
+[ RUN      ] MjzArchiveProviderTest.CaseInsensitiveExtension
+[       OK ] MjzArchiveProviderTest.CaseInsensitiveExtension (0 ms)
+[ RUN      ] MjzArchiveProviderTest.BackslashSeparators
+[       OK ] MjzArchiveProviderTest.BackslashSeparators (1 ms)
+[ RUN      ] MjzArchiveProviderTest.NestedArchiveMembers
+[       OK ] MjzArchiveProviderTest.NestedArchiveMembers (6 ms)
+[ RUN      ] MjzArchiveProviderTest.ConcurrentMemberExtraction
+[       OK ] MjzArchiveProviderTest.ConcurrentMemberExtraction (5 ms)
+[ RUN      ] MjzArchiveProviderTest.OpenAndReadBufferVFSArchive
+[       OK ] MjzArchiveProviderTest.OpenAndReadBufferVFSArchive (19 ms)
+[----------] 11 tests from MjzArchiveProviderTest (109 ms total)
+
+[----------] Global test environment tear-down
+[==========] 11 tests from 1 test suite ran. (109 ms total)
+[  PASSED  ] 11 tests.

@@ -1,0 +1,41 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 15 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 15 tests from PackageUriTest
+[ RUN      ] PackageUriTest.ResolvesAmentPackage
+Plugins registered by library 'libmujoco.so':
+Plugins registered by library 'libpackage_uri.so':
+[       OK ] PackageUriTest.ResolvesAmentPackage (77 ms)
+[ RUN      ] PackageUriTest.ResolvesRosPackagePath
+[       OK ] PackageUriTest.ResolvesRosPackagePath (55 ms)
+[ RUN      ] PackageUriTest.SchemeIsCaseInsensitive
+[       OK ] PackageUriTest.SchemeIsCaseInsensitive (53 ms)
+[ RUN      ] PackageUriTest.ResolvesUrdfMesh
+[       OK ] PackageUriTest.ResolvesUrdfMesh (46 ms)
+[ RUN      ] PackageUriTest.UnknownPackageFails
+[       OK ] PackageUriTest.UnknownPackageFails (11 ms)
+[ RUN      ] PackageUriTest.MissingFileFails
+[       OK ] PackageUriTest.MissingFileFails (4 ms)
+[ RUN      ] PackageUriTest.ReadsResourceBytes
+[       OK ] PackageUriTest.ReadsResourceBytes (15 ms)
+[ RUN      ] PackageUriTest.AbsolutePathIsRejected
+[       OK ] PackageUriTest.AbsolutePathIsRejected (4 ms)
+[ RUN      ] PackageUriTest.ParentTraversalIsRejected
+[       OK ] PackageUriTest.ParentTraversalIsRejected (44 ms)
+[ RUN      ] PackageUriTest.DotDotPackageIsRejected
+[       OK ] PackageUriTest.DotDotPackageIsRejected (32 ms)
+[ RUN      ] PackageUriTest.ProviderRejectsEscapingNames
+[       OK ] PackageUriTest.ProviderRejectsEscapingNames (34 ms)
+[ RUN      ] PackageUriTest.PackageWithoutPathFails
+[       OK ] PackageUriTest.PackageWithoutPathFails (18 ms)
+[ RUN      ] PackageUriTest.ModelFileResolvesRelativeMeshThroughProvider
+[       OK ] PackageUriTest.ModelFileResolvesRelativeMeshThroughProvider (74 ms)
+[ RUN      ] PackageUriTest.StrippathPreservesHfieldUri
+[       OK ] PackageUriTest.StrippathPreservesHfieldUri (59 ms)
+[ RUN      ] PackageUriTest.ModifiedTracksFileTimestampAndPath
+[       OK ] PackageUriTest.ModifiedTracksFileTimestampAndPath (38 ms)
+[----------] 15 tests from PackageUriTest (574 ms total)
+
+[----------] Global test environment tear-down
+[==========] 15 tests from 1 test suite ran. (574 ms total)
+[  PASSED  ] 15 tests.

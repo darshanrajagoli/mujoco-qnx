@@ -1,0 +1,436 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 186 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 171 tests from MujocoTest
+[ RUN      ] MujocoTest.GetSetData
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] MujocoTest.GetSetData (15 ms)
+[ RUN      ] MujocoTest.TreeTraversal
+[       OK ] MujocoTest.TreeTraversal (31 ms)
+[ RUN      ] MujocoTest.AttachAndChildDeletion
+[       OK ] MujocoTest.AttachAndChildDeletion (0 ms)
+[ RUN      ] MujocoTest.OriginSpecInvariantToAttachment
+[       OK ] MujocoTest.OriginSpecInvariantToAttachment (0 ms)
+[ RUN      ] MujocoTest.AttachedSpecDoesNotInheritURI
+[       OK ] MujocoTest.AttachedSpecDoesNotInheritURI (31 ms)
+[ RUN      ] MujocoTest.ActivatePlugin
+[       OK ] MujocoTest.ActivatePlugin (33 ms)
+[ RUN      ] MujocoTest.DeletePlugin
+[       OK ] MujocoTest.DeletePlugin (58 ms)
+[ RUN      ] MujocoTest.SetToDCMotorNullable
+[       OK ] MujocoTest.SetToDCMotorNullable (0 ms)
+[ RUN      ] MujocoTest.SetToDCMotorDeriveKe
+[       OK ] MujocoTest.SetToDCMotorDeriveKe (0 ms)
+[ RUN      ] MujocoTest.SetToDCMotorFull
+[       OK ] MujocoTest.SetToDCMotorFull (0 ms)
+[ RUN      ] MujocoTest.SetToDCMotorLuGre
+[       OK ] MujocoTest.SetToDCMotorLuGre (0 ms)
+[ RUN      ] MujocoTest.SetToDCMotorPassiveZeroMotorconst
+[       OK ] MujocoTest.SetToDCMotorPassiveZeroMotorconst (0 ms)
+[ RUN      ] MujocoTest.SetToDCMotorThermalTimeconst
+[       OK ] MujocoTest.SetToDCMotorThermalTimeconst (0 ms)
+[ RUN      ] MujocoTest.SetToIntVelocityReportsErrors
+[       OK ] MujocoTest.SetToIntVelocityReportsErrors (0 ms)
+[ RUN      ] MujocoTest.SetToOrientation
+[       OK ] MujocoTest.SetToOrientation (0 ms)
+[ RUN      ] MujocoTest.SetToPID
+[       OK ] MujocoTest.SetToPID (0 ms)
+[ RUN      ] MujocoTest.SetToDeclaresInput
+[       OK ] MujocoTest.SetToDeclaresInput (0 ms)
+[ RUN      ] MujocoTest.SetToOwnsControlModel
+[       OK ] MujocoTest.SetToOwnsControlModel (0 ms)
+[ RUN      ] MujocoTest.AttachPlugin
+[       OK ] MujocoTest.AttachPlugin (92 ms)
+[ RUN      ] MujocoTest.DetachPlugin
+[       OK ] MujocoTest.DetachPlugin (29 ms)
+[ RUN      ] MujocoTest.DetachPluginKeepsRemainingInstances
+[       OK ] MujocoTest.DetachPluginKeepsRemainingInstances (29 ms)
+[ RUN      ] MujocoTest.DeleteBodyKeepsPluginReferencedByPointer
+[       OK ] MujocoTest.DeleteBodyKeepsPluginReferencedByPointer (32 ms)
+[ RUN      ] MujocoTest.DeleteBodyDeletesImplicitPlugins
+[       OK ] MujocoTest.DeleteBodyDeletesImplicitPlugins (598 ms)
+[ RUN      ] MujocoTest.DeleteActuatorBeforeCompileDeletesImplicitPlugin
+[       OK ] MujocoTest.DeleteActuatorBeforeCompileDeletesImplicitPlugin (86 ms)
+[ RUN      ] MujocoTest.DeleteBodyDeletesPluginReferencedByPointer
+[       OK ] MujocoTest.DeleteBodyDeletesPluginReferencedByPointer (26 ms)
+[ RUN      ] MujocoTest.DeleteActuatorKeepsSharedPlugin
+[       OK ] MujocoTest.DeleteActuatorKeepsSharedPlugin (117 ms)
+[ RUN      ] MujocoTest.DeleteBodyKeepsPluginOfDefault
+[       OK ] MujocoTest.DeleteBodyKeepsPluginOfDefault (37 ms)
+[ RUN      ] MujocoTest.DeleteBodyKeepsUnreferencedPlugin
+[       OK ] MujocoTest.DeleteBodyKeepsUnreferencedPlugin (78 ms)
+[ RUN      ] MujocoTest.BodyToFrameDeletesImplicitPlugin
+[       OK ] MujocoTest.BodyToFrameDeletesImplicitPlugin (42 ms)
+[ RUN      ] MujocoTest.AttachExplicitPlugin
+[       OK ] MujocoTest.AttachExplicitPlugin (43 ms)
+[ RUN      ] MujocoTest.ReplicatePlugin
+[       OK ] MujocoTest.ReplicatePlugin (1092 ms)
+[ RUN      ] MujocoTest.ReplicateExplicitPlugin
+[       OK ] MujocoTest.ReplicateExplicitPlugin (25 ms)
+[ RUN      ] MujocoTest.SetNameDetectsRepeatedNames
+[       OK ] MujocoTest.SetNameDetectsRepeatedNames (30 ms)
+[ RUN      ] MujocoTest.SetNameDetectsRepeatedNamesFromXML
+[       OK ] MujocoTest.SetNameDetectsRepeatedNamesFromXML (30 ms)
+[ RUN      ] MujocoTest.SignatureTracksCompilation
+[       OK ] MujocoTest.SignatureTracksCompilation (72 ms)
+[ RUN      ] MujocoTest.RecompileFails
+[       OK ] MujocoTest.RecompileFails (37 ms)
+[ RUN      ] MujocoTest.ModifyShellInertiaFails
+[       OK ] MujocoTest.ModifyShellInertiaFails (0 ms)
+[ RUN      ] MujocoTest.RecompileEditGeoms
+[       OK ] MujocoTest.RecompileEditGeoms (96 ms)
+[ RUN      ] MujocoTest.RecompileEdit
+[       OK ] MujocoTest.RecompileEdit (57 ms)
+[ RUN      ] MujocoTest.RecompileEditFrame
+[       OK ] MujocoTest.RecompileEditFrame (46 ms)
+[ RUN      ] MujocoTest.RecompileRemovedReferences
+[       OK ] MujocoTest.RecompileRemovedReferences (83 ms)
+[ RUN      ] MujocoTest.FindElementAddedAfterCompile
+[       OK ] MujocoTest.FindElementAddedAfterCompile (23 ms)
+[ RUN      ] MujocoTest.CompileLeavesSpecUnchanged
+[       OK ] MujocoTest.CompileLeavesSpecUnchanged (59 ms)
+[ RUN      ] MujocoTest.CompileKeepsPairOrder
+[       OK ] MujocoTest.CompileKeepsPairOrder (50 ms)
+[ RUN      ] MujocoTest.RecompileEditMeshFile
+[       OK ] MujocoTest.RecompileEditMeshFile (67 ms)
+[ RUN      ] MujocoTest.RecompileCompareObjCache
+[       OK ] MujocoTest.RecompileCompareObjCache (44 ms)
+[ RUN      ] MujocoTest.RecompileComparePngCache
+[       OK ] MujocoTest.RecompileComparePngCache (48 ms)
+[ RUN      ] MujocoTest.DisableCache
+[       OK ] MujocoTest.DisableCache (22 ms)
+[ RUN      ] MujocoTest.TextureFromBuffer
+[       OK ] MujocoTest.TextureFromBuffer (27 ms)
+[ RUN      ] MujocoTest.TextureBufferIsAuthored
+[       OK ] MujocoTest.TextureBufferIsAuthored (70 ms)
+[ RUN      ] MujocoTest.TextureDefaults
+[       OK ] MujocoTest.TextureDefaults (32 ms)
+[ RUN      ] MujocoTest.AttachKeepsTextureDefaults
+[       OK ] MujocoTest.AttachKeepsTextureDefaults (26 ms)
+[ RUN      ] MujocoTest.TestTextureFlip
+[       OK ] MujocoTest.TestTextureFlip (29 ms)
+[ RUN      ] MujocoTest.AttachSame
+[       OK ] MujocoTest.AttachSame (44 ms)
+[ RUN      ] MujocoTest.AttachSpatialTendonWithoutSidesite
+[       OK ] MujocoTest.AttachSpatialTendonWithoutSidesite (22 ms)
+[ RUN      ] MujocoTest.AttachSpatialTendonGitHubIssue3119
+[       OK ] MujocoTest.AttachSpatialTendonGitHubIssue3119 (24 ms)
+[ RUN      ] MujocoTest.AttachDifferent
+[       OK ] MujocoTest.AttachDifferent (51 ms)
+[ RUN      ] MujocoTest.AttachFrame
+[       OK ] MujocoTest.AttachFrame (50 ms)
+[ RUN      ] MujocoTest.AttachCompiled
+[       OK ] MujocoTest.AttachCompiled (42 ms)
+[ RUN      ] MujocoTest.DetachBody
+[       OK ] MujocoTest.DetachBody (123 ms)
+[ RUN      ] MujocoTest.DeleteBodyAfterCompile
+[       OK ] MujocoTest.DeleteBodyAfterCompile (73 ms)
+[ RUN      ] MujocoTest.DeleteFrame
+[       OK ] MujocoTest.DeleteFrame (120 ms)
+[ RUN      ] MujocoTest.DeleteFrameInertial
+[       OK ] MujocoTest.DeleteFrameInertial (44 ms)
+[ RUN      ] MujocoTest.DeleteFramePlugin
+[       OK ] MujocoTest.DeleteFramePlugin (1926 ms)
+[ RUN      ] MujocoTest.AttachToSite
+[       OK ] MujocoTest.AttachToSite (38 ms)
+[ RUN      ] MujocoTest.AttachFailureLeavesSpecs
+[       OK ] MujocoTest.AttachFailureLeavesSpecs (0 ms)
+[ RUN      ] MujocoTest.AttachWorldAndSelfReferences
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@18b6a621f0 "flex 'p-cable' is not rigid and has no equality constraints or passive forces\nElement name 'p-cable', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@18b6a621f0 "flex 'p-box' is not rigid and has no equality constraints or passive forces\nElement name 'p-box', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MujocoTest.AttachWorldAndSelfReferences (21 ms)
+[ RUN      ] MujocoTest.DeleteAndReplicateSkinFlexTuple
+[       OK ] MujocoTest.DeleteAndReplicateSkinFlexTuple (37 ms)
+[ RUN      ] MujocoTest.AttachFrameToSite
+[       OK ] MujocoTest.AttachFrameToSite (42 ms)
+[ RUN      ] MujocoTest.FailedOperationLeavesKeyframes
+[       OK ] MujocoTest.FailedOperationLeavesKeyframes (1 ms)
+[ RUN      ] MujocoTest.AdoptInertial
+[       OK ] MujocoTest.AdoptInertial (84 ms)
+[ RUN      ] MujocoTest.BodyToFrame
+[       OK ] MujocoTest.BodyToFrame (53 ms)
+[ RUN      ] MujocoTest.BodyToFrameOrientation
+[       OK ] MujocoTest.BodyToFrameOrientation (38 ms)
+[ RUN      ] MujocoTest.BodyToFrameNestedFrames
+[       OK ] MujocoTest.BodyToFrameNestedFrames (40 ms)
+[ RUN      ] MujocoTest.BodyToFrameWorld
+[       OK ] MujocoTest.BodyToFrameWorld (0 ms)
+[ RUN      ] MujocoTest.BodyToFrameWithInertial
+[       OK ] MujocoTest.BodyToFrameWithInertial (42 ms)
+[ RUN      ] MujocoTest.BodyToFrameMergeInertial
+[       OK ] MujocoTest.BodyToFrameMergeInertial (56 ms)
+[ RUN      ] MujocoTest.BodyToFrameMasslessInertialKeepsParentInertia
+[       OK ] MujocoTest.BodyToFrameMasslessInertialKeepsParentInertia (74 ms)
+[ RUN      ] MujocoTest.BodyToFrameInertialPose
+[       OK ] MujocoTest.BodyToFrameInertialPose (42 ms)
+[ RUN      ] MujocoTest.BodyToFrameInertialInFrame
+[       OK ] MujocoTest.BodyToFrameInertialInFrame (38 ms)
+[ RUN      ] MujocoTest.BodyToFrameFullInertia
+[       OK ] MujocoTest.BodyToFrameFullInertia (0 ms)
+[ RUN      ] MujocoTest.BodyToFrameInferredInertia
+[       OK ] MujocoTest.BodyToFrameInferredInertia (54 ms)
+[ RUN      ] MujocoTest.BodyToFrameStaleInferredInertia
+[       OK ] MujocoTest.BodyToFrameStaleInferredInertia (57 ms)
+[ RUN      ] MujocoTest.BodyToFrameInferredInertiaAssets
+[       OK ] MujocoTest.BodyToFrameInferredInertiaAssets (43 ms)
+[ RUN      ] MujocoTest.BodyToFrameInvalidInertial
+[       OK ] MujocoTest.BodyToFrameInvalidInertial (0 ms)
+[ RUN      ] MujocoTest.BodyToFrameAttach
+[       OK ] MujocoTest.BodyToFrameAttach (51 ms)
+[ RUN      ] MujocoTest.AttachSpecToSite
+[       OK ] MujocoTest.AttachSpecToSite (42 ms)
+[ RUN      ] MujocoTest.AttachSpecToBody
+[       OK ] MujocoTest.AttachSpecToBody (40 ms)
+[ RUN      ] MujocoTest.PreserveState
+[       OK ] MujocoTest.PreserveState (121 ms)
+[ RUN      ] MujocoTest.RecompileAttach
+[       OK ] MujocoTest.RecompileAttach (75 ms)
+[ RUN      ] MujocoTest.KeyframeActStatelessDcMotor
+[       OK ] MujocoTest.KeyframeActStatelessDcMotor (71 ms)
+[ RUN      ] MujocoTest.RecompileNewQuatActuatorCtrl
+[       OK ] MujocoTest.RecompileNewQuatActuatorCtrl (73 ms)
+[ RUN      ] MujocoTest.RecompileAttachKeepsState
+[       OK ] MujocoTest.RecompileAttachKeepsState (67 ms)
+[ RUN      ] MujocoTest.RecompileAttachByReference
+[       OK ] MujocoTest.RecompileAttachByReference (713 ms)
+[ RUN      ] MujocoTest.RecompileAttachFrameByReference
+[       OK ] MujocoTest.RecompileAttachFrameByReference (158 ms)
+[ RUN      ] MujocoTest.RecompileAttachByReferenceAgain
+[       OK ] MujocoTest.RecompileAttachByReferenceAgain (328 ms)
+[ RUN      ] MujocoTest.AttachByReferenceAgain
+[       OK ] MujocoTest.AttachByReferenceAgain (47 ms)
+[ RUN      ] MujocoTest.AttachFrameByReferenceLeavesChild
+[       OK ] MujocoTest.AttachFrameByReferenceLeavesChild (45 ms)
+[ RUN      ] MujocoTest.AttachNestedFrameToBody
+[       OK ] MujocoTest.AttachNestedFrameToBody (47 ms)
+[ RUN      ] MujocoTest.AttachSpecByReferenceAgain
+[       OK ] MujocoTest.AttachSpecByReferenceAgain (0 ms)
+[ RUN      ] MujocoTest.AttachByReferenceInParent
+[       OK ] MujocoTest.AttachByReferenceInParent (446 ms)
+[ RUN      ] MujocoTest.RecompileControlBlocks
+[       OK ] MujocoTest.RecompileControlBlocks (294 ms)
+[ RUN      ] MujocoTest.RecompileIntegrationState
+[       OK ] MujocoTest.RecompileIntegrationState (157 ms)
+[ RUN      ] MujocoTest.AttachMocap
+[       OK ] MujocoTest.AttachMocap (44 ms)
+[ RUN      ] MujocoTest.ReplicateKeyframe
+[       OK ] MujocoTest.ReplicateKeyframe (20 ms)
+[ RUN      ] MujocoTest.AttachUnnamedAssets
+[       OK ] MujocoTest.AttachUnnamedAssets (21 ms)
+[ RUN      ] MujocoTest.ApiAssetNeedsName
+[       OK ] MujocoTest.ApiAssetNeedsName (22 ms)
+[ RUN      ] MujocoTest.AttachMaterialReferences
+[       OK ] MujocoTest.AttachMaterialReferences (52 ms)
+[ RUN      ] MujocoTest.AttachSkinFromFile
+[       OK ] MujocoTest.AttachSkinFromFile (107 ms)
+[ RUN      ] MujocoTest.InitTexture
+[       OK ] MujocoTest.InitTexture (29 ms)
+[ RUN      ] MujocoTest.TestAttachNestedKeyframe
+[       OK ] MujocoTest.TestAttachNestedKeyframe (106 ms)
+[ RUN      ] MujocoTest.RepeatedAttachKeyframe
+[       OK ] MujocoTest.RepeatedAttachKeyframe (54 ms)
+[ RUN      ] MujocoTest.KeyframesSurviveTreeChanges
+[       OK ] MujocoTest.KeyframesSurviveTreeChanges (71 ms)
+[ RUN      ] MujocoTest.PendingKeyframeEdits
+[       OK ] MujocoTest.PendingKeyframeEdits (89 ms)
+[ RUN      ] MujocoTest.PendingKeyframeSurvivesCopy
+[       OK ] MujocoTest.PendingKeyframeSurvivesCopy (23 ms)
+[ RUN      ] MujocoTest.KeyframeOfCopySurvivesTreeChanges
+[       OK ] MujocoTest.KeyframeOfCopySurvivesTreeChanges (66 ms)
+[ RUN      ] MujocoTest.SaveCopyOfCompiledSpec
+[       OK ] MujocoTest.SaveCopyOfCompiledSpec (26 ms)
+[ RUN      ] MujocoTest.RecompileCopyOfCompiledSpec
+[       OK ] MujocoTest.RecompileCopyOfCompiledSpec (86 ms)
+[ RUN      ] MujocoTest.CopyOfCompiledSpecNumbersPairs
+[       OK ] MujocoTest.CopyOfCompiledSpecNumbersPairs (40 ms)
+[ RUN      ] MujocoTest.CopyOfCompiledSpecKeepsPairsAndWraps
+[       OK ] MujocoTest.CopyOfCompiledSpecKeepsPairsAndWraps (32 ms)
+[ RUN      ] MujocoTest.KeyframeSkipsJointOfChangedType
+[       OK ] MujocoTest.KeyframeSkipsJointOfChangedType (47 ms)
+[ RUN      ] MujocoTest.ResizeParentKeyframe
+[       OK ] MujocoTest.ResizeParentKeyframe (61 ms)
+[ RUN      ] MujocoTest.AttachKeepsParentKeyframe
+[       OK ] MujocoTest.AttachKeepsParentKeyframe (88 ms)
+[ RUN      ] MujocoTest.AttachLeavesKeyframeWrittenAhead
+[       OK ] MujocoTest.AttachLeavesKeyframeWrittenAhead (25 ms)
+[ RUN      ] MujocoTest.AttachThenDeleteKeepsKeyframes
+[       OK ] MujocoTest.AttachThenDeleteKeepsKeyframes (79 ms)
+[ RUN      ] MujocoTest.KeyframeSetBetweenAttachments
+[       OK ] MujocoTest.KeyframeSetBetweenAttachments (198 ms)
+[ RUN      ] MujocoTest.KeyframeLayoutAfterCompilingChange
+[       OK ] MujocoTest.KeyframeLayoutAfterCompilingChange (74 ms)
+[ RUN      ] MujocoTest.AttachThenDeleteKeepsKeyframeTime
+[       OK ] MujocoTest.AttachThenDeleteKeepsKeyframeTime (25 ms)
+[ RUN      ] MujocoTest.AttachCopyOfParentKeepsKeyframe
+[       OK ] MujocoTest.AttachCopyOfParentKeepsKeyframe (22 ms)
+[ RUN      ] MujocoTest.SelfAttachKeepsKeyframe
+[       OK ] MujocoTest.SelfAttachKeepsKeyframe (24 ms)
+[ RUN      ] MujocoTest.AttachDefaultsInParentKeyframe
+[       OK ] MujocoTest.AttachDefaultsInParentKeyframe (24 ms)
+[ RUN      ] MujocoTest.ShortKeyframeSurvivesTreeChanges
+[       OK ] MujocoTest.ShortKeyframeSurvivesTreeChanges (46 ms)
+[ RUN      ] MujocoTest.KeyframeSizeError
+[       OK ] MujocoTest.KeyframeSizeError (0 ms)
+[ RUN      ] MujocoTest.DifferentUnitsAllowed
+[       OK ] MujocoTest.DifferentUnitsAllowed (51 ms)
+[ RUN      ] MujocoTest.AttachedModelFitsGeomsWithItsOwnSettings
+[       OK ] MujocoTest.AttachedModelFitsGeomsWithItsOwnSettings (46 ms)
+[ RUN      ] MujocoTest.DifferentOptionsInAttachedFrame
+[       OK ] MujocoTest.DifferentOptionsInAttachedFrame (76 ms)
+[ RUN      ] MujocoTest.NotCopyAttachedSpec
+[       OK ] MujocoTest.NotCopyAttachedSpec (21 ms)
+[ RUN      ] MujocoTest.ApplyNameSpaceToDefaults
+[       OK ] MujocoTest.ApplyNameSpaceToDefaults (22 ms)
+[ RUN      ] MujocoTest.DetachDefault
+[       OK ] MujocoTest.DetachDefault (0 ms)
+[ RUN      ] MujocoTest.DeleteForeignDefault
+[       OK ] MujocoTest.DeleteForeignDefault (47 ms)
+[ RUN      ] MujocoTest.DeleteForeignElement
+[       OK ] MujocoTest.DeleteForeignElement (20 ms)
+[ RUN      ] MujocoTest.ErrorWhenCompilingOrphanedSpec
+[       OK ] MujocoTest.ErrorWhenCompilingOrphanedSpec (0 ms)
+[ RUN      ] MujocoTest.SetFrameReverseOrder
+[       OK ] MujocoTest.SetFrameReverseOrder (0 ms)
+[ RUN      ] MujocoTest.CopyInertialInFrame
+[       OK ] MujocoTest.CopyInertialInFrame (24 ms)
+[ RUN      ] MujocoTest.UserValue
+[       OK ] MujocoTest.UserValue (0 ms)
+[ RUN      ] MujocoTest.CompilerTimers
+[       OK ] MujocoTest.CompilerTimers (21 ms)
+[ RUN      ] MujocoTest.CompileWarningCount
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@18b6a62190 "flex 'grid' is not rigid and has no equality constraints or passive forces\nElement name 'grid', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MujocoTest.CompileWarningCount (22 ms)
+[ RUN      ] MujocoTest.CompileWarningOutOfBounds
+[       OK ] MujocoTest.CompileWarningOutOfBounds (21 ms)
+[ RUN      ] MujocoTest.RecompileClearsCompileWarnings
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@18b6a621f0 "flex 'grid' is not rigid and has no equality constraints or passive forces\nElement name 'grid', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@18b6a621f0 "flex 'grid' is not rigid and has no equality constraints or passive forces\nElement name 'grid', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MujocoTest.RecompileClearsCompileWarnings (46 ms)
+[ RUN      ] MujocoTest.LoadXMLWarningInErrorBuffer
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@18b6a620b0 "flex 'grid' is not rigid and has no equality constraints or passive forces\nElement name 'grid', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MujocoTest.LoadXMLWarningInErrorBuffer (27 ms)
+[ RUN      ] MujocoTest.CompileWarningChainedToHandler
+[       OK ] MujocoTest.CompileWarningChainedToHandler (24 ms)
+[ RUN      ] MujocoTest.WarningAccumulationAndRetrieval
+[       OK ] MujocoTest.WarningAccumulationAndRetrieval (0 ms)
+[ RUN      ] MujocoTest.CompilationWarningsClearedOnRecompile
+[       OK ] MujocoTest.CompilationWarningsClearedOnRecompile (54 ms)
+[ RUN      ] MujocoTest.MjEncodeFileWriteErrors
+[       OK ] MujocoTest.MjEncodeFileWriteErrors (25 ms)
+[ RUN      ] MujocoTest.MjEncodeErrorBufferBounds
+[       OK ] MujocoTest.MjEncodeErrorBufferBounds (0 ms)
+[ RUN      ] MujocoTest.MjEncodeNativeFormats
+[       OK ] MujocoTest.MjEncodeNativeFormats (34 ms)
+[ RUN      ] MujocoTest.AttachPreservesJointOrder
+[       OK ] MujocoTest.AttachPreservesJointOrder (47 ms)
+[ RUN      ] MujocoTest.DeleteReclaimsMemoryImmediately
+[       OK ] MujocoTest.DeleteReclaimsMemoryImmediately (0 ms)
+[ RUN      ] MujocoTest.AttachEmptyOrNullPrefixWarning
+[       OK ] MujocoTest.AttachEmptyOrNullPrefixWarning (0 ms)
+[ RUN      ] MujocoTest.RecompilePluginInitFailure
+[       OK ] MujocoTest.RecompilePluginInitFailure (68 ms)
+[ RUN      ] MujocoTest.KeyframePlasticExpandAttachScale
+[       OK ] MujocoTest.KeyframePlasticExpandAttachScale (59 ms)
+[ RUN      ] MujocoTest.KeyframePlasticScaleFlexModes
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@18b6a62000 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MujocoTest.KeyframePlasticScaleFlexModes (72 ms)
+[ RUN      ] MujocoTest.FindChildDoesNotReturnSelf
+[       OK ] MujocoTest.FindChildDoesNotReturnSelf (0 ms)
+[ RUN      ] MujocoTest.SetToMuscleNullArrayPointers
+[       OK ] MujocoTest.SetToMuscleNullArrayPointers (0 ms)
+[ RUN      ] MujocoTest.EncodeMjbContentType
+[       OK ] MujocoTest.EncodeMjbContentType (23 ms)
+[ RUN      ] MujocoTest.ReplicateFileSkinDoesNotDuplicateSkin
+[       OK ] MujocoTest.ReplicateFileSkinDoesNotDuplicateSkin (35 ms)
+[ RUN      ] MujocoTest.DeleteBodyTupleChainPreservesUnrelatedTuples
+[       OK ] MujocoTest.DeleteBodyTupleChainPreservesUnrelatedTuples (21 ms)
+[ RUN      ] MujocoTest.AttachTupleBackwardSiblingReference
+[       OK ] MujocoTest.AttachTupleBackwardSiblingReference (20 ms)
+[ RUN      ] MujocoTest.DCMotorActdimDefaultStatelessBeforeCompile
+[       OK ] MujocoTest.DCMotorActdimDefaultStatelessBeforeCompile (20 ms)
+[ RUN      ] MujocoTest.RecompileQuatActuatorMismatchedSavedCtrlKeepsIdentity
+[       OK ] MujocoTest.RecompileQuatActuatorMismatchedSavedCtrlKeepsIdentity (67 ms)
+[ RUN      ] MujocoTest.GetInStringVec
+[       OK ] MujocoTest.GetInStringVec (0 ms)
+[----------] 171 tests from MujocoTest (12241 ms total)
+
+[----------] 15 tests from CopyBackTest
+[ RUN      ] CopyBackTest.WritesChangedValues
+[       OK ] CopyBackTest.WritesChangedValues (47 ms)
+[ RUN      ] CopyBackTest.WritesPoses
+[       OK ] CopyBackTest.WritesPoses (49 ms)
+[ RUN      ] CopyBackTest.WritesPositionAndOrientationApart
+[       OK ] CopyBackTest.WritesPositionAndOrientationApart (46 ms)
+[ RUN      ] CopyBackTest.WritesShapes
+[       OK ] CopyBackTest.WritesShapes (41 ms)
+[ RUN      ] CopyBackTest.FittedGeomKeepsMaterialOfMesh
+[       OK ] CopyBackTest.FittedGeomKeepsMaterialOfMesh (39 ms)
+[ RUN      ] CopyBackTest.WritesInertia
+[       OK ] CopyBackTest.WritesInertia (78 ms)
+[ RUN      ] CopyBackTest.WritesRanges
+[       OK ] CopyBackTest.WritesRanges (88 ms)
+[ RUN      ] CopyBackTest.CopiesBackToCopy
+[       OK ] CopyBackTest.CopiesBackToCopy (21 ms)
+[ RUN      ] CopyBackTest.RefusesCopyWhichLostCompiledValues
+[       OK ] CopyBackTest.RefusesCopyWhichLostCompiledValues (42 ms)
+[ RUN      ] CopyBackTest.WritesVectors
+[       OK ] CopyBackTest.WritesVectors (38 ms)
+[ RUN      ] CopyBackTest.WritesSpringLength
+[       OK ] CopyBackTest.WritesSpringLength (48 ms)
+[ RUN      ] CopyBackTest.RefusesHeightFieldWhichIsScaledAgain
+[       OK ] CopyBackTest.RefusesHeightFieldWhichIsScaledAgain (46 ms)
+[ RUN      ] CopyBackTest.RefusesComputedAnchorOfConnect
+[       OK ] CopyBackTest.RefusesComputedAnchorOfConnect (119 ms)
+[ RUN      ] CopyBackTest.WritesPoseOfUnmarkedWeld
+[       OK ] CopyBackTest.WritesPoseOfUnmarkedWeld (119 ms)
+[ RUN      ] CopyBackTest.RefusesValuesWhichDifferBetweenDofs
+[       OK ] CopyBackTest.RefusesValuesWhichDifferBetweenDofs (40 ms)
+[----------] 15 tests from CopyBackTest (873 ms total)
+
+[----------] Global test environment tear-down
+[==========] 186 tests from 2 test suites ran. (13115 ms total)
+[  PASSED  ] 186 tests.

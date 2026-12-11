@@ -1,0 +1,31 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from EngineSortTest
+[ RUN      ] EngineSortTest.Sort
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] EngineSortTest.Sort (2 ms)
+[ RUN      ] EngineSortTest.LargeSort
+[       OK ] EngineSortTest.LargeSort (0 ms)
+[ RUN      ] EngineSortTest.SortStruct
+[       OK ] EngineSortTest.SortStruct (0 ms)
+[ RUN      ] EngineSortTest.Select
+[       OK ] EngineSortTest.Select (0 ms)
+[ RUN      ] EngineSortTest.LargeSelect
+[       OK ] EngineSortTest.LargeSelect (0 ms)
+[ RUN      ] EngineSortTest.SelectStruct
+[       OK ] EngineSortTest.SelectStruct (0 ms)
+[----------] 6 tests from EngineSortTest (3 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (3 ms total)
+[  PASSED  ] 6 tests.

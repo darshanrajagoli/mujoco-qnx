@@ -1,0 +1,383 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 62 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 62 tests from MjCollisionTest
+[ RUN      ] MjCollisionTest.AllCollisions
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] MjCollisionTest.AllCollisions (54 ms)
+[ RUN      ] MjCollisionTest.EmptyModel
+[       OK ] MjCollisionTest.EmptyModel (42 ms)
+[ RUN      ] MjCollisionTest.ContactCount
+[       OK ] MjCollisionTest.ContactCount (51 ms)
+[ RUN      ] MjCollisionTest.InGapContactsMultiGeomBody
+[       OK ] MjCollisionTest.InGapContactsMultiGeomBody (53 ms)
+[ RUN      ] MjCollisionTest.MidphaseDescendsLargerTree
+[       OK ] MjCollisionTest.MidphaseDescendsLargerTree (59 ms)
+[ RUN      ] MjCollisionTest.FilterParent
+[       OK ] MjCollisionTest.FilterParent (52 ms)
+[ RUN      ] MjCollisionTest.FilterParentDoesntAffectWorldBody
+[       OK ] MjCollisionTest.FilterParentDoesntAffectWorldBody (52 ms)
+[ RUN      ] MjCollisionTest.FilterStaticFlex
+[       OK ] MjCollisionTest.FilterStaticFlex (51 ms)
+[ RUN      ] MjCollisionTest.FilterStaticFlexSelfCollision
+[       OK ] MjCollisionTest.FilterStaticFlexSelfCollision (52 ms)
+[ RUN      ] MjCollisionTest.TestOBB
+[       OK ] MjCollisionTest.TestOBB (0 ms)
+[ RUN      ] MjCollisionTest.TestOBBMatchesReference
+[       OK ] MjCollisionTest.TestOBBMatchesReference (0 ms)
+[ RUN      ] MjCollisionTest.MidphaseMatchesAllToAllMultiGeom
+[       OK ] MjCollisionTest.MidphaseMatchesAllToAllMultiGeom (73 ms)
+[ RUN      ] MjCollisionTest.PlaneInBody
+[       OK ] MjCollisionTest.PlaneInBody (47 ms)
+[ RUN      ] MjCollisionTest.PinchingSucceeds
+[       OK ] MjCollisionTest.PinchingSucceeds (2466 ms)
+[ RUN      ] MjCollisionTest.MarginSumming
+[       OK ] MjCollisionTest.MarginSumming (50 ms)
+[ RUN      ] MjCollisionTest.MaxContact
+[       OK ] MjCollisionTest.MaxContact (58 ms)
+[ RUN      ] MjCollisionTest.VertexFlexContactsAreNotLimited
+[       OK ] MjCollisionTest.VertexFlexContactsAreNotLimited (123 ms)
+[ RUN      ] MjCollisionTest.ReducibleFlexContactLimitIsPerGeom
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c4a0e0 "flex 'box' is not rigid and has no equality constraints or passive forces\nElement name 'box', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjCollisionTest.ReducibleFlexContactLimitIsPerGeom (151 ms)
+[ RUN      ] MjCollisionTest.PassiveInterpFlexContactsAreNotLimited
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c4a100 "flex 'box' is not rigid and has no equality constraints or passive forces\nElement name 'box', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c4a100 "flex 'bot' is not rigid and has no equality constraints or passive forces\nElement name 'bot', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c4a100 "flex 'top' is not rigid and has no equality constraints or passive forces\nElement name 'top', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjCollisionTest.PassiveInterpFlexContactsAreNotLimited (256 ms)
+[ RUN      ] MjCollisionTest.Flex3DActiveLayersMidphaseDisabled
+[       OK ] MjCollisionTest.Flex3DActiveLayersMidphaseDisabled (196 ms)
+[ RUN      ] MjCollisionTest.Flex3DSphereCapsuleMatchMesh
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49ed0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49ed0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjCollisionTest.Flex3DSphereCapsuleMatchMesh (175 ms)
+[ RUN      ] MjCollisionTest.Flex3DSphereRadiusMarginMatchEllipsoid
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49f20 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49f20 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjCollisionTest.Flex3DSphereRadiusMarginMatchEllipsoid (111 ms)
+[ RUN      ] MjCollisionTest.Flex3DSphereFlatElementMatchesConvex
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49f40 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49f40 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjCollisionTest.Flex3DSphereFlatElementMatchesConvex (98 ms)
+[ RUN      ] MjCollisionTest.Flex3DSphereCenterOnFace
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49f70 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49f70 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49f70 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49f70 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49f70 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49f70 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49f70 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49f70 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49f70 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49f70 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjCollisionTest.Flex3DSphereCenterOnFace (487 ms)
+[ RUN      ] MjCollisionTest.Flex3DSphereCapsuleNearTouchingNormals
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c4a050 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c4a050 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c4a050 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjCollisionTest.Flex3DSphereCapsuleNearTouchingNormals (132 ms)
+[ RUN      ] MjCollisionTest.InterpolatedSelfCollisionNoContactsAtRest
+[       OK ] MjCollisionTest.InterpolatedSelfCollisionNoContactsAtRest (5346 ms)
+[ RUN      ] MjCollisionTest.InterpolatedSelfCollisionExcludesSharedNodes
+[       OK ] MjCollisionTest.InterpolatedSelfCollisionExcludesSharedNodes (2528 ms)
+[ RUN      ] MjCollisionTest.InterpolatedSelfCollisionMidphaseParity
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49fe0 "flex 'span' is not rigid and has no equality constraints or passive forces\nElement name 'span', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49fe0 "flex 'span' is not rigid and has no equality constraints or passive forces\nElement name 'span', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49fe0 "flex 'span' is not rigid and has no equality constraints or passive forces\nElement name 'span', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49fe0 "flex 'span' is not rigid and has no equality constraints or passive forces\nElement name 'span', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjCollisionTest.InterpolatedSelfCollisionMidphaseParity (3600 ms)
+[ RUN      ] MjCollisionTest.InterpolatedSelfCollisionBoundarySymmetry
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49ec0 "flex 'tris' is not rigid and has no equality constraints or passive forces\nElement name 'tris', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49ec0 "flex 'tris' is not rigid and has no equality constraints or passive forces\nElement name 'tris', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49ec0 "flex 'tris' is not rigid and has no equality constraints or passive forces\nElement name 'tris', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49ec0 "flex 'tris' is not rigid and has no equality constraints or passive forces\nElement name 'tris', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49ec0 "flex 'tris' is not rigid and has no equality constraints or passive forces\nElement name 'tris', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49ec0 "flex 'tris' is not rigid and has no equality constraints or passive forces\nElement name 'tris', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49ec0 "flex 'tris' is not rigid and has no equality constraints or passive forces\nElement name 'tris', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49ec0 "flex 'tris' is not rigid and has no equality constraints or passive forces\nElement name 'tris', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c49ec0 "flex 'tris' is not rigid and has no equality constraints or passive forces\nElement name 'tris', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjCollisionTest.InterpolatedSelfCollisionBoundarySymmetry (525 ms)
+[ RUN      ] MjCollisionTest.InterpolatedSelfCollisionPressedPillow
+[       OK ] MjCollisionTest.InterpolatedSelfCollisionPressedPillow (9753 ms)
+[ RUN      ] MjCollisionTest.ParallelCapsuleCapsule
+[       OK ] MjCollisionTest.ParallelCapsuleCapsule (48 ms)
+[ RUN      ] MjCollisionTest.ParallelCapsuleCapsuleOverhang
+[       OK ] MjCollisionTest.ParallelCapsuleCapsuleOverhang (45 ms)
+[ RUN      ] MjCollisionTest.MaxContactSdfPairs
+[       OK ] MjCollisionTest.MaxContactSdfPairs (274 ms)
+[ RUN      ] MjCollisionTest.FlexBVHPruningIncludesFlexGap
+[       OK ] MjCollisionTest.FlexBVHPruningIncludesFlexGap (252 ms)
+[ RUN      ] MjCollisionTest.PlaneAndSdfFlexRespectGeomBitmaskInMidphase
+[       OK ] MjCollisionTest.PlaneAndSdfFlexRespectGeomBitmaskInMidphase (276 ms)
+[ RUN      ] MjCollisionTest.ExcludeMergeAndPairOverride
+[       OK ] MjCollisionTest.ExcludeMergeAndPairOverride (70 ms)
+[ RUN      ] MjCollisionTest.NarrowphaseCCDBuffer
+[       OK ] MjCollisionTest.NarrowphaseCCDBuffer (567 ms)
+[ RUN      ] MjCollisionTest.ArenaExhaustionPrefixContactsAndUnclampedDemand
+[       OK ] MjCollisionTest.ArenaExhaustionPrefixContactsAndUnclampedDemand (47 ms)
+[ RUN      ] MjCollisionTest.SingleCollidingGeomWithVisualGeoms
+[       OK ] MjCollisionTest.SingleCollidingGeomWithVisualGeoms (46 ms)
+[ RUN      ] MjCollisionTest.ContactFilterCallbackIncludesZeroMaskGeoms
+[       OK ] MjCollisionTest.ContactFilterCallbackIncludesZeroMaskGeoms (50 ms)
+[ RUN      ] MjCollisionTest.MidphaseLeafBitmaskPrunesSubtree
+[       OK ] MjCollisionTest.MidphaseLeafBitmaskPrunesSubtree (52 ms)
+[ RUN      ] MjCollisionTest.SpeculativeFastGeomIgnoresNonCollidingGeoms
+[       OK ] MjCollisionTest.SpeculativeFastGeomIgnoresNonCollidingGeoms (50 ms)
+[ RUN      ] MjCollisionTest.BroadphaseSleepMocapAndStaticPlanes
+[       OK ] MjCollisionTest.BroadphaseSleepMocapAndStaticPlanes (46 ms)
+[ RUN      ] MjCollisionTest.BroadphaseSAPMatchesBruteForce
+[       OK ] MjCollisionTest.BroadphaseSAPMatchesBruteForce (88 ms)
+[ RUN      ] MjCollisionTest.FlexSAPSelfCollideMatchesNarrow
+[       OK ] MjCollisionTest.FlexSAPSelfCollideMatchesNarrow (108 ms)
+[ RUN      ] MjCollisionTest.HFieldSubgridAndPrismHelpers
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c4a160 "flex 'gridline_flex' is not rigid and has no equality constraints or passive forces\nElement name 'gridline_flex', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c4a160 "flex 'border_flex' is not rigid and has no equality constraints or passive forces\nElement name 'border_flex', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjCollisionTest.HFieldSubgridAndPrismHelpers (47 ms)
+[ RUN      ] MjCollisionTest.HFieldThreadedParity
+[       OK ] MjCollisionTest.HFieldThreadedParity (68 ms)
+[ RUN      ] MjCollisionTest.HFieldMaxConPairReductionAndArenaFallback
+[       OK ] MjCollisionTest.HFieldMaxConPairReductionAndArenaFallback (59 ms)
+[ RUN      ] MjCollisionTest.HFieldFlexCollisionAndPinnedSkip
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c4a190 "flex 'free_tri' is not rigid and has no equality constraints or passive forces\nElement name 'free_tri', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5eb0c4a190 "flex 'pinned_tri' is not rigid and has no equality constraints or passive forces\nElement name 'pinned_tri', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjCollisionTest.HFieldFlexCollisionAndPinnedSkip (89 ms)
+[ RUN      ] MjCollisionTest.PlaneCapsuleNearParallelFrame
+[       OK ] MjCollisionTest.PlaneCapsuleNearParallelFrame (43 ms)
+[ RUN      ] MjCollisionTest.PlaneCylinderAlignedOnTiltedPlane
+[       OK ] MjCollisionTest.PlaneCylinderAlignedOnTiltedPlane (139 ms)
+[ RUN      ] MjCollisionTest.BroadphaseRadixSortMatchesBruteForce
+[       OK ] MjCollisionTest.BroadphaseRadixSortMatchesBruteForce (239 ms)
+[ RUN      ] MjCollisionTest.BroadphaseSapRadixEdgeCases
+[       OK ] MjCollisionTest.BroadphaseSapRadixEdgeCases (377 ms)
+[ RUN      ] MjCollisionTest.BroadphaseSparseHighIdRadix
+[       OK ] MjCollisionTest.BroadphaseSparseHighIdRadix (1643 ms)
+[ RUN      ] MjCollisionTest.FlexSAPOrderedLargeMatchesNarrow
+[       OK ] MjCollisionTest.FlexSAPOrderedLargeMatchesNarrow (222 ms)
+[ RUN      ] MjCollisionTest.BroadphaseFlushZeroMarginBoxesIdentityFrame
+[       OK ] MjCollisionTest.BroadphaseFlushZeroMarginBoxesIdentityFrame (48 ms)
+[ RUN      ] MjCollisionTest.BroadphaseAlignedAndTiltedFrameMatch
+[       OK ] MjCollisionTest.BroadphaseAlignedAndTiltedFrameMatch (107 ms)
+[ RUN      ] MjCollisionTest.FlexAAMMVertexCountsAlignedAndTiltedMatch
+[       OK ] MjCollisionTest.FlexAAMMVertexCountsAlignedAndTiltedMatch (137 ms)
+[ RUN      ] MjCollisionTest.Flex2DCapsuleShaftEdgeAndCoplanar
+[       OK ] MjCollisionTest.Flex2DCapsuleShaftEdgeAndCoplanar (49 ms)
+[ RUN      ] MjCollisionTest.Flex2DCapsuleCoplanarInteriorTriangle
+[       OK ] MjCollisionTest.Flex2DCapsuleCoplanarInteriorTriangle (49 ms)
+[ RUN      ] MjCollisionTest.Flex2DCapsuleInteriorEdgeAndVFold
+[       OK ] MjCollisionTest.Flex2DCapsuleInteriorEdgeAndVFold (48 ms)
+[ RUN      ] MjCollisionTest.Flex2DCapsuleDegenerateNoNaN
+[       OK ] MjCollisionTest.Flex2DCapsuleDegenerateNoNaN (52 ms)
+[----------] 62 tests from MjCollisionTest (32123 ms total)
+
+[----------] Global test environment tear-down
+[==========] 62 tests from 1 test suite ran. (32123 ms total)
+[  PASSED  ] 62 tests.

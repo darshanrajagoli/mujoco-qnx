@@ -1,0 +1,148 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 54 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 47 tests from SensorTest
+[ RUN      ] SensorTest.DisableSensors
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] SensorTest.DisableSensors (46 ms)
+[ RUN      ] SensorTest.EnableEnergy
+[       OK ] SensorTest.EnableEnergy (51 ms)
+[ RUN      ] SensorTest.PotentialEnergy
+[       OK ] SensorTest.PotentialEnergy (41 ms)
+[ RUN      ] SensorTest.PotentialEnergyFreeJointSpring
+[       OK ] SensorTest.PotentialEnergyFreeJointSpring (44 ms)
+[ RUN      ] SensorTest.FlexEdgeSpringPotentialEnergy2D3D
+[       OK ] SensorTest.FlexEdgeSpringPotentialEnergy2D3D (45 ms)
+[ RUN      ] SensorTest.FlexEdgeSpringPotentialEnergyInterpolatedSkipped
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@1b39c49320 "flex 'test' is not rigid and has no equality constraints or passive forces\nElement name 'test', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] SensorTest.FlexEdgeSpringPotentialEnergyInterpolatedSkipped (44 ms)
+[ RUN      ] SensorTest.KineticEnergy
+[       OK ] SensorTest.KineticEnergy (45 ms)
+[ RUN      ] SensorTest.PolyStiffnessEnergy
+[       OK ] SensorTest.PolyStiffnessEnergy (40 ms)
+[ RUN      ] SensorTest.Clock
+[       OK ] SensorTest.Clock (42 ms)
+[ RUN      ] SensorTest.IntPrm
+[       OK ] SensorTest.IntPrm (61 ms)
+[ RUN      ] SensorTest.CollisionSequential
+[       OK ] SensorTest.CollisionSequential (40 ms)
+[ RUN      ] SensorTest.BadContact
+[       OK ] SensorTest.BadContact (0 ms)
+[ RUN      ] SensorTest.Contact
+[       OK ] SensorTest.Contact (81 ms)
+[ RUN      ] SensorTest.ContactSorted
+[       OK ] SensorTest.ContactSorted (54 ms)
+[ RUN      ] SensorTest.ContactSubtree
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@1b39c488a0 "Attach conflict when attaching 'Humanoid' to 'contact subtree', policy is 'warning'\ntimestep: parent has 0.002 (default), child has 0.005, keeping parent value\nzfar: parent has 50 (default), child has 30, keeping parent value")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@1b39c488a0 "Attach conflict when attaching 'Humanoid' to 'contact subtree', policy is 'warning'\ntimestep: parent has 0.002 (default), child has 0.005, keeping parent value\nzfar: parent has 50 (default), child has 30, keeping parent value")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] SensorTest.ContactSubtree (87 ms)
+[ RUN      ] SensorTest.ContactSubtreePartial
+[       OK ] SensorTest.ContactSubtreePartial (50 ms)
+[ RUN      ] SensorTest.ContactNet
+[       OK ] SensorTest.ContactNet (50 ms)
+[ RUN      ] SensorTest.ContactNetEmpty
+[       OK ] SensorTest.ContactNetEmpty (45 ms)
+[ RUN      ] SensorTest.ContactStage
+[       OK ] SensorTest.ContactStage (39 ms)
+[ RUN      ] SensorTest.ContactVelocity
+[       OK ] SensorTest.ContactVelocity (46 ms)
+[ RUN      ] SensorTest.CameraProjection
+[       OK ] SensorTest.CameraProjection (45 ms)
+[ RUN      ] SensorTest.CameraProjectionComparison
+[       OK ] SensorTest.CameraProjectionComparison (51 ms)
+[ RUN      ] SensorTest.InsideSite
+[       OK ] SensorTest.InsideSite (50 ms)
+[ RUN      ] SensorTest.InsideSiteMesh
+[       OK ] SensorTest.InsideSiteMesh (43 ms)
+[ RUN      ] SensorTest.InsideSiteEnclosed
+[       OK ] SensorTest.InsideSiteEnclosed (45 ms)
+[ RUN      ] SensorTest.RangefinderCamera
+[       OK ] SensorTest.RangefinderCamera (38 ms)
+[ RUN      ] SensorTest.RFCamera
+[       OK ] SensorTest.RFCamera (57 ms)
+[ RUN      ] SensorTest.SensorDelay
+[       OK ] SensorTest.SensorDelay (47 ms)
+[ RUN      ] SensorTest.SensorDelayLinearInterp
+[       OK ] SensorTest.SensorDelayLinearInterp (46 ms)
+[ RUN      ] SensorTest.SensorInterval
+[       OK ] SensorTest.SensorInterval (46 ms)
+[ RUN      ] SensorTest.SensorDelayInterval
+[       OK ] SensorTest.SensorDelayInterval (41 ms)
+[ RUN      ] SensorTest.SensorHistoryOnly
+[       OK ] SensorTest.SensorHistoryOnly (40 ms)
+[ RUN      ] SensorTest.SensorDelayMultiDim
+[       OK ] SensorTest.SensorDelayMultiDim (43 ms)
+[ RUN      ] SensorTest.ReadSensor
+[       OK ] SensorTest.ReadSensor (44 ms)
+[ RUN      ] SensorTest.AccelerometerAfterStep1
+[       OK ] SensorTest.AccelerometerAfterStep1 (46 ms)
+[ RUN      ] SensorTest.AccelerometerStaticAndMocap
+[       OK ] SensorTest.AccelerometerStaticAndMocap (39 ms)
+[ RUN      ] SensorTest.TactileSkipTangents
+[       OK ] SensorTest.TactileSkipTangents (44 ms)
+[ RUN      ] SensorTest.TactileCutoff
+[       OK ] SensorTest.TactileCutoff (65 ms)
+[ RUN      ] SensorTest.InsideSiteFlexBody
+[       OK ] SensorTest.InsideSiteFlexBody (63 ms)
+[ RUN      ] SensorTest.TactileMeshIdMismatchedValidator
+[       OK ] SensorTest.TactileMeshIdMismatchedValidator (30 ms)
+[ RUN      ] SensorTest.TactileRotatedGeomTangents
+[       OK ] SensorTest.TactileRotatedGeomTangents (48 ms)
+[ RUN      ] SensorTest.TactileSelfGeomExclusion
+[       OK ] SensorTest.TactileSelfGeomExclusion (48 ms)
+[ RUN      ] SensorTest.TactileSpinningContactVelocity
+[       OK ] SensorTest.TactileSpinningContactVelocity (44 ms)
+[ RUN      ] SensorTest.FlexContactSensors
+[       OK ] SensorTest.FlexContactSensors (74 ms)
+[ RUN      ] SensorTest.SleepingDelayedSensorDrainsHistory
+[       OK ] SensorTest.SleepingDelayedSensorDrainsHistory (51 ms)
+[ RUN      ] SensorTest.SleepingIntervalSensorSamples
+[       OK ] SensorTest.SleepingIntervalSensorSamples (50 ms)
+[ RUN      ] SensorTest.EnergyPosIncludesSleepingSprings
+[       OK ] SensorTest.EnergyPosIncludesSleepingSprings (42 ms)
+[----------] 47 tests from SensorTest (2267 ms total)
+
+[----------] 7 tests from RelativeFrameSensorTest
+[ RUN      ] RelativeFrameSensorTest.ReferencePosMat
+[       OK ] RelativeFrameSensorTest.ReferencePosMat (40 ms)
+[ RUN      ] RelativeFrameSensorTest.ReferenceQuatMat
+[       OK ] RelativeFrameSensorTest.ReferenceQuatMat (40 ms)
+[ RUN      ] RelativeFrameSensorTest.ReferencePosMatQuat
+[       OK ] RelativeFrameSensorTest.ReferencePosMatQuat (49 ms)
+[ RUN      ] RelativeFrameSensorTest.FrameVelLinearFixed
+[       OK ] RelativeFrameSensorTest.FrameVelLinearFixed (49 ms)
+[ RUN      ] RelativeFrameSensorTest.FrameVelAngFixed
+[       OK ] RelativeFrameSensorTest.FrameVelAngFixed (51 ms)
+[ RUN      ] RelativeFrameSensorTest.FrameVelAngOpposing
+[       OK ] RelativeFrameSensorTest.FrameVelAngOpposing (48 ms)
+[ RUN      ] RelativeFrameSensorTest.FrameVelGeneral
+[       OK ] RelativeFrameSensorTest.FrameVelGeneral (40 ms)
+[----------] 7 tests from RelativeFrameSensorTest (322 ms total)
+
+[----------] Global test environment tear-down
+[==========] 54 tests from 2 test suites ran. (2590 ms total)
+[  PASSED  ] 54 tests.

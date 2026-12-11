@@ -1,0 +1,23 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from PipelineTest
+[ RUN      ] PipelineTest.SparseDenseEquivalent
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] PipelineTest.SparseDenseEquivalent (323 ms)
+[ RUN      ] PipelineTest.DeterministicNoWarmstart
+[       OK ] PipelineTest.DeterministicNoWarmstart (447 ms)
+[----------] 2 tests from PipelineTest (771 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (771 ms total)
+[  PASSED  ] 2 tests.

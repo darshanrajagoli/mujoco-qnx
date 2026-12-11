@@ -1,0 +1,99 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 30 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 30 tests from MjvSceneTest
+[ RUN      ] MjvSceneTest.UpdateScene
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] MjvSceneTest.UpdateScene (362 ms)
+[ RUN      ] MjvSceneTest.UpdateSceneGeomsExhausted
+WARNING: Pre-allocated visual geom buffer is full. Increase maxgeom above 1.
+
+[       OK ] MjvSceneTest.UpdateSceneGeomsExhausted (298 ms)
+[ RUN      ] MjvSceneTest.PrincipalPointFrustumSign
+[       OK ] MjvSceneTest.PrincipalPointFrustumSign (42 ms)
+[ RUN      ] MjvSceneTest.CameraDistortion
+[       OK ] MjvSceneTest.CameraDistortion (45 ms)
+[ RUN      ] MjvSceneTest.InvalidFixedCamId
+[       OK ] MjvSceneTest.InvalidFixedCamId (42 ms)
+[ RUN      ] MjvSceneTest.MeshSitePreservesAuthoredFrame
+[       OK ] MjvSceneTest.MeshSitePreservesAuthoredFrame (40 ms)
+[ RUN      ] MjvSceneTest.MeshSitePreservesVisualPoseAndVolume
+[       OK ] MjvSceneTest.MeshSitePreservesVisualPoseAndVolume (48 ms)
+[ RUN      ] MjvSceneTest.TendonWrapGeodesicLength
+[       OK ] MjvSceneTest.TendonWrapGeodesicLength (45 ms)
+[ RUN      ] MjvSceneTest.SpoolTurns
+[       OK ] MjvSceneTest.SpoolTurns (48 ms)
+[ RUN      ] MjvSceneTest.SpoolIdlerTurns
+[       OK ] MjvSceneTest.SpoolIdlerTurns (48 ms)
+[ RUN      ] MjvSceneTest.SpoolSmallBuffer
+[       OK ] MjvSceneTest.SpoolSmallBuffer (48 ms)
+[ RUN      ] MjvSceneTest.FlexDim2FlatskinNormalsPointOutward
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@201e7f6550 "flex 'sheet' is not rigid and has no equality constraints or passive forces\nElement name 'sheet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjvSceneTest.FlexDim2FlatskinNormalsPointOutward (60 ms)
+[ RUN      ] MjvSceneTest.ContactSurfaceVelocityArrow
+[       OK ] MjvSceneTest.ContactSurfaceVelocityArrow (196 ms)
+[ RUN      ] MjvSceneTest.GeomCastshadow
+[       OK ] MjvSceneTest.GeomCastshadow (69 ms)
+[ RUN      ] MjvSceneTest.AddFlexBvhGeomsDoesNotLeakStack
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@201e7f6480 "flex 'soft' is not rigid and has no equality constraints or passive forces\nElement name 'soft', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjvSceneTest.AddFlexBvhGeomsDoesNotLeakStack (47 ms)
+[ RUN      ] MjvSceneTest.AddMeshBvhGeomsSkipsHfield
+[       OK ] MjvSceneTest.AddMeshBvhGeomsSkipsHfield (42 ms)
+[ RUN      ] MjvSceneTest.MakeSceneFlexDim1AllocatesZeroFaces
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@201e7f64b0 "flex 'cable' is not rigid and has no equality constraints or passive forces\nElement name 'cable', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MjvSceneTest.MakeSceneFlexDim1AllocatesZeroFaces (31 ms)
+[ RUN      ] MjvSceneTest.CatenaryTendonLabelsOnlyFirstSegment
+[       OK ] MjvSceneTest.CatenaryTendonLabelsOnlyFirstSegment (49 ms)
+[ RUN      ] MjvSceneTest.CatenaryDampedCable
+[       OK ] MjvSceneTest.CatenaryDampedCable (47 ms)
+[ RUN      ] MjvSceneTest.CatenaryTautCableFinite
+[       OK ] MjvSceneTest.CatenaryTautCableFinite (46 ms)
+[ RUN      ] MjvSceneTest.CatenaryBufferBounds
+[       OK ] MjvSceneTest.CatenaryBufferBounds (51 ms)
+[ RUN      ] MjvSceneTest.Model2RoomDoesNotScaleTranslation
+[       OK ] MjvSceneTest.Model2RoomDoesNotScaleTranslation (0 ms)
+[ RUN      ] MjvSceneTest.MovePerturbInvalidSelect
+[       OK ] MjvSceneTest.MovePerturbInvalidSelect (48 ms)
+[ RUN      ] MjvSceneTest.ApplyPerturbForceCombinesTranslateAndRotateTorque
+[       OK ] MjvSceneTest.ApplyPerturbForceCombinesTranslateAndRotateTorque (43 ms)
+[ RUN      ] MjvSceneTest.SelectRespectsCalibratedFrustumWidth
+[       OK ] MjvSceneTest.SelectRespectsCalibratedFrustumWidth (46 ms)
+[ RUN      ] MjvSceneTest.MoveCameraTurnVClampedElevationPreservesHeadpos
+[       OK ] MjvSceneTest.MoveCameraTurnVClampedElevationPreservesHeadpos (27 ms)
+[ RUN      ] MjvSceneTest.CameraOrthographicGovernedByCameraNotModel
+[       OK ] MjvSceneTest.CameraOrthographicGovernedByCameraNotModel (41 ms)
+[ RUN      ] MjvSceneTest.MjvSelectRespectsFlexAndSkinGroups
+[       OK ] MjvSceneTest.MjvSelectRespectsFlexAndSkinGroups (45 ms)
+[ RUN      ] MjvSceneTest.DefaultInitializersClearAllStructBytes
+[       OK ] MjvSceneTest.DefaultInitializersClearAllStructBytes (25 ms)
+[ RUN      ] MjvSceneTest.OptionOffsetShiftsGeomsLightsFlexAndSkin
+[       OK ] MjvSceneTest.OptionOffsetShiftsGeomsLightsFlexAndSkin (44 ms)
+[----------] 30 tests from MjvSceneTest (2043 ms total)
+
+[----------] Global test environment tear-down
+[==========] 30 tests from 1 test suite ran. (2043 ms total)
+[  PASSED  ] 30 tests.

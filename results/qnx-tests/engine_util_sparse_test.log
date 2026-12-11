@@ -1,0 +1,125 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 53 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 53 tests from EngineUtilSparseTest
+[ RUN      ] EngineUtilSparseTest.MjuDot
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] EngineUtilSparseTest.MjuDot (8 ms)
+[ RUN      ] EngineUtilSparseTest.MjuDotX3
+[       OK ] EngineUtilSparseTest.MjuDotX3 (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuDotX3AndSparseSimdParity
+[       OK ] EngineUtilSparseTest.MjuDotX3AndSparseSimdParity (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuDot2
+[       OK ] EngineUtilSparseTest.MjuDot2 (0 ms)
+[ RUN      ] EngineUtilSparseTest.CombineSparseCount
+[       OK ] EngineUtilSparseTest.CombineSparseCount (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuTranspose3by3
+[       OK ] EngineUtilSparseTest.MjuTranspose3by3 (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuTranspose1by3
+[       OK ] EngineUtilSparseTest.MjuTranspose1by3 (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuTranspose3by1
+[       OK ] EngineUtilSparseTest.MjuTranspose3by1 (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuTransposeDense
+[       OK ] EngineUtilSparseTest.MjuTransposeDense (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuTransposeSuper
+[       OK ] EngineUtilSparseTest.MjuTransposeSuper (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuTranspose1by1
+[       OK ] EngineUtilSparseTest.MjuTranspose1by1 (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuTransposeNullMatrix
+[       OK ] EngineUtilSparseTest.MjuTransposeNullMatrix (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuCompressSparse
+[       OK ] EngineUtilSparseTest.MjuCompressSparse (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSym2Dense
+[       OK ] EngineUtilSparseTest.MjuSym2Dense (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSym2DenseWithUpper
+[       OK ] EngineUtilSparseTest.MjuSym2DenseWithUpper (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparse1
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparse1 (47 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparseLower
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparseLower (43 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparse2
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparse2 (47 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparse3
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparse3 (47 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparse3b
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparse3b (41 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparse4
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparse4 (41 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparse5
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparse5 (41 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparse6
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparse6 (40 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparse7
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparse7 (43 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparse8
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparse8 (47 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparse9
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparse9 (48 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparse10
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparse10 (42 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparse11
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparse11 (45 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparse12
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparse12 (38 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparse13
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparse13 (40 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparse14
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparse14 (43 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparseSymbolic
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparseSymbolic (46 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparseSymbolicUpper
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparseSymbolicUpper (46 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparseSymbolicSupernode
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparseSymbolicSupernode (44 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparseNumeric
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparseNumeric (44 ms)
+[ RUN      ] EngineUtilSparseTest.MjuMulMatTVec
+[       OK ] EngineUtilSparseTest.MjuMulMatTVec (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuAddToSymSparse
+[       OK ] EngineUtilSparseTest.MjuAddToSymSparse (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuMulSymVecSparse
+[       OK ] EngineUtilSparseTest.MjuMulSymVecSparse (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuDenseToSparse
+[       OK ] EngineUtilSparseTest.MjuDenseToSparse (0 ms)
+[ RUN      ] EngineUtilSparseTest.MergeSorted
+[       OK ] EngineUtilSparseTest.MergeSorted (0 ms)
+[ RUN      ] EngineUtilSparseTest.BlockDiag
+[       OK ] EngineUtilSparseTest.BlockDiag (0 ms)
+[ RUN      ] EngineUtilSparseTest.BlockDiagPerm
+[       OK ] EngineUtilSparseTest.BlockDiagPerm (0 ms)
+[ RUN      ] EngineUtilSparseTest.BlockDiagLessCols
+[       OK ] EngineUtilSparseTest.BlockDiagLessCols (0 ms)
+[ RUN      ] EngineUtilSparseTest.PermuteMat
+[       OK ] EngineUtilSparseTest.PermuteMat (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparseSymbolicEmptyRowAndGuards
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparseSymbolicEmptyRowAndGuards (60 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSortSparseRowAndPermuteLowerCSR
+[       OK ] EngineUtilSparseTest.MjuSortSparseRowAndPermuteLowerCSR (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuMinDegreeGrid
+[       OK ] EngineUtilSparseTest.MjuMinDegreeGrid (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSortSparseRowLong
+[       OK ] EngineUtilSparseTest.MjuSortSparseRowLong (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuMinDegreeMultiWordAndAbort
+[       OK ] EngineUtilSparseTest.MjuMinDegreeMultiWordAndAbort (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparseSymbolicLargeSupernodes
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparseSymbolicLargeSupernodes (43 ms)
+[ RUN      ] EngineUtilSparseTest.MjuMulMatVecSparseSupernodes
+[       OK ] EngineUtilSparseTest.MjuMulMatVecSparseSupernodes (0 ms)
+[ RUN      ] EngineUtilSparseTest.MjuSqrMatTDSparseNumericSupernodeParity
+[       OK ] EngineUtilSparseTest.MjuSqrMatTDSparseNumericSupernodeParity (43 ms)
+[ RUN      ] EngineUtilSparseTest.MjuAddToSclSparseIncParity
+[       OK ] EngineUtilSparseTest.MjuAddToSclSparseIncParity (0 ms)
+[----------] 53 tests from EngineUtilSparseTest (1050 ms total)
+
+[----------] Global test environment tear-down
+[==========] 53 tests from 1 test suite ran. (1050 ms total)
+[  PASSED  ] 53 tests.

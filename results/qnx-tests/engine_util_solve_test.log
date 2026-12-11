@@ -1,0 +1,175 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 63 tests from 10 test suites.
+[----------] Global test environment set-up.
+[----------] 1 test from QCQP2Test
+[ RUN      ] QCQP2Test.DegenerateAMatrix
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] QCQP2Test.DegenerateAMatrix (3 ms)
+[----------] 1 test from QCQP2Test (4 ms total)
+
+[----------] 1 test from QCQP3Test
+[ RUN      ] QCQP3Test.DegenerateAMatrix
+[       OK ] QCQP3Test.DegenerateAMatrix (0 ms)
+[----------] 1 test from QCQP3Test (0 ms total)
+
+[----------] 8 tests from BoxQPTest
+[ RUN      ] BoxQPTest.UnboundedQP
+[       OK ] BoxQPTest.UnboundedQP (0 ms)
+[ RUN      ] BoxQPTest.LineSearchFailureRejectsCandidateAndStops
+[       OK ] BoxQPTest.LineSearchFailureRejectsCandidateAndStops (0 ms)
+[ RUN      ] BoxQPTest.LineSearchEvaluatesArmijoBeforeBacktrack
+[       OK ] BoxQPTest.LineSearchEvaluatesArmijoBeforeBacktrack (0 ms)
+[ RUN      ] BoxQPTest.UnboundedUpperTrianglePoisoned
+[       OK ] BoxQPTest.UnboundedUpperTrianglePoisoned (0 ms)
+[ RUN      ] BoxQPTest.AsymmetricUpperIgnored
+[       OK ] BoxQPTest.AsymmetricUpperIgnored (0 ms)
+[ RUN      ] BoxQPTest.UpperTrianglePoisoned
+[       OK ] BoxQPTest.UpperTrianglePoisoned (0 ms)
+[ RUN      ] BoxQPTest.BoundedQP
+[       OK ] BoxQPTest.BoundedQP (0 ms)
+[ RUN      ] BoxQPTest.BoundedQPvariations
+n=  3: average of 0.962963 factorizations
+n= 30: average of 2.96296 factorizations
+n=100: average of 3.62963 factorizations
+[       OK ] BoxQPTest.BoundedQPvariations (36 ms)
+[----------] 8 tests from BoxQPTest (38 ms total)
+
+[----------] 23 tests from QPTest
+[ RUN      ] QPTest.Unconstrained
+[       OK ] QPTest.Unconstrained (0 ms)
+[ RUN      ] QPTest.KnownSolution
+[       OK ] QPTest.KnownSolution (0 ms)
+[ RUN      ] QPTest.MatchesBoxQP
+[       OK ] QPTest.MatchesBoxQP (2 ms)
+[ RUN      ] QPTest.RandomFeasible
+[       OK ] QPTest.RandomFeasible (30 ms)
+[ RUN      ] QPTest.LowerTriangle
+[       OK ] QPTest.LowerTriangle (0 ms)
+[ RUN      ] QPTest.Workspace
+[       OK ] QPTest.Workspace (0 ms)
+[ RUN      ] QPTest.Warmstart
+[       OK ] QPTest.Warmstart (2 ms)
+[ RUN      ] QPTest.Degenerate
+[       OK ] QPTest.Degenerate (0 ms)
+[ RUN      ] QPTest.ReferenceProblems
+[       OK ] QPTest.ReferenceProblems (0 ms)
+[ RUN      ] QPTest.FullWorkingSet
+[       OK ] QPTest.FullWorkingSet (0 ms)
+[ RUN      ] QPTest.DegenerateVertex
+[       OK ] QPTest.DegenerateVertex (2 ms)
+[ RUN      ] QPTest.DeterminedByEqualities
+[       OK ] QPTest.DeterminedByEqualities (0 ms)
+[ RUN      ] QPTest.WarmstartDependent
+[       OK ] QPTest.WarmstartDependent (0 ms)
+[ RUN      ] QPTest.NearlyParallel
+[       OK ] QPTest.NearlyParallel (0 ms)
+[ RUN      ] QPTest.Failure
+[       OK ] QPTest.Failure (0 ms)
+[ RUN      ] QPTest.SingularHessian
+[       OK ] QPTest.SingularHessian (1 ms)
+[ RUN      ] QPTest.LinearProgram
+[       OK ] QPTest.LinearProgram (0 ms)
+[ RUN      ] QPTest.WeakCurvature
+[       OK ] QPTest.WeakCurvature (2 ms)
+[ RUN      ] QPTest.ScaleCovariance
+[       OK ] QPTest.ScaleCovariance (3 ms)
+[ RUN      ] QPTest.SoftKnownSolution
+[       OK ] QPTest.SoftKnownSolution (0 ms)
+[ RUN      ] QPTest.SoftDependent
+[       OK ] QPTest.SoftDependent (0 ms)
+[ RUN      ] QPTest.SoftDuplicates
+[       OK ] QPTest.SoftDuplicates (1 ms)
+[ RUN      ] QPTest.SoftInfeasible
+[       OK ] QPTest.SoftInfeasible (27 ms)
+[----------] 23 tests from QPTest (78 ms total)
+
+[----------] 6 tests from BandMatrixTest
+[ RUN      ] BandMatrixTest.Diagonal
+[       OK ] BandMatrixTest.Diagonal (0 ms)
+[ RUN      ] BandMatrixTest.Conversion
+[       OK ] BandMatrixTest.Conversion (0 ms)
+[ RUN      ] BandMatrixTest.Multiplication
+[       OK ] BandMatrixTest.Multiplication (0 ms)
+[ RUN      ] BandMatrixTest.Factorization
+[       OK ] BandMatrixTest.Factorization (0 ms)
+[ RUN      ] BandMatrixTest.Solve
+[       OK ] BandMatrixTest.Solve (0 ms)
+[ RUN      ] BandMatrixTest.CholFactorBandReturnsMinFactorizedDiag
+[       OK ] BandMatrixTest.CholFactorBandReturnsMinFactorizedDiag (0 ms)
+[----------] 6 tests from BandMatrixTest (1 ms total)
+
+[----------] 11 tests from EngineUtilSolveTest
+[ RUN      ] EngineUtilSolveTest.MjuCholFactorSymbolic
+[       OK ] EngineUtilSolveTest.MjuCholFactorSymbolic (41 ms)
+[ RUN      ] EngineUtilSolveTest.MjuCholUpdate
+[       OK ] EngineUtilSolveTest.MjuCholUpdate (0 ms)
+[ RUN      ] EngineUtilSolveTest.MjuCholUpdateParity
+[       OK ] EngineUtilSolveTest.MjuCholUpdateParity (3 ms)
+[ RUN      ] EngineUtilSolveTest.MjuCholUpdateSparse
+[       OK ] EngineUtilSolveTest.MjuCholUpdateSparse (43 ms)
+[ RUN      ] EngineUtilSolveTest.CholFactorSymbolicNumeric
+[       OK ] EngineUtilSolveTest.CholFactorSymbolicNumeric (49 ms)
+[ RUN      ] EngineUtilSolveTest.CholFactorNumericClampDecouples
+[       OK ] EngineUtilSolveTest.CholFactorNumericClampDecouples (50 ms)
+[ RUN      ] EngineUtilSolveTest.CholFactorNaNPivotClamps
+[       OK ] EngineUtilSolveTest.CholFactorNaNPivotClamps (45 ms)
+[ RUN      ] EngineUtilSolveTest.CholFactorNumericRandomTree
+[       OK ] EngineUtilSolveTest.CholFactorNumericRandomTree (153 ms)
+[ RUN      ] EngineUtilSolveTest.CholFactorNumericSupernodeNonSuffix
+[       OK ] EngineUtilSolveTest.CholFactorNumericSupernodeNonSuffix (50 ms)
+[ RUN      ] EngineUtilSolveTest.CholFactorSymbolicBlocked
+[       OK ] EngineUtilSolveTest.CholFactorSymbolicBlocked (1 ms)
+[ RUN      ] EngineUtilSolveTest.CholFactorSymbolicExactMatchesScalar
+[       OK ] EngineUtilSolveTest.CholFactorSymbolicExactMatchesScalar (51 ms)
+[----------] 11 tests from EngineUtilSolveTest (492 ms total)
+
+[----------] 8 tests from DenseLUTest
+[ RUN      ] DenseLUTest.Identity
+[       OK ] DenseLUTest.Identity (0 ms)
+[ RUN      ] DenseLUTest.SmallKnown
+[       OK ] DenseLUTest.SmallKnown (0 ms)
+[ RUN      ] DenseLUTest.RandomSPD
+[       OK ] DenseLUTest.RandomSPD (0 ms)
+[ RUN      ] DenseLUTest.RandomGeneral
+[       OK ] DenseLUTest.RandomGeneral (0 ms)
+[ RUN      ] DenseLUTest.Singular
+[       OK ] DenseLUTest.Singular (0 ms)
+[ RUN      ] DenseLUTest.Fixed6MatchesGeneric
+[       OK ] DenseLUTest.Fixed6MatchesGeneric (0 ms)
+[ RUN      ] DenseLUTest.Fixed6SingularAndInPlace
+[       OK ] DenseLUTest.Fixed6SingularAndInPlace (0 ms)
+[ RUN      ] DenseLUTest.ZeroDiagonal
+[       OK ] DenseLUTest.ZeroDiagonal (0 ms)
+[----------] 8 tests from DenseLUTest (2 ms total)
+
+[----------] 3 tests from Eig3Test
+[ RUN      ] Eig3Test.ConvergesAtAnyScale
+[       OK ] Eig3Test.ConvergesAtAnyScale (0 ms)
+[ RUN      ] Eig3Test.RepeatedEigenvalues
+[       OK ] Eig3Test.RepeatedEigenvalues (4 ms)
+[ RUN      ] Eig3Test.Tolerance
+[       OK ] Eig3Test.Tolerance (0 ms)
+[----------] 3 tests from Eig3Test (5 ms total)
+
+[----------] 1 test from DenseCholFactorTest
+[ RUN      ] DenseCholFactorTest.BitExactParityAndUpperPoisoned
+[       OK ] DenseCholFactorTest.BitExactParityAndUpperPoisoned (4 ms)
+[----------] 1 test from DenseCholFactorTest (4 ms total)
+
+[----------] 1 test from DenseCholSolveTest
+[ RUN      ] DenseCholSolveTest.SizesInPlaceAndUpperPoisoned
+[       OK ] DenseCholSolveTest.SizesInPlaceAndUpperPoisoned (0 ms)
+[----------] 1 test from DenseCholSolveTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 63 tests from 10 test suites ran. (629 ms total)
+[  PASSED  ] 63 tests.

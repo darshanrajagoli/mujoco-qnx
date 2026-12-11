@@ -1,0 +1,102 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 36 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 36 tests from SetConstTest
+[ RUN      ] SetConstTest.AccessMatchesTable
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+/home/darshan/qnx/mujoco-src/test/engine/engine_setconst_test.cc:218: Skipped
+accesses are tracked with page protection, on Linux x86-64 and macOS
+
+[  SKIPPED ] SetConstTest.AccessMatchesTable (4 ms)
+[ RUN      ] SetConstTest.AwakeActuatedJoint
+[       OK ] SetConstTest.AwakeActuatedJoint (511 ms)
+[ RUN      ] SetConstTest.AwakeActuatedSite
+[       OK ] SetConstTest.AwakeActuatedSite (32 ms)
+[ RUN      ] SetConstTest.AwakeActuatedMultiSite
+[       OK ] SetConstTest.AwakeActuatedMultiSite (32 ms)
+[ RUN      ] SetConstTest.AwakeActuatedSliderCrank
+[       OK ] SetConstTest.AwakeActuatedSliderCrank (31 ms)
+[ RUN      ] SetConstTest.AwakeActuatedSO3Refsite
+[       OK ] SetConstTest.AwakeActuatedSO3Refsite (34 ms)
+[ RUN      ] SetConstTest.AwakeActuatedBody
+[       OK ] SetConstTest.AwakeActuatedBody (40 ms)
+[ RUN      ] SetConstTest.AwakeActuatedTendon
+[       OK ] SetConstTest.AwakeActuatedTendon (51 ms)
+[ RUN      ] SetConstTest.AwakeStiffTendonMultiTree
+[       OK ] SetConstTest.AwakeStiffTendonMultiTree (57 ms)
+[ RUN      ] SetConstTest.SleepyTendonSingleTree
+[       OK ] SetConstTest.SleepyTendonSingleTree (39 ms)
+[ RUN      ] SetConstTest.SleepyTendonZeroStiffness
+[       OK ] SetConstTest.SleepyTendonZeroStiffness (33 ms)
+[ RUN      ] SetConstTest.TendonTreeId
+[       OK ] SetConstTest.TendonTreeId (40 ms)
+[ RUN      ] SetConstTest.SleepingNotAllowed
+[       OK ] SetConstTest.SleepingNotAllowed (24 ms)
+[ RUN      ] SetConstTest.DofLength
+[       OK ] SetConstTest.DofLength (38 ms)
+[ RUN      ] SetConstTest.BodySameframeRecomputed
+[       OK ] SetConstTest.BodySameframeRecomputed (48 ms)
+[ RUN      ] SetConstTest.GeomSameframeRecomputed
+[       OK ] SetConstTest.GeomSameframeRecomputed (52 ms)
+[ RUN      ] SetConstTest.SiteSameframeRecomputed
+[       OK ] SetConstTest.SiteSameframeRecomputed (78 ms)
+[ RUN      ] SetConstTest.SameframeKinematicsCorrect
+[       OK ] SetConstTest.SameframeKinematicsCorrect (75 ms)
+[ RUN      ] SetConstTest.SimpleBodyLostSameframeError
+[       OK ] SetConstTest.SimpleBodyLostSameframeError (54 ms)
+[ RUN      ] SetConstTest.DampRatioInertia
+[       OK ] SetConstTest.DampRatioInertia (35 ms)
+[ RUN      ] SetConstTest.RankDeficientBendingFactor
+[       OK ] SetConstTest.RankDeficientBendingFactor (132 ms)
+[ RUN      ] SetConstTest.GeomSizeBounds
+[       OK ] SetConstTest.GeomSizeBounds (61 ms)
+[ RUN      ] SetConstTest.MakeFlexSparseSkippedFlexPreservesRowAdr
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@45686c4dc0 "flex 'f_skipjac' is not rigid and has no equality constraints or passive forces\nElement name 'f_skipjac', id 3, line 30")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] SetConstTest.MakeFlexSparseSkippedFlexPreservesRowAdr (54 ms)
+[ RUN      ] SetConstTest.HeightFieldSizeBounds
+[       OK ] SetConstTest.HeightFieldSizeBounds (56 ms)
+[ RUN      ] SetConstTest.InertialFrameBoundingVolumes
+[       OK ] SetConstTest.InertialFrameBoundingVolumes (51 ms)
+[ RUN      ] SetConstTest.BodyMasksAndMargin
+[       OK ] SetConstTest.BodyMasksAndMargin (46 ms)
+[ RUN      ] SetConstTest.CollidingGeomOutsideBoundingVolumes
+[       OK ] SetConstTest.CollidingGeomOutsideBoundingVolumes (50 ms)
+[ RUN      ] SetConstTest.FluidAddedMass
+[       OK ] SetConstTest.FluidAddedMass (80 ms)
+[ RUN      ] SetConstTest.SleepPolicyResolvedAnew
+[       OK ] SetConstTest.SleepPolicyResolvedAnew (48 ms)
+[ RUN      ] SetConstTest.SleepingTrees
+[       OK ] SetConstTest.SleepingTrees (52 ms)
+[ RUN      ] SetConstTest.ContactsInDataIgnored
+[       OK ] SetConstTest.ContactsInDataIgnored (51 ms)
+[ RUN      ] SetConstTest.CompiledConstants
+[       OK ] SetConstTest.CompiledConstants (53 ms)
+[ RUN      ] SetConstTest.WeldPose
+[       OK ] SetConstTest.WeldPose (57 ms)
+[ RUN      ] SetConstTest.CamLightPose0PreservesData
+[       OK ] SetConstTest.CamLightPose0PreservesData (51 ms)
+[ RUN      ] SetConstTest.SetLengthRangeMapsTransmissionIds
+[       OK ] SetConstTest.SetLengthRangeMapsTransmissionIds (53 ms)
+[ RUN      ] SetConstTest.SetLengthRangeMultiOutputActuator
+[       OK ] SetConstTest.SetLengthRangeMultiOutputActuator (93 ms)
+[----------] 36 tests from SetConstTest (2331 ms total)
+
+[----------] Global test environment tear-down
+[==========] 36 tests from 1 test suite ran. (2331 ms total)
+[  PASSED  ] 35 tests.
+[  SKIPPED ] 1 test, listed below:
+[  SKIPPED ] SetConstTest.AccessMatchesTable

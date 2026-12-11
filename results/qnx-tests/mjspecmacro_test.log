@@ -1,0 +1,11 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MjspecmacroTest
+[ RUN      ] MjspecmacroTest.CompileTimeChecks
+[       OK ] MjspecmacroTest.CompileTimeChecks (0 ms)
+[----------] 1 test from MjspecmacroTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.

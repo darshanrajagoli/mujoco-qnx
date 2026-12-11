@@ -1,0 +1,233 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 107 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 107 tests from CoreSmoothTest
+[ RUN      ] CoreSmoothTest.MjDataWorldBodyValuesAreInitialized
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] CoreSmoothTest.MjDataWorldBodyValuesAreInitialized (61 ms)
+[ RUN      ] CoreSmoothTest.MjKinematicsWorldXipos
+[       OK ] CoreSmoothTest.MjKinematicsWorldXipos (45 ms)
+[ RUN      ] CoreSmoothTest.FixedTendonSortedIndices
+[       OK ] CoreSmoothTest.FixedTendonSortedIndices (47 ms)
+[ RUN      ] CoreSmoothTest.TendonJdot
+[       OK ] CoreSmoothTest.TendonJdot (252 ms)
+[ RUN      ] CoreSmoothTest.SpatialTendonSharedAncestors
+[       OK ] CoreSmoothTest.SpatialTendonSharedAncestors (74 ms)
+[ RUN      ] CoreSmoothTest.SpatialTendonSharedAncestorsChain
+[       OK ] CoreSmoothTest.SpatialTendonSharedAncestorsChain (53 ms)
+[ RUN      ] CoreSmoothTest.SpatialTendonSharedAncestorsSpool
+[       OK ] CoreSmoothTest.SpatialTendonSharedAncestorsSpool (49 ms)
+[ RUN      ] CoreSmoothTest.TendonArmature
+[       OK ] CoreSmoothTest.TendonArmature (53 ms)
+[ RUN      ] CoreSmoothTest.TendonArmatureConservesEnergy
+[       OK ] CoreSmoothTest.TendonArmatureConservesEnergy (748 ms)
+[ RUN      ] CoreSmoothTest.TendonArmatureConservesMomentum
+[       OK ] CoreSmoothTest.TendonArmatureConservesMomentum (77 ms)
+[ RUN      ] CoreSmoothTest.TendonInertiaEquivalent
+[       OK ] CoreSmoothTest.TendonInertiaEquivalent (551 ms)
+[ RUN      ] CoreSmoothTest.RnePostConnectForceSlide
+[       OK ] CoreSmoothTest.RnePostConnectForceSlide (57 ms)
+[ RUN      ] CoreSmoothTest.RnePostConnectForceSlideRotated
+[       OK ] CoreSmoothTest.RnePostConnectForceSlideRotated (54 ms)
+[ RUN      ] CoreSmoothTest.RnePostConnectForceFree
+[       OK ] CoreSmoothTest.RnePostConnectForceFree (50 ms)
+[ RUN      ] CoreSmoothTest.RnePostConnectTorque
+[       OK ] CoreSmoothTest.RnePostConnectTorque (49 ms)
+[ RUN      ] CoreSmoothTest.RnePostConnectMultipleConstraints
+[       OK ] CoreSmoothTest.RnePostConnectMultipleConstraints (59 ms)
+[ RUN      ] CoreSmoothTest.RnePostWeldForceFree
+[       OK ] CoreSmoothTest.RnePostWeldForceFree (63 ms)
+[ RUN      ] CoreSmoothTest.RnePostWeldForceFreeRotated
+[       OK ] CoreSmoothTest.RnePostWeldForceFreeRotated (57 ms)
+[ RUN      ] CoreSmoothTest.RnePostWeldForceTorqueFree
+[       OK ] CoreSmoothTest.RnePostWeldForceTorqueFree (52 ms)
+[ RUN      ] CoreSmoothTest.RnePostWeldForceTorqueFreeRotated
+[       OK ] CoreSmoothTest.RnePostWeldForceTorqueFreeRotated (59 ms)
+[ RUN      ] CoreSmoothTest.RnePostWeldForceTorqueLever
+[       OK ] CoreSmoothTest.RnePostWeldForceTorqueLever (51 ms)
+[ RUN      ] CoreSmoothTest.RnePostWeldForceTorqueLeverRotated
+[       OK ] CoreSmoothTest.RnePostWeldForceTorqueLeverRotated (53 ms)
+[ RUN      ] CoreSmoothTest.WeldRatioForceFree
+[       OK ] CoreSmoothTest.WeldRatioForceFree (59 ms)
+[ RUN      ] CoreSmoothTest.WeldRatioForceSlide
+[       OK ] CoreSmoothTest.WeldRatioForceSlide (61 ms)
+[ RUN      ] CoreSmoothTest.WeldRatioTorqueFree
+[       OK ] CoreSmoothTest.WeldRatioTorqueFree (54 ms)
+[ RUN      ] CoreSmoothTest.WeldRatioForceSlideRotated
+[       OK ] CoreSmoothTest.WeldRatioForceSlideRotated (50 ms)
+[ RUN      ] CoreSmoothTest.WeldRatioMultipleConstraints
+[       OK ] CoreSmoothTest.WeldRatioMultipleConstraints (64 ms)
+[ RUN      ] CoreSmoothTest.RnePostTendonSpring
+[       OK ] CoreSmoothTest.RnePostTendonSpring (52 ms)
+[ RUN      ] CoreSmoothTest.RnePostTendonLimit
+[       OK ] CoreSmoothTest.RnePostTendonLimit (52 ms)
+[ RUN      ] CoreSmoothTest.RnePostTendonActuator
+[       OK ] CoreSmoothTest.RnePostTendonActuator (56 ms)
+[ RUN      ] CoreSmoothTest.RnePostTendonFrictionloss
+[       OK ] CoreSmoothTest.RnePostTendonFrictionloss (52 ms)
+[ RUN      ] CoreSmoothTest.RnePostTendonEquality
+[       OK ] CoreSmoothTest.RnePostTendonEquality (58 ms)
+[ RUN      ] CoreSmoothTest.RnePostTendonPulley
+[       OK ] CoreSmoothTest.RnePostTendonPulley (55 ms)
+[ RUN      ] CoreSmoothTest.RnePostTendonWrap
+[       OK ] CoreSmoothTest.RnePostTendonWrap (56 ms)
+[ RUN      ] CoreSmoothTest.RnePostTendonFixed
+[       OK ] CoreSmoothTest.RnePostTendonFixed (45 ms)
+[ RUN      ] CoreSmoothTest.TendonChainLiftOff
+[       OK ] CoreSmoothTest.TendonChainLiftOff (40 ms)
+[ RUN      ] CoreSmoothTest.TendonChainUnroll
+[       OK ] CoreSmoothTest.TendonChainUnroll (45 ms)
+[ RUN      ] CoreSmoothTest.TendonChainTwoIdler
+[       OK ] CoreSmoothTest.TendonChainTwoIdler (67 ms)
+[ RUN      ] CoreSmoothTest.TendonChainJacobian
+[       OK ] CoreSmoothTest.TendonChainJacobian (41 ms)
+[ RUN      ] CoreSmoothTest.TendonChainTouching
+[       OK ] CoreSmoothTest.TendonChainTouching (41 ms)
+[ RUN      ] CoreSmoothTest.ChainOutOfOrderClearsIdlers
+[       OK ] CoreSmoothTest.ChainOutOfOrderClearsIdlers (152 ms)
+[ RUN      ] CoreSmoothTest.ChainVariants
+[       OK ] CoreSmoothTest.ChainVariants (68 ms)
+[ RUN      ] CoreSmoothTest.ChainVariantsJacobian
+[       OK ] CoreSmoothTest.ChainVariantsJacobian (188 ms)
+[ RUN      ] CoreSmoothTest.EqualityBodySite
+[       OK ] CoreSmoothTest.EqualityBodySite (51 ms)
+[ RUN      ] CoreSmoothTest.RnePostBodyForcesAreExternal
+[       OK ] CoreSmoothTest.RnePostBodyForcesAreExternal (56 ms)
+[ RUN      ] CoreSmoothTest.RnePostJointForcesAreInternal
+[       OK ] CoreSmoothTest.RnePostJointForcesAreInternal (40 ms)
+[ RUN      ] CoreSmoothTest.SpoolLengthMatchesTrackedWinding
+[       OK ] CoreSmoothTest.SpoolLengthMatchesTrackedWinding (278 ms)
+[ RUN      ] CoreSmoothTest.SpoolLengthMatchesShortestPath
+[       OK ] CoreSmoothTest.SpoolLengthMatchesShortestPath (443 ms)
+[ RUN      ] CoreSmoothTest.SpoolTurnsAndMomentArm
+[       OK ] CoreSmoothTest.SpoolTurnsAndMomentArm (716 ms)
+[ RUN      ] CoreSmoothTest.SpoolJacobianMatchesFiniteDifferences
+[       OK ] CoreSmoothTest.SpoolJacobianMatchesFiniteDifferences (215 ms)
+[ RUN      ] CoreSmoothTest.SpoolPayoutIsSmooth
+[       OK ] CoreSmoothTest.SpoolPayoutIsSmooth (52 ms)
+[ RUN      ] CoreSmoothTest.SpoolForcesAreExternal
+[       OK ] CoreSmoothTest.SpoolForcesAreExternal (189 ms)
+[ RUN      ] CoreSmoothTest.SpoolWinchLiftsLoad
+[       OK ] CoreSmoothTest.SpoolWinchLiftsLoad (59 ms)
+[ RUN      ] CoreSmoothTest.SpoolSiteInsideAndSetConst
+[       OK ] CoreSmoothTest.SpoolSiteInsideAndSetConst (46 ms)
+[ RUN      ] CoreSmoothTest.SpoolSetConst
+[       OK ] CoreSmoothTest.SpoolSetConst (44 ms)
+[ RUN      ] CoreSmoothTest.SpoolSetConstAxisFlip
+[       OK ] CoreSmoothTest.SpoolSetConstAxisFlip (190 ms)
+[ RUN      ] CoreSmoothTest.SpoolTurnsNearTie
+[       OK ] CoreSmoothTest.SpoolTurnsNearTie (111 ms)
+[ RUN      ] CoreSmoothTest.SpoolVariants
+[       OK ] CoreSmoothTest.SpoolVariants (88 ms)
+[ RUN      ] CoreSmoothTest.SpoolVariantsJacobian
+[       OK ] CoreSmoothTest.SpoolVariantsJacobian (187 ms)
+[ RUN      ] CoreSmoothTest.SpoolIdlerSweep
+[       OK ] CoreSmoothTest.SpoolIdlerSweep (701 ms)
+[ RUN      ] CoreSmoothTest.SpoolIdlerJacobianMatchesFiniteDifferences
+[       OK ] CoreSmoothTest.SpoolIdlerJacobianMatchesFiniteDifferences (172 ms)
+[ RUN      ] CoreSmoothTest.SpoolIdlerForcesAreExternal
+[       OK ] CoreSmoothTest.SpoolIdlerForcesAreExternal (101 ms)
+[ RUN      ] CoreSmoothTest.SpoolIdlerPaidOutKeepsSides
+[       OK ] CoreSmoothTest.SpoolIdlerPaidOutKeepsSides (98 ms)
+[ RUN      ] CoreSmoothTest.SpoolIdlerEndInsideDrum
+[       OK ] CoreSmoothTest.SpoolIdlerEndInsideDrum (89 ms)
+[ RUN      ] CoreSmoothTest.RnePostConstraintFlexstrainRowAdvance
+[       OK ] CoreSmoothTest.RnePostConstraintFlexstrainRowAdvance (55 ms)
+[ RUN      ] CoreSmoothTest.RefsiteBringsToPose
+[       OK ] CoreSmoothTest.RefsiteBringsToPose (149 ms)
+[ RUN      ] CoreSmoothTest.RefsiteConservesMomentum
+[       OK ] CoreSmoothTest.RefsiteConservesMomentum (129 ms)
+[ RUN      ] CoreSmoothTest.RefsiteTracksWindingTarget
+[       OK ] CoreSmoothTest.RefsiteTracksWindingTarget (65 ms)
+[ RUN      ] CoreSmoothTest.BallTracksWindingTarget
+[       OK ] CoreSmoothTest.BallTracksWindingTarget (64 ms)
+[ RUN      ] CoreSmoothTest.IntVelocityWindsWithBoundedAct
+[       OK ] CoreSmoothTest.IntVelocityWindsWithBoundedAct (75 ms)
+[ RUN      ] CoreSmoothTest.ForwardDoesNotMutateAct
+[       OK ] CoreSmoothTest.ForwardDoesNotMutateAct (44 ms)
+[ RUN      ] CoreSmoothTest.SO3MixedModelLayout
+[       OK ] CoreSmoothTest.SO3MixedModelLayout (57 ms)
+[ RUN      ] CoreSmoothTest.SO3RefsiteMixedAxisEquilibrium
+[       OK ] CoreSmoothTest.SO3RefsiteMixedAxisEquilibrium (65 ms)
+[ RUN      ] CoreSmoothTest.SO3RefsiteTracksMixedWindingTarget
+[       OK ] CoreSmoothTest.SO3RefsiteTracksMixedWindingTarget (84 ms)
+[ RUN      ] CoreSmoothTest.SO3BallMixedAxisContrast
+[       OK ] CoreSmoothTest.SO3BallMixedAxisContrast (58 ms)
+[ RUN      ] CoreSmoothTest.SO3LargeAngleConvergence
+[       OK ] CoreSmoothTest.SO3LargeAngleConvergence (129 ms)
+[ RUN      ] CoreSmoothTest.SO3QuatNeutralCtrl
+[       OK ] CoreSmoothTest.SO3QuatNeutralCtrl (56 ms)
+[ RUN      ] CoreSmoothTest.ActuatorInputNames
+[       OK ] CoreSmoothTest.ActuatorInputNames (47 ms)
+[ RUN      ] CoreSmoothTest.SO3IntVelocityWindsWithBoundedAct
+[       OK ] CoreSmoothTest.SO3IntVelocityWindsWithBoundedAct (74 ms)
+[ RUN      ] CoreSmoothTest.SO3CompileErrors
+[       OK ] CoreSmoothTest.SO3CompileErrors (0 ms)
+[ RUN      ] CoreSmoothTest.SO3ForcerangeClampsNorm
+[       OK ] CoreSmoothTest.SO3ForcerangeClampsNorm (46 ms)
+[ RUN      ] CoreSmoothTest.SO3QuatSetpoint
+[       OK ] CoreSmoothTest.SO3QuatSetpoint (91 ms)
+[ RUN      ] CoreSmoothTest.SO3QuatSetpointRequiresStateless
+[       OK ] CoreSmoothTest.SO3QuatSetpointRequiresStateless (0 ms)
+[ RUN      ] CoreSmoothTest.PidMatchesPositionServo
+[       OK ] CoreSmoothTest.PidMatchesPositionServo (43 ms)
+[ RUN      ] CoreSmoothTest.PidVelocitySetpoint
+[       OK ] CoreSmoothTest.PidVelocitySetpoint (42 ms)
+[ RUN      ] CoreSmoothTest.PidFeedforward
+[       OK ] CoreSmoothTest.PidFeedforward (44 ms)
+[ RUN      ] CoreSmoothTest.PidInputSubsets
+[       OK ] CoreSmoothTest.PidInputSubsets (49 ms)
+[ RUN      ] CoreSmoothTest.PidIntegralAction
+[       OK ] CoreSmoothTest.PidIntegralAction (127 ms)
+[ RUN      ] CoreSmoothTest.PidSlewRateLimit
+[       OK ] CoreSmoothTest.PidSlewRateLimit (62 ms)
+[ RUN      ] CoreSmoothTest.PidTracksWindingTarget
+[       OK ] CoreSmoothTest.PidTracksWindingTarget (65 ms)
+[ RUN      ] CoreSmoothTest.PidDefaultsAndRoundtrip
+[       OK ] CoreSmoothTest.PidDefaultsAndRoundtrip (60 ms)
+[ RUN      ] CoreSmoothTest.FactorI
+[       OK ] CoreSmoothTest.FactorI (45 ms)
+[ RUN      ] CoreSmoothTest.SubtreeVelSleepingChildAngularMomentum
+[       OK ] CoreSmoothTest.SubtreeVelSleepingChildAngularMomentum (78 ms)
+[ RUN      ] CoreSmoothTest.TendonArmatureAndBiasSkipSleepingDof
+[       OK ] CoreSmoothTest.TendonArmatureAndBiasSkipSleepingDof (43 ms)
+[ RUN      ] CoreSmoothTest.RnePopulatesCallerBufferWhenSleeping
+[       OK ] CoreSmoothTest.RnePopulatesCallerBufferWhenSleeping (84 ms)
+[ RUN      ] CoreSmoothTest.TendonBiasTwoTreeArmatureInversePopulatesSleepingDof
+[       OK ] CoreSmoothTest.TendonBiasTwoTreeArmatureInversePopulatesSleepingDof (86 ms)
+[ RUN      ] CoreSmoothTest.DynamicSleepRneCallerBufferMatchesZeroVelocity
+[       OK ] CoreSmoothTest.DynamicSleepRneCallerBufferMatchesZeroVelocity (88 ms)
+[ RUN      ] CoreSmoothTest.SolveLD
+[       OK ] CoreSmoothTest.SolveLD (52 ms)
+[ RUN      ] CoreSmoothTest.SolveLDmultipleVectors
+[       OK ] CoreSmoothTest.SolveLDmultipleVectors (55 ms)
+[ RUN      ] CoreSmoothTest.SolveM2
+[       OK ] CoreSmoothTest.SolveM2 (51 ms)
+[ RUN      ] CoreSmoothTest.FactorMClampsSingularPivotAndWarns
+[       OK ] CoreSmoothTest.FactorMClampsSingularPivotAndWarns (42 ms)
+[ RUN      ] CoreSmoothTest.FactorIMatchesReference
+[       OK ] CoreSmoothTest.FactorIMatchesReference (97 ms)
+[ RUN      ] CoreSmoothTest.FactorIDiagonalAndChainClamping
+[       OK ] CoreSmoothTest.FactorIDiagonalAndChainClamping (45 ms)
+[ RUN      ] CoreSmoothTest.KinematicsQuatsMatchMats
+[       OK ] CoreSmoothTest.KinematicsQuatsMatchMats (44 ms)
+[ RUN      ] CoreSmoothTest.SliderCrankAfterOrientationActuatorUsesOwnCranklength
+[       OK ] CoreSmoothTest.SliderCrankAfterOrientationActuatorUsesOwnCranklength (42 ms)
+[ RUN      ] CoreSmoothTest.DynamicBVHRefitMatchesLeafBounds
+[       OK ] CoreSmoothTest.DynamicBVHRefitMatchesLeafBounds (63 ms)
+[ RUN      ] CoreSmoothTest.SpoolAnchorBodyMismatchNoOOB
+[       OK ] CoreSmoothTest.SpoolAnchorBodyMismatchNoOOB (61 ms)
+[----------] 107 tests from CoreSmoothTest (10738 ms total)
+
+[----------] Global test environment tear-down
+[==========] 107 tests from 1 test suite ran. (10738 ms total)
+[  PASSED  ] 107 tests.

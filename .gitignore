@@ -1,0 +1,4 @@
+build/
+*.log
+!results/qnx-tests/*.log
+PRIVATE_*

@@ -1,0 +1,83 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 32 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 32 tests from IslandTest
+[ RUN      ] IslandTest.DsuRootReturnsCanonicalRootAndCompressesPath
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] IslandTest.DsuRootReturnsCanonicalRootAndCompressesPath (5 ms)
+[ RUN      ] IslandTest.DsuMergeActivatesEndpointsAndUsesMinimumRoot
+[       OK ] IslandTest.DsuMergeActivatesEndpointsAndUsesMinimumRoot (0 ms)
+[ RUN      ] IslandTest.DsuMergeRedundantAndReversedEdgesAreIdempotent
+[       OK ] IslandTest.DsuMergeRedundantAndReversedEdgesAreIdempotent (0 ms)
+[ RUN      ] IslandTest.DsuMergeFastPathActivatesBeforeTestingParents
+[       OK ] IslandTest.DsuMergeFastPathActivatesBeforeTestingParents (0 ms)
+[ RUN      ] IslandTest.DsuMergeFastPathDistinguishesParentsFromRoots
+[       OK ] IslandTest.DsuMergeFastPathDistinguishesParentsFromRoots (0 ms)
+[ RUN      ] IslandTest.DsuMergeFastPathPreservesCyclesDuplicatesAndForest
+[       OK ] IslandTest.DsuMergeFastPathPreservesCyclesDuplicatesAndForest (0 ms)
+[ RUN      ] IslandTest.DsuMergeRejectsStaticSelfIncidence
+[       OK ] IslandTest.DsuMergeRejectsStaticSelfIncidence (0 ms)
+[ RUN      ] IslandTest.DsuAssignHandlesEmptyAndInactiveInputs
+[       OK ] IslandTest.DsuAssignHandlesEmptyAndInactiveInputs (0 ms)
+[ RUN      ] IslandTest.DsuAssignLabelsComponentsAndCountsOnlyActiveDofs
+[       OK ] IslandTest.DsuAssignLabelsComponentsAndCountsOnlyActiveDofs (0 ms)
+[ RUN      ] IslandTest.DsuAssignCompressesAscendingMultiHopForest
+[       OK ] IslandTest.DsuAssignCompressesAscendingMultiHopForest (0 ms)
+[ RUN      ] IslandTest.DsuAssignCompresses4096NodeAdversarialChain
+[       OK ] IslandTest.DsuAssignCompresses4096NodeAdversarialChain (0 ms)
+[ RUN      ] IslandTest.DsuHandlesLongConnectedBoundaryCase
+[       OK ] IslandTest.DsuHandlesLongConnectedBoundaryCase (0 ms)
+[ RUN      ] IslandTest.DsuRandomizedDifferentialAgainstGraphTraversal
+[       OK ] IslandTest.DsuRandomizedDifferentialAgainstGraphTraversal (50 ms)
+[ RUN      ] IslandTest.FloodFillSingleton
+[       OK ] IslandTest.FloodFillSingleton (0 ms)
+[ RUN      ] IslandTest.FloodFill1
+[       OK ] IslandTest.FloodFill1 (0 ms)
+[ RUN      ] IslandTest.FloodFill2
+[       OK ] IslandTest.FloodFill2 (0 ms)
+[ RUN      ] IslandTest.FloodFill3a
+[       OK ] IslandTest.FloodFill3a (0 ms)
+[ RUN      ] IslandTest.FloodFill3b
+[       OK ] IslandTest.FloodFill3b (0 ms)
+[ RUN      ] IslandTest.ProductionStaticFirstAndRepeatedRows
+[       OK ] IslandTest.ProductionStaticFirstAndRepeatedRows (48 ms)
+[ RUN      ] IslandTest.ReportsConstraintBetweenTwoStaticBodies
+[       OK ] IslandTest.ReportsConstraintBetweenTwoStaticBodies (65 ms)
+[ RUN      ] IslandTest.ProductionFlexEqualityRescansRows
+[       OK ] IslandTest.ProductionFlexEqualityRescansRows (43 ms)
+[ RUN      ] IslandTest.BoundedArenaSupports1024Trees
+[       OK ] IslandTest.BoundedArenaSupports1024Trees (61 ms)
+[ RUN      ] IslandTest.Abacus
+[       OK ] IslandTest.Abacus (61 ms)
+[ RUN      ] IslandTest.DenseSparse
+[       OK ] IslandTest.DenseSparse (58 ms)
+[ RUN      ] IslandTest.IslandEfc
+[       OK ] IslandTest.IslandEfc (47 ms)
+[ RUN      ] IslandTest.IslandFlex
+[       OK ] IslandTest.IslandFlex (117 ms)
+[ RUN      ] IslandTest.FlexStiffnessUnionsTrees
+[       OK ] IslandTest.FlexStiffnessUnionsTrees (57 ms)
+[ RUN      ] IslandTest.FlexContactWithZeroRow
+[       OK ] IslandTest.FlexContactWithZeroRow (245 ms)
+[ RUN      ] IslandTest.IslandEfcElliptic
+[       OK ] IslandTest.IslandEfcElliptic (45 ms)
+[ RUN      ] IslandTest.EqualityConstraintOfTendons
+[       OK ] IslandTest.EqualityConstraintOfTendons (41 ms)
+[ RUN      ] IslandTest.PGSIsland
+[       OK ] IslandTest.PGSIsland (53 ms)
+[ RUN      ] IslandTest.SingleIslandFastPathAndCopy
+[       OK ] IslandTest.SingleIslandFastPathAndCopy (280 ms)
+[----------] 32 tests from IslandTest (1289 ms total)
+
+[----------] Global test environment tear-down
+[==========] 32 tests from 1 test suite ran. (1290 ms total)
+[  PASSED  ] 32 tests.

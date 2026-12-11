@@ -1,0 +1,126 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 36 tests from 16 test suites.
+[----------] Global test environment set-up.
+[----------] 4 tests from LogHandlerTest
+[ RUN      ] LogHandlerTest.SetLogHandlerReturnsOldHandler
+[       OK ] LogHandlerTest.SetLogHandlerReturnsOldHandler (0 ms)
+[ RUN      ] LogHandlerTest.CustomHandlerReceivesWarning
+[       OK ] LogHandlerTest.CustomHandlerReceivesWarning (0 ms)
+[ RUN      ] LogHandlerTest.CustomHandlerReceivesError
+[       OK ] LogHandlerTest.CustomHandlerReceivesError (0 ms)
+[ RUN      ] LogHandlerTest.WarningRecursionGuard
+[       OK ] LogHandlerTest.WarningRecursionGuard (0 ms)
+[----------] 4 tests from LogHandlerTest (1 ms total)
+
+[----------] 3 tests from TlsHandlerTest
+[ RUN      ] TlsHandlerTest.TlsOverridesGlobal
+[       OK ] TlsHandlerTest.TlsOverridesGlobal (0 ms)
+[ RUN      ] TlsHandlerTest.NullTlsFallsBackToGlobal
+[       OK ] TlsHandlerTest.NullTlsFallsBackToGlobal (0 ms)
+[ RUN      ] TlsHandlerTest.SetTlsReturnsPrevious
+[       OK ] TlsHandlerTest.SetTlsReturnsPrevious (0 ms)
+[----------] 3 tests from TlsHandlerTest (0 ms total)
+
+[----------] 2 tests from InfoTest
+[ RUN      ] InfoTest.InfoMessageReachesHandler
+[       OK ] InfoTest.InfoMessageReachesHandler (0 ms)
+[ RUN      ] InfoTest.TopicZeroAlwaysPasses
+[       OK ] InfoTest.TopicZeroAlwaysPasses (0 ms)
+[----------] 2 tests from InfoTest (0 ms total)
+
+[----------] 2 tests from LogConfigTest
+[ RUN      ] LogConfigTest.GetSetRoundtrip
+[       OK ] LogConfigTest.GetSetRoundtrip (0 ms)
+[ RUN      ] LogConfigTest.InitFromEnv
+[       OK ] LogConfigTest.InitFromEnv (0 ms)
+[----------] 2 tests from LogConfigTest (0 ms total)
+
+[----------] 1 test from TopicFilterTest
+[ RUN      ] TopicFilterTest.DefaultHandlerFiltersDisabledTopic
+[       OK ] TopicFilterTest.DefaultHandlerFiltersDisabledTopic (0 ms)
+[----------] 1 test from TopicFilterTest (0 ms total)
+
+[----------] 2 tests from MjErrorMacroTest
+[ RUN      ] MjErrorMacroTest.HasSourceLocation
+[       OK ] MjErrorMacroTest.HasSourceLocation (0 ms)
+[ RUN      ] MjErrorMacroTest.FileIsPath
+[       OK ] MjErrorMacroTest.FileIsPath (0 ms)
+[----------] 2 tests from MjErrorMacroTest (0 ms total)
+
+[----------] 1 test from ClearHandlersTest
+[ RUN      ] ClearHandlersTest.RestoresDefaults
+[       OK ] ClearHandlersTest.RestoresDefaults (0 ms)
+[----------] 1 test from ClearHandlersTest (0 ms total)
+
+[----------] 2 tests from MessageTest
+[ RUN      ] MessageTest.DispatchesStructuredMessage
+[       OK ] MessageTest.DispatchesStructuredMessage (0 ms)
+[ RUN      ] MessageTest.DispatchesError
+[       OK ] MessageTest.DispatchesError (0 ms)
+[----------] 2 tests from MessageTest (0 ms total)
+
+[----------] 2 tests from LegacyCompatTest
+[ RUN      ] LegacyCompatTest.LegacyErrorHandlerViaDefault
+[       OK ] LegacyCompatTest.LegacyErrorHandlerViaDefault (0 ms)
+[ RUN      ] LegacyCompatTest.LegacyWarningHandlerViaDefault
+[       OK ] LegacyCompatTest.LegacyWarningHandlerViaDefault (0 ms)
+[----------] 2 tests from LegacyCompatTest (0 ms total)
+
+[----------] 1 test from TruncationTest
+[ RUN      ] TruncationTest.MjuErrorInternal
+[       OK ] TruncationTest.MjuErrorInternal (0 ms)
+[----------] 1 test from TruncationTest (0 ms total)
+
+[----------] 2 tests from MjDebugMacroTest
+[ RUN      ] MjDebugMacroTest.EmitsDebugMessage
+[       OK ] MjDebugMacroTest.EmitsDebugMessage (0 ms)
+[ RUN      ] MjDebugMacroTest.FilteredByProducerSideCheck
+[       OK ] MjDebugMacroTest.FilteredByProducerSideCheck (0 ms)
+[----------] 2 tests from MjDebugMacroTest (0 ms total)
+
+[----------] 5 tests from BaseNameTest
+[ RUN      ] BaseNameTest.UnixPath
+[       OK ] BaseNameTest.UnixPath (0 ms)
+[ RUN      ] BaseNameTest.WindowsPath
+[       OK ] BaseNameTest.WindowsPath (0 ms)
+[ RUN      ] BaseNameTest.NoSeparator
+[       OK ] BaseNameTest.NoSeparator (0 ms)
+[ RUN      ] BaseNameTest.MixedSeparators
+[       OK ] BaseNameTest.MixedSeparators (0 ms)
+[ RUN      ] BaseNameTest.EmptyString
+[       OK ] BaseNameTest.EmptyString (0 ms)
+[----------] 5 tests from BaseNameTest (0 ms total)
+
+[----------] 1 test from DefaultHandlerFilterTest
+[ RUN      ] DefaultHandlerFilterTest.DisabledTopicNotWrittenToFile
+[       OK ] DefaultHandlerFilterTest.DisabledTopicNotWrittenToFile (2 ms)
+[----------] 1 test from DefaultHandlerFilterTest (2 ms total)
+
+[----------] 1 test from TimingDiagnosticsTest
+[ RUN      ] TimingDiagnosticsTest.EmitsOnReset
+[       OK ] TimingDiagnosticsTest.EmitsOnReset (53 ms)
+[----------] 1 test from TimingDiagnosticsTest (53 ms total)
+
+[----------] 4 tests from InitFromEnvEdgeTest
+[ RUN      ] InitFromEnvEdgeTest.EmptyString
+[       OK ] InitFromEnvEdgeTest.EmptyString (0 ms)
+[ RUN      ] InitFromEnvEdgeTest.UnknownTopic
+[       OK ] InitFromEnvEdgeTest.UnknownTopic (0 ms)
+[ RUN      ] InitFromEnvEdgeTest.ExtraCommas
+[       OK ] InitFromEnvEdgeTest.ExtraCommas (0 ms)
+[ RUN      ] InitFromEnvEdgeTest.WhitespaceHandling
+[       OK ] InitFromEnvEdgeTest.WhitespaceHandling (0 ms)
+[----------] 4 tests from InitFromEnvEdgeTest (0 ms total)
+
+[----------] 3 tests from MjuFopenTest
+[ RUN      ] MjuFopenTest.AsciiPath
+[       OK ] MjuFopenTest.AsciiPath (1 ms)
+[ RUN      ] MjuFopenTest.NonexistentFileReturnsNull
+[       OK ] MjuFopenTest.NonexistentFileReturnsNull (0 ms)
+[ RUN      ] MjuFopenTest.Utf8Path
+[       OK ] MjuFopenTest.Utf8Path (3 ms)
+[----------] 3 tests from MjuFopenTest (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 36 tests from 16 test suites ran. (67 ms total)
+[  PASSED  ] 36 tests.

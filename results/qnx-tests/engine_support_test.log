@@ -1,0 +1,93 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 31 tests from 5 test suites.
+[----------] Global test environment set-up.
+[----------] 4 tests from Name2idTest
+[ RUN      ] Name2idTest.FindIds
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] Name2idTest.FindIds (44 ms)
+[ RUN      ] Name2idTest.MissingIds
+[       OK ] Name2idTest.MissingIds (36 ms)
+[ RUN      ] Name2idTest.EmptyIds
+[       OK ] Name2idTest.EmptyIds (35 ms)
+[ RUN      ] Name2idTest.Namespaces
+[       OK ] Name2idTest.Namespaces (35 ms)
+[----------] 4 tests from Name2idTest (153 ms total)
+
+[----------] 2 tests from VersionTest
+[ RUN      ] VersionTest.MjVersion
+[       OK ] VersionTest.MjVersion (0 ms)
+[ RUN      ] VersionTest.MjVersionString
+[       OK ] VersionTest.MjVersionString (0 ms)
+[----------] 2 tests from VersionTest (0 ms total)
+
+[----------] 16 tests from SupportTest
+[ RUN      ] SupportTest.DifferentiatePosSubQuat
+[       OK ] SupportTest.DifferentiatePosSubQuat (29 ms)
+[ RUN      ] SupportTest.GeomDistance
+[       OK ] SupportTest.GeomDistance (46 ms)
+[ RUN      ] SupportTest.GeomDistanceFromToFlipped
+[       OK ] SupportTest.GeomDistanceFromToFlipped (45 ms)
+[ RUN      ] SupportTest.SetKeyframe
+[       OK ] SupportTest.SetKeyframe (50 ms)
+[ RUN      ] SupportTest.ContactSensorDim
+[       OK ] SupportTest.ContactSensorDim (0 ms)
+[ RUN      ] SupportTest.ReadCtrlNoDelay
+[       OK ] SupportTest.ReadCtrlNoDelay (46 ms)
+[ RUN      ] SupportTest.ReadCtrlWithDelay
+[       OK ] SupportTest.ReadCtrlWithDelay (44 ms)
+[ RUN      ] SupportTest.InitCtrlDelay
+[       OK ] SupportTest.InitCtrlDelay (44 ms)
+[ RUN      ] SupportTest.InitCtrlDelayMultiInput
+[       OK ] SupportTest.InitCtrlDelayMultiInput (47 ms)
+[ RUN      ] SupportTest.InitCtrlDelayNullTimes
+[       OK ] SupportTest.InitCtrlDelayNullTimes (47 ms)
+[ RUN      ] SupportTest.InitCtrlAndSensorHistoryNullTimesAfterStepWrap
+[       OK ] SupportTest.InitCtrlAndSensorHistoryNullTimesAfterStepWrap (48 ms)
+[ RUN      ] SupportTest.InitSensorDelay
+[       OK ] SupportTest.InitSensorDelay (53 ms)
+[ RUN      ] SupportTest.InsideSite
+[       OK ] SupportTest.InsideSite (51 ms)
+[ RUN      ] SupportTest.GeomDistanceWitnessAtExactDistmax
+[       OK ] SupportTest.GeomDistanceWitnessAtExactDistmax (50 ms)
+[ RUN      ] SupportTest.ActuatorDisabledMacroGroupBounds
+[       OK ] SupportTest.ActuatorDisabledMacroGroupBounds (30 ms)
+[ RUN      ] SupportTest.ApplyFTZeroAllocMatchesDenseJacobian
+[       OK ] SupportTest.ApplyFTZeroAllocMatchesDenseJacobian (54 ms)
+[----------] 16 tests from SupportTest (697 ms total)
+
+[----------] 5 tests from StateTest
+[ RUN      ] StateTest.GetSetStateStepEqual
+[       OK ] StateTest.GetSetStateStepEqual (298 ms)
+[ RUN      ] StateTest.GetSetStateDelay
+[       OK ] StateTest.GetSetStateDelay (45 ms)
+[ RUN      ] StateTest.HistoryNonPositiveTimestep
+[       OK ] StateTest.HistoryNonPositiveTimestep (47 ms)
+[ RUN      ] StateTest.CopyState
+[       OK ] StateTest.CopyState (319 ms)
+[ RUN      ] StateTest.ExtractState
+[       OK ] StateTest.ExtractState (291 ms)
+[----------] 5 tests from StateTest (1003 ms total)
+
+[----------] 4 tests from InertiaTest
+[ RUN      ] InertiaTest.AddMdenseSameAsSparse
+[       OK ] InertiaTest.AddMdenseSameAsSparse (46 ms)
+[ RUN      ] InertiaTest.mulM
+[       OK ] InertiaTest.mulM (52 ms)
+[ RUN      ] InertiaTest.mulM2
+[       OK ] InertiaTest.mulM2 (47 ms)
+[ RUN      ] InertiaTest.FullM
+[       OK ] InertiaTest.FullM (44 ms)
+[----------] 4 tests from InertiaTest (191 ms total)
+
+[----------] Global test environment tear-down
+[==========] 31 tests from 5 test suites ran. (2047 ms total)
+[  PASSED  ] 31 tests.

@@ -1,0 +1,448 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 201 tests from 6 test suites.
+[----------] Global test environment set-up.
+[----------] 127 tests from XMLReaderTest
+[ RUN      ] XMLReaderTest.UniqueElementTest
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] XMLReaderTest.UniqueElementTest (6 ms)
+[ RUN      ] XMLReaderTest.SchemaLocationHeaderAccepted
+[       OK ] XMLReaderTest.SchemaLocationHeaderAccepted (27 ms)
+[ RUN      ] XMLReaderTest.AuthoredFromXml
+[       OK ] XMLReaderTest.AuthoredFromXml (0 ms)
+[ RUN      ] XMLReaderTest.AuthoredDefaultsZero
+[       OK ] XMLReaderTest.AuthoredDefaultsZero (0 ms)
+[ RUN      ] XMLReaderTest.MemorySize
+[       OK ] XMLReaderTest.MemorySize (4567 ms)
+[ RUN      ] XMLReaderTest.InvalidMemorySize
+[       OK ] XMLReaderTest.InvalidMemorySize (0 ms)
+[ RUN      ] XMLReaderTest.InvalidNUserBody
+[       OK ] XMLReaderTest.InvalidNUserBody (0 ms)
+[ RUN      ] XMLReaderTest.InvalidNUserJoint
+[       OK ] XMLReaderTest.InvalidNUserJoint (0 ms)
+[ RUN      ] XMLReaderTest.InvalidNUserGeom
+[       OK ] XMLReaderTest.InvalidNUserGeom (0 ms)
+[ RUN      ] XMLReaderTest.InvalidNUserSite
+[       OK ] XMLReaderTest.InvalidNUserSite (0 ms)
+[ RUN      ] XMLReaderTest.InvalidNUserCamera
+[       OK ] XMLReaderTest.InvalidNUserCamera (0 ms)
+[ RUN      ] XMLReaderTest.InvalidNUserTendon
+[       OK ] XMLReaderTest.InvalidNUserTendon (0 ms)
+[ RUN      ] XMLReaderTest.InvalidNUserActuator
+[       OK ] XMLReaderTest.InvalidNUserActuator (0 ms)
+[ RUN      ] XMLReaderTest.InvalidNUserSensor
+[       OK ] XMLReaderTest.InvalidNUserSensor (0 ms)
+[ RUN      ] XMLReaderTest.CanParseInf
+[       OK ] XMLReaderTest.CanParseInf (37 ms)
+[ RUN      ] XMLReaderTest.CanParseNanAndRaisesWarning
+[       OK ] XMLReaderTest.CanParseNanAndRaisesWarning (29 ms)
+[ RUN      ] XMLReaderTest.InvalidArrayElement
+[       OK ] XMLReaderTest.InvalidArrayElement (0 ms)
+[ RUN      ] XMLReaderTest.InvalidArrayLength
+[       OK ] XMLReaderTest.InvalidArrayLength (0 ms)
+[ RUN      ] XMLReaderTest.InvalidQuaternion
+[       OK ] XMLReaderTest.InvalidQuaternion (0 ms)
+[ RUN      ] XMLReaderTest.InvalidNumber
+[       OK ] XMLReaderTest.InvalidNumber (0 ms)
+[ RUN      ] XMLReaderTest.InvalidNumberRange
+[       OK ] XMLReaderTest.InvalidNumberRange (0 ms)
+[ RUN      ] XMLReaderTest.InvalidNumberOfAttributes
+[       OK ] XMLReaderTest.InvalidNumberOfAttributes (0 ms)
+[ RUN      ] XMLReaderTest.AllowsSpaces
+[       OK ] XMLReaderTest.AllowsSpaces (26 ms)
+[ RUN      ] XMLReaderTest.QuatReplacesDefaultOrientation
+[       OK ] XMLReaderTest.QuatReplacesDefaultOrientation (29 ms)
+[ RUN      ] XMLReaderTest.InvalidDoubleOrientation
+[       OK ] XMLReaderTest.InvalidDoubleOrientation (3 ms)
+[ RUN      ] XMLReaderTest.ClassOverridesChildclass
+[       OK ] XMLReaderTest.ClassOverridesChildclass (27 ms)
+[ RUN      ] XMLReaderTest.RepeatedDefaultName
+[       OK ] XMLReaderTest.RepeatedDefaultName (0 ms)
+[ RUN      ] XMLReaderTest.InvalidDefaultClassName
+[       OK ] XMLReaderTest.InvalidDefaultClassName (0 ms)
+[ RUN      ] XMLReaderTest.InvalidTopDefaultClassName
+[       OK ] XMLReaderTest.InvalidTopDefaultClassName (0 ms)
+[ RUN      ] XMLReaderTest.ValidTopDefaultClassName
+[       OK ] XMLReaderTest.ValidTopDefaultClassName (26 ms)
+[ RUN      ] XMLReaderTest.IncludeTest
+[       OK ] XMLReaderTest.IncludeTest (27 ms)
+[ RUN      ] XMLReaderTest.IncludeChildTest
+[       OK ] XMLReaderTest.IncludeChildTest (0 ms)
+[ RUN      ] XMLReaderTest.IncludeSameFileTest
+[       OK ] XMLReaderTest.IncludeSameFileTest (0 ms)
+[ RUN      ] XMLReaderTest.IncludePathTest
+[       OK ] XMLReaderTest.IncludePathTest (27 ms)
+[ RUN      ] XMLReaderTest.FallbackIncludePathTest
+[       OK ] XMLReaderTest.FallbackIncludePathTest (30 ms)
+[ RUN      ] XMLReaderTest.MaterialTextureTest
+[       OK ] XMLReaderTest.MaterialTextureTest (30 ms)
+[ RUN      ] XMLReaderTest.LegacyMaterialTextureTest
+[       OK ] XMLReaderTest.LegacyMaterialTextureTest (29 ms)
+[ RUN      ] XMLReaderTest.MaterialTextureFailTest
+[       OK ] XMLReaderTest.MaterialTextureFailTest (0 ms)
+[ RUN      ] XMLReaderTest.MaterialUnknownLayerRole
+[       OK ] XMLReaderTest.MaterialUnknownLayerRole (0 ms)
+[ RUN      ] XMLReaderTest.LargeTextureAddressTest
+[       OK ] XMLReaderTest.LargeTextureAddressTest (64891 ms)
+[ RUN      ] XMLReaderTest.IncludeAssetsTest
+[       OK ] XMLReaderTest.IncludeAssetsTest (50 ms)
+[ RUN      ] XMLReaderTest.FallbackIncludeAssetsTest
+[       OK ] XMLReaderTest.FallbackIncludeAssetsTest (29 ms)
+[ RUN      ] XMLReaderTest.IncludeAbsoluteTest
+[       OK ] XMLReaderTest.IncludeAbsoluteTest (27 ms)
+[ RUN      ] XMLReaderTest.IncludeAbsoluteMeshDirTest
+[       OK ] XMLReaderTest.IncludeAbsoluteMeshDirTest (24 ms)
+[ RUN      ] XMLReaderTest.IncludeAbsoluteFlexcompMeshDirTest
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@376f4cf230 "flex 'flex' is not rigid and has no equality constraints or passive forces\nElement name 'flex', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] XMLReaderTest.IncludeAbsoluteFlexcompMeshDirTest (31 ms)
+[ RUN      ] XMLReaderTest.ParsePolycoef
+[       OK ] XMLReaderTest.ParsePolycoef (27 ms)
+[ RUN      ] XMLReaderTest.TendonArmature
+[       OK ] XMLReaderTest.TendonArmature (27 ms)
+[ RUN      ] XMLReaderTest.TendonArmatureNegative
+[       OK ] XMLReaderTest.TendonArmatureNegative (1 ms)
+[ RUN      ] XMLReaderTest.TendonArmatureGeomWrap
+[       OK ] XMLReaderTest.TendonArmatureGeomWrap (0 ms)
+[ RUN      ] XMLReaderTest.AssetNamedAfterFile
+[       OK ] XMLReaderTest.AssetNamedAfterFile (3 ms)
+[ RUN      ] XMLReaderTest.ParseFrame
+[       OK ] XMLReaderTest.ParseFrame (29 ms)
+[ RUN      ] XMLReaderTest.DuplicateFrameName
+[       OK ] XMLReaderTest.DuplicateFrameName (0 ms)
+[ RUN      ] XMLReaderTest.ParseFrameScale
+[       OK ] XMLReaderTest.ParseFrameScale (0 ms)
+[ RUN      ] XMLReaderTest.InvalidFrameScale
+[       OK ] XMLReaderTest.InvalidFrameScale (1 ms)
+[ RUN      ] XMLReaderTest.InertialInFrame
+[       OK ] XMLReaderTest.InertialInFrame (55 ms)
+[ RUN      ] XMLReaderTest.ParseReplicate
+[       OK ] XMLReaderTest.ParseReplicate (73 ms)
+[ RUN      ] XMLReaderTest.ParseReplicatePartialReference
+[       OK ] XMLReaderTest.ParseReplicatePartialReference (30 ms)
+[ RUN      ] XMLReaderTest.ReplicateCannotHaveJoints
+[       OK ] XMLReaderTest.ReplicateCannotHaveJoints (29 ms)
+[ RUN      ] XMLReaderTest.ReplicateCannotHaveJointsInFrame
+[       OK ] XMLReaderTest.ReplicateCannotHaveJointsInFrame (32 ms)
+[ RUN      ] XMLReaderTest.ReplicateCannotHaveJointsFromInclude
+[       OK ] XMLReaderTest.ReplicateCannotHaveJointsFromInclude (25 ms)
+[ RUN      ] XMLReaderTest.ParseReplicateDefaultPropagate
+[       OK ] XMLReaderTest.ParseReplicateDefaultPropagate (0 ms)
+[ RUN      ] XMLReaderTest.ParseReplicateRepeatedName
+[       OK ] XMLReaderTest.ParseReplicateRepeatedName (0 ms)
+[ RUN      ] XMLReaderTest.RepeatedPrefix
+[       OK ] XMLReaderTest.RepeatedPrefix (0 ms)
+[ RUN      ] XMLReaderTest.ParseReplicateExcludeTendon
+[       OK ] XMLReaderTest.ParseReplicateExcludeTendon (30 ms)
+[ RUN      ] XMLReaderTest.ParseReplicateWithTendon
+[       OK ] XMLReaderTest.ParseReplicateWithTendon (39 ms)
+[ RUN      ] XMLReaderTest.ParseReplicateKeyframe
+[       OK ] XMLReaderTest.ParseReplicateKeyframe (26 ms)
+[ RUN      ] XMLReaderTest.ParseReplicateKeyframeInclude
+[       OK ] XMLReaderTest.ParseReplicateKeyframeInclude (26 ms)
+[ RUN      ] XMLReaderTest.ParseReplicateAttachKeyframe
+[       OK ] XMLReaderTest.ParseReplicateAttachKeyframe (25 ms)
+[ RUN      ] XMLReaderTest.ParseSpecAssets
+[       OK ] XMLReaderTest.ParseSpecAssets (64 ms)
+[ RUN      ] XMLReaderTest.AttachSpecAssets
+[       OK ] XMLReaderTest.AttachSpecAssets (57 ms)
+[ RUN      ] XMLReaderTest.InvalidAttach
+[       OK ] XMLReaderTest.InvalidAttach (0 ms)
+[ RUN      ] XMLReaderTest.LookupCompilerOptionWithoutSpecCopy
+[       OK ] XMLReaderTest.LookupCompilerOptionWithoutSpecCopy (54 ms)
+[ RUN      ] XMLReaderTest.ResizeKeyframeAfterParsing
+[       OK ] XMLReaderTest.ResizeKeyframeAfterParsing (25 ms)
+[ RUN      ] XMLReaderTest.CheckTextureGridlayoutParsing
+[       OK ] XMLReaderTest.CheckTextureGridlayoutParsing (0 ms)
+[ RUN      ] XMLReaderTest.CameraInvalidFovyAndSensorsize
+[       OK ] XMLReaderTest.CameraInvalidFovyAndSensorsize (0 ms)
+[ RUN      ] XMLReaderTest.CameraPrincipalRequiresSensorsize
+[       OK ] XMLReaderTest.CameraPrincipalRequiresSensorsize (0 ms)
+[ RUN      ] XMLReaderTest.CameraSensorsizeRequiresResolution
+[       OK ] XMLReaderTest.CameraSensorsizeRequiresResolution (0 ms)
+[ RUN      ] XMLReaderTest.InvalidInertialOrientation
+[       OK ] XMLReaderTest.InvalidInertialOrientation (0 ms)
+[ RUN      ] XMLReaderTest.ReadShellParameter
+[       OK ] XMLReaderTest.ReadShellParameter (28 ms)
+[ RUN      ] XMLReaderTest.ReadWedgeMesh
+[       OK ] XMLReaderTest.ReadWedgeMesh (39 ms)
+[ RUN      ] XMLReaderTest.BuiltinAndFile
+[       OK ] XMLReaderTest.BuiltinAndFile (0 ms)
+[ RUN      ] XMLReaderTest.MakePlateNoParameters
+[       OK ] XMLReaderTest.MakePlateNoParameters (0 ms)
+[ RUN      ] XMLReaderTest.MakePlateTooFewParameters
+[       OK ] XMLReaderTest.MakePlateTooFewParameters (0 ms)
+[ RUN      ] XMLReaderTest.MakePlateInvalidParameters
+[       OK ] XMLReaderTest.MakePlateInvalidParameters (0 ms)
+[ RUN      ] XMLReaderTest.FlexYieldOneOrTwoValues
+[       OK ] XMLReaderTest.FlexYieldOneOrTwoValues (36 ms)
+[ RUN      ] XMLReaderTest.FlexYieldErrors
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@376f4cf290 "flex 'f' is not rigid and has no equality constraints or passive forces\nElement name 'f', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] XMLReaderTest.FlexYieldErrors (32 ms)
+[ RUN      ] XMLReaderTest.ReadsSkinGroups
+[       OK ] XMLReaderTest.ReadsSkinGroups (35 ms)
+[ RUN      ] XMLReaderTest.InvalidSkinGroup
+[       OK ] XMLReaderTest.InvalidSkinGroup (0 ms)
+[ RUN      ] XMLReaderTest.Orthographic
+[       OK ] XMLReaderTest.Orthographic (25 ms)
+[ RUN      ] XMLReaderTest.ZnearZeroNotAllowed
+[       OK ] XMLReaderTest.ZnearZeroNotAllowed (0 ms)
+[ RUN      ] XMLReaderTest.ZnearNegativeNotAllowed
+[       OK ] XMLReaderTest.ZnearNegativeNotAllowed (0 ms)
+[ RUN      ] XMLReaderTest.ExtentZeroNotAllowed
+[       OK ] XMLReaderTest.ExtentZeroNotAllowed (0 ms)
+[ RUN      ] XMLReaderTest.ExtentNegativeNotAllowed
+[       OK ] XMLReaderTest.ExtentNegativeNotAllowed (0 ms)
+[ RUN      ] XMLReaderTest.LightRadius
+[       OK ] XMLReaderTest.LightRadius (25 ms)
+[ RUN      ] XMLReaderTest.CameraOutput
+[       OK ] XMLReaderTest.CameraOutput (25 ms)
+[ RUN      ] XMLReaderTest.CameraOutputDefault
+[       OK ] XMLReaderTest.CameraOutputDefault (27 ms)
+[ RUN      ] XMLReaderTest.CameraDistortion
+[       OK ] XMLReaderTest.CameraDistortion (24 ms)
+[ RUN      ] XMLReaderTest.CameraDistortionTooManyCoefficients
+[       OK ] XMLReaderTest.CameraDistortionTooManyCoefficients (0 ms)
+[ RUN      ] XMLReaderTest.CameraDistortionDisallowedForOrthographic
+[       OK ] XMLReaderTest.CameraDistortionDisallowedForOrthographic (0 ms)
+[ RUN      ] XMLReaderTest.CameraSensorDisallowedForFisheye
+[       OK ] XMLReaderTest.CameraSensorDisallowedForFisheye (0 ms)
+[ RUN      ] XMLReaderTest.CameraDistortionCopyBack
+[       OK ] XMLReaderTest.CameraDistortionCopyBack (25 ms)
+[ RUN      ] XMLReaderTest.CameraProjectionInvalidKeyword
+[       OK ] XMLReaderTest.CameraProjectionInvalidKeyword (0 ms)
+[ RUN      ] XMLReaderTest.AttachConflictXMLWarning
+[       OK ] XMLReaderTest.AttachConflictXMLWarning (31 ms)
+[ RUN      ] XMLReaderTest.AttachConflictXMLMerge
+[       OK ] XMLReaderTest.AttachConflictXMLMerge (34 ms)
+[ RUN      ] XMLReaderTest.AttachConflictXMLError
+[       OK ] XMLReaderTest.AttachConflictXMLError (19 ms)
+[ RUN      ] XMLReaderTest.AttachConflictXMLMergeUnmergableError
+[       OK ] XMLReaderTest.AttachConflictXMLMergeUnmergableError (2 ms)
+[ RUN      ] XMLReaderTest.SelfAttach
+[       OK ] XMLReaderTest.SelfAttach (26 ms)
+[ RUN      ] XMLReaderTest.SelfAttachCollisionError
+[       OK ] XMLReaderTest.SelfAttachCollisionError (0 ms)
+[ RUN      ] XMLReaderTest.SelfAttachMissingError
+[       OK ] XMLReaderTest.SelfAttachMissingError (0 ms)
+[ RUN      ] XMLReaderTest.SelfAttachFrame
+[       OK ] XMLReaderTest.SelfAttachFrame (28 ms)
+[ RUN      ] XMLReaderTest.SelfAttachKeyframe
+[       OK ] XMLReaderTest.SelfAttachKeyframe (25 ms)
+[ RUN      ] XMLReaderTest.CustomTextFromAttribute
+[       OK ] XMLReaderTest.CustomTextFromAttribute (25 ms)
+[ RUN      ] XMLReaderTest.CustomTextFromCData
+[       OK ] XMLReaderTest.CustomTextFromCData (26 ms)
+[ RUN      ] XMLReaderTest.CustomTextFromCDataTextProto
+[       OK ] XMLReaderTest.CustomTextFromCDataTextProto (29 ms)
+[ RUN      ] XMLReaderTest.CustomTextRawTextIgnored
+[       OK ] XMLReaderTest.CustomTextRawTextIgnored (0 ms)
+[ RUN      ] XMLReaderTest.CustomTextRawTextWithAttributeIgnored
+[       OK ] XMLReaderTest.CustomTextRawTextWithAttributeIgnored (27 ms)
+[ RUN      ] XMLReaderTest.CustomTextBothAttributeAndCDataError
+[       OK ] XMLReaderTest.CustomTextBothAttributeAndCDataError (0 ms)
+[ RUN      ] XMLReaderTest.CustomTextMultipleCDataError
+[       OK ] XMLReaderTest.CustomTextMultipleCDataError (0 ms)
+[ RUN      ] XMLReaderTest.CustomTextEmptyError
+[       OK ] XMLReaderTest.CustomTextEmptyError (0 ms)
+[ RUN      ] XMLReaderTest.CustomTextSaveXmlRoundTrip
+[       OK ] XMLReaderTest.CustomTextSaveXmlRoundTrip (59 ms)
+[ RUN      ] XMLReaderTest.DeepBodyNesting
+[       OK ] XMLReaderTest.DeepBodyNesting (43 ms)
+[ RUN      ] XMLReaderTest.DefaultTendonArmatureAndActuatorfrc
+[       OK ] XMLReaderTest.DefaultTendonArmatureAndActuatorfrc (55 ms)
+[ RUN      ] XMLReaderTest.NestedFallbackAndDuplicateInclude
+[       OK ] XMLReaderTest.NestedFallbackAndDuplicateInclude (55 ms)
+[ RUN      ] XMLReaderTest.TextureGridsizePreservesSameAndResetsDifferentLayout
+[       OK ] XMLReaderTest.TextureGridsizePreservesSameAndResetsDifferentLayout (1 ms)
+[ RUN      ] XMLReaderTest.SubnormalFloatAndOverflowAttributes
+[       OK ] XMLReaderTest.SubnormalFloatAndOverflowAttributes (28 ms)
+[ RUN      ] XMLReaderTest.CustomNumericLargeAndInvalidSizes
+[       OK ] XMLReaderTest.CustomNumericLargeAndInvalidSizes (31 ms)
+[ RUN      ] XMLReaderTest.HeadlightActive
+[       OK ] XMLReaderTest.HeadlightActive (161 ms)
+[----------] 127 tests from XMLReaderTest (71760 ms total)
+
+[----------] 5 tests from HfieldParsingTest
+[ RUN      ] HfieldParsingTest.NoData
+[       OK ] HfieldParsingTest.NoData (41 ms)
+[ RUN      ] HfieldParsingTest.HasDataBadSize
+[       OK ] HfieldParsingTest.HasDataBadSize (0 ms)
+[ RUN      ] HfieldParsingTest.HasData
+[       OK ] HfieldParsingTest.HasData (31 ms)
+[ RUN      ] HfieldParsingTest.DimensionProductOverflowWithData
+[       OK ] HfieldParsingTest.DimensionProductOverflowWithData (0 ms)
+[ RUN      ] HfieldParsingTest.DimensionProductOverflowNoData
+[       OK ] HfieldParsingTest.DimensionProductOverflowNoData (0 ms)
+[----------] 5 tests from HfieldParsingTest (74 ms total)
+
+[----------] 2 tests from RelativeFrameSensorParsingTest
+[ RUN      ] RelativeFrameSensorParsingTest.RefNameButNoType
+[       OK ] RelativeFrameSensorParsingTest.RefNameButNoType (0 ms)
+[ RUN      ] RelativeFrameSensorParsingTest.RefTypeButNoName
+[       OK ] RelativeFrameSensorParsingTest.RefTypeButNoName (0 ms)
+[----------] 2 tests from RelativeFrameSensorParsingTest (0 ms total)
+
+[----------] 3 tests from ActuatorTest
+[ RUN      ] ActuatorTest.InvalidActlimited
+[       OK ] ActuatorTest.InvalidActlimited (0 ms)
+[ RUN      ] ActuatorTest.IncompleteActlimited
+[       OK ] ActuatorTest.IncompleteActlimited (0 ms)
+[ RUN      ] ActuatorTest.ReadsByte
+[       OK ] ActuatorTest.ReadsByte (29 ms)
+[----------] 3 tests from ActuatorTest (30 ms total)
+
+[----------] 60 tests from ActuatorParseTest
+[ RUN      ] ActuatorParseTest.PositionTimeconst
+[       OK ] ActuatorParseTest.PositionTimeconst (28 ms)
+[ RUN      ] ActuatorParseTest.PositionTimeconstInheritrange
+[       OK ] ActuatorParseTest.PositionTimeconstInheritrange (28 ms)
+[ RUN      ] ActuatorParseTest.GeneralInheritrange
+[       OK ] ActuatorParseTest.GeneralInheritrange (35 ms)
+[ RUN      ] ActuatorParseTest.PositionTimeconstDefault
+[       OK ] ActuatorParseTest.PositionTimeconstDefault (28 ms)
+[ RUN      ] ActuatorParseTest.PositionTimeconstDefaultOverride
+[       OK ] ActuatorParseTest.PositionTimeconstDefaultOverride (28 ms)
+[ RUN      ] ActuatorParseTest.ReadsDamper
+[       OK ] ActuatorParseTest.ReadsDamper (32 ms)
+[ RUN      ] ActuatorParseTest.DamperRequiresPositiveDamping
+[       OK ] ActuatorParseTest.DamperRequiresPositiveDamping (0 ms)
+[ RUN      ] ActuatorParseTest.DamperRequiresControlRange
+[       OK ] ActuatorParseTest.DamperRequiresControlRange (0 ms)
+[ RUN      ] ActuatorParseTest.DamperPositiveControlRange
+[       OK ] ActuatorParseTest.DamperPositiveControlRange (0 ms)
+[ RUN      ] ActuatorParseTest.ReadsPositionIntvelKv
+[       OK ] ActuatorParseTest.ReadsPositionIntvelKv (28 ms)
+[ RUN      ] ActuatorParseTest.RequirePositiveKv
+[       OK ] ActuatorParseTest.RequirePositiveKv (0 ms)
+[ RUN      ] ActuatorParseTest.IntvelocityRejectsInvalidDamping
+[       OK ] ActuatorParseTest.IntvelocityRejectsInvalidDamping (0 ms)
+[ RUN      ] ActuatorParseTest.PositionIntvelocityVelocityDefaultsPropagate
+[       OK ] ActuatorParseTest.PositionIntvelocityVelocityDefaultsPropagate (26 ms)
+[ RUN      ] ActuatorParseTest.IntvelocityCheckEquivalence
+[       OK ] ActuatorParseTest.IntvelocityCheckEquivalence (25 ms)
+[ RUN      ] ActuatorParseTest.IntvelocityCheckDefaultsIfNotSpecified
+[       OK ] ActuatorParseTest.IntvelocityCheckDefaultsIfNotSpecified (27 ms)
+[ RUN      ] ActuatorParseTest.IntvelocityNoActrangeIsValid
+[       OK ] ActuatorParseTest.IntvelocityNoActrangeIsValid (29 ms)
+[ RUN      ] ActuatorParseTest.IntvelocityInheritrangeAllowsCtrlrange
+[       OK ] ActuatorParseTest.IntvelocityInheritrangeAllowsCtrlrange (27 ms)
+[ RUN      ] ActuatorParseTest.IntvelocityDefaultsPropagate
+[       OK ] ActuatorParseTest.IntvelocityDefaultsPropagate (26 ms)
+[ RUN      ] ActuatorParseTest.AdhesionDefaultsPropagate
+[       OK ] ActuatorParseTest.AdhesionDefaultsPropagate (26 ms)
+[ RUN      ] ActuatorParseTest.ErrorBadAdhesionDefaults
+[       OK ] ActuatorParseTest.ErrorBadAdhesionDefaults (0 ms)
+[ RUN      ] ActuatorParseTest.DampersDontRequireRange
+[       OK ] ActuatorParseTest.DampersDontRequireRange (26 ms)
+[ RUN      ] ActuatorParseTest.DamperInheritsKv
+[       OK ] ActuatorParseTest.DamperInheritsKv (26 ms)
+[ RUN      ] ActuatorParseTest.ShortcutsInheritFromGeneral
+[       OK ] ActuatorParseTest.ShortcutsInheritFromGeneral (30 ms)
+[ RUN      ] ActuatorParseTest.ShortcutsDoNotInheritLayoutOfOtherShortcuts
+[       OK ] ActuatorParseTest.ShortcutsDoNotInheritLayoutOfOtherShortcuts (26 ms)
+[ RUN      ] ActuatorParseTest.ShortcutsDoNotInheritFromOtherShortcuts
+[       OK ] ActuatorParseTest.ShortcutsDoNotInheritFromOtherShortcuts (25 ms)
+[ RUN      ] ActuatorParseTest.ShortcutParametersInheritedFromSameShortcut
+[       OK ] ActuatorParseTest.ShortcutParametersInheritedFromSameShortcut (30 ms)
+[ RUN      ] ActuatorParseTest.DCMotorBasicParsing
+[       OK ] ActuatorParseTest.DCMotorBasicParsing (31 ms)
+[ RUN      ] ActuatorParseTest.DCMotorNominalDerivation
+[       OK ] ActuatorParseTest.DCMotorNominalDerivation (28 ms)
+[ RUN      ] ActuatorParseTest.DCMotorSaturation
+[       OK ] ActuatorParseTest.DCMotorSaturation (28 ms)
+[ RUN      ] ActuatorParseTest.DCMotorInheritedDefaults
+[       OK ] ActuatorParseTest.DCMotorInheritedDefaults (30 ms)
+[ RUN      ] ActuatorParseTest.DCMotorControllerFull
+[       OK ] ActuatorParseTest.DCMotorControllerFull (31 ms)
+[ RUN      ] ActuatorParseTest.DCMotorLuGreRemapping
+[       OK ] ActuatorParseTest.DCMotorLuGreRemapping (28 ms)
+[ RUN      ] ActuatorParseTest.DCMotorLuGreInheritedDefaults
+[       OK ] ActuatorParseTest.DCMotorLuGreInheritedDefaults (25 ms)
+[ RUN      ] ActuatorParseTest.DCMotorActdimStateless
+[       OK ] ActuatorParseTest.DCMotorActdimStateless (25 ms)
+[ RUN      ] ActuatorParseTest.DCMotorActdimCurrentOnly
+[       OK ] ActuatorParseTest.DCMotorActdimCurrentOnly (26 ms)
+[ RUN      ] ActuatorParseTest.DCMotorActdimThermalOnly
+[       OK ] ActuatorParseTest.DCMotorActdimThermalOnly (24 ms)
+[ RUN      ] ActuatorParseTest.DCMotorActdimLuGreOnly
+[       OK ] ActuatorParseTest.DCMotorActdimLuGreOnly (30 ms)
+[ RUN      ] ActuatorParseTest.DCMotorActdimAllThree
+[       OK ] ActuatorParseTest.DCMotorActdimAllThree (26 ms)
+[ RUN      ] ActuatorParseTest.DCMotorMissingKError
+[       OK ] ActuatorParseTest.DCMotorMissingKError (0 ms)
+[ RUN      ] ActuatorParseTest.DCMotorDefaultsPropagate
+[       OK ] ActuatorParseTest.DCMotorDefaultsPropagate (29 ms)
+[ RUN      ] ActuatorParseTest.DCMotorMotorconstGeometricMean
+[       OK ] ActuatorParseTest.DCMotorMotorconstGeometricMean (25 ms)
+[ RUN      ] ActuatorParseTest.DCMotorPassiveZeroMotorconst
+[       OK ] ActuatorParseTest.DCMotorPassiveZeroMotorconst (40 ms)
+[ RUN      ] ActuatorParseTest.DCMotorNegativeMotorconstError
+[       OK ] ActuatorParseTest.DCMotorNegativeMotorconstError (0 ms)
+[ RUN      ] ActuatorParseTest.DCMotorThermalTimeconstPrecedence
+[       OK ] ActuatorParseTest.DCMotorThermalTimeconstPrecedence (27 ms)
+[ RUN      ] ActuatorParseTest.DCMotorZeroOverridesClass
+[       OK ] ActuatorParseTest.DCMotorZeroOverridesClass (38 ms)
+[ RUN      ] ActuatorParseTest.DCMotorZeroInductanceOverridesClass
+[       OK ] ActuatorParseTest.DCMotorZeroInductanceOverridesClass (31 ms)
+[ RUN      ] ActuatorParseTest.ActdimDefaultsPropagate
+[       OK ] ActuatorParseTest.ActdimDefaultsPropagate (35 ms)
+[ RUN      ] ActuatorParseTest.MusclesParseSmoothdyn
+[       OK ] ActuatorParseTest.MusclesParseSmoothdyn (88 ms)
+[ RUN      ] ActuatorParseTest.MusclesSmoothdynNegative
+[       OK ] ActuatorParseTest.MusclesSmoothdynNegative (0 ms)
+[ RUN      ] ActuatorParseTest.GroupDisable
+[       OK ] ActuatorParseTest.GroupDisable (24 ms)
+[ RUN      ] ActuatorParseTest.GroupDisableNegative
+[       OK ] ActuatorParseTest.GroupDisableNegative (0 ms)
+[ RUN      ] ActuatorParseTest.GroupDisableTooBig
+[       OK ] ActuatorParseTest.GroupDisableTooBig (0 ms)
+[ RUN      ] ActuatorParseTest.ActuatorDelayParsed
+[       OK ] ActuatorParseTest.ActuatorDelayParsed (24 ms)
+[ RUN      ] ActuatorParseTest.ActuatorDelayDefault
+[       OK ] ActuatorParseTest.ActuatorDelayDefault (26 ms)
+[ RUN      ] ActuatorParseTest.ActuatorDelayRequiresHistory
+[       OK ] ActuatorParseTest.ActuatorDelayRequiresHistory (0 ms)
+[ RUN      ] ActuatorParseTest.DampingArmatureDefaultsPropagate
+[       OK ] ActuatorParseTest.DampingArmatureDefaultsPropagate (25 ms)
+[ RUN      ] ActuatorParseTest.DeclaredInputs
+[       OK ] ActuatorParseTest.DeclaredInputs (25 ms)
+[ RUN      ] ActuatorParseTest.DeclaredInputErrors
+[       OK ] ActuatorParseTest.DeclaredInputErrors (0 ms)
+[ RUN      ] ActuatorParseTest.InputInheritedFromSameGaintype
+[       OK ] ActuatorParseTest.InputInheritedFromSameGaintype (25 ms)
+[ RUN      ] ActuatorParseTest.ShortcutInheritrangeDefaultOverride
+[       OK ] ActuatorParseTest.ShortcutInheritrangeDefaultOverride (24 ms)
+[----------] 60 tests from ActuatorParseTest (1414 ms total)
+
+[----------] 4 tests from SensorParseTest
+[ RUN      ] SensorParseTest.UserObjTypeNoName
+[       OK ] SensorParseTest.UserObjTypeNoName (0 ms)
+[ RUN      ] SensorParseTest.UserObjNameNoType
+[       OK ] SensorParseTest.UserObjNameNoType (0 ms)
+[ RUN      ] SensorParseTest.UserNeedstageAcc
+[       OK ] SensorParseTest.UserNeedstageAcc (25 ms)
+[ RUN      ] SensorParseTest.DataKeywordErrorsNameKeyword
+[       OK ] SensorParseTest.DataKeywordErrorsNameKeyword (0 ms)
+[----------] 4 tests from SensorParseTest (26 ms total)
+
+[----------] Global test environment tear-down
+[==========] 201 tests from 6 test suites ran. (73310 ms total)
+[  PASSED  ] 201 tests.

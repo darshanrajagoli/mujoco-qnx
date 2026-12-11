@@ -1,0 +1,12 @@
+linux_1 {"os":"linux","cycles":10000,"deadline_misses":9073,"skipped_periods":9071,"worst_wake_late_us":21984452.0,"worst_cycle_work_us":21986422.7,"walked_m":0.123,"min_height_m":0.150,"fell":false}
+linux_fix_1 {"os":"linux","cycles":10000,"deadline_misses":236,"skipped_periods":192,"worst_wake_late_us":40938.6,"worst_cycle_work_us":27596.7,"walked_m":1.831,"min_height_m":0.150,"fell":false}
+qnx_1 {"os":"qnx","cycles":10000,"deadline_misses":49,"skipped_periods":24,"worst_wake_late_us":7852.0,"worst_cycle_work_us":3516.3,"walked_m":1.843,"min_height_m":0.150,"fell":false}
+linux_2 {"os":"linux","cycles":10000,"deadline_misses":9025,"skipped_periods":9024,"worst_wake_late_us":21926942.1,"worst_cycle_work_us":21928911.7,"walked_m":0.133,"min_height_m":0.150,"fell":false}
+linux_fix_2 {"os":"linux","cycles":10000,"deadline_misses":127,"skipped_periods":102,"worst_wake_late_us":28051.9,"worst_cycle_work_us":29622.4,"walked_m":1.841,"min_height_m":0.150,"fell":false}
+qnx_2 {"os":"qnx","cycles":10000,"deadline_misses":98,"skipped_periods":72,"worst_wake_late_us":11443.2,"worst_cycle_work_us":3349.9,"walked_m":1.839,"min_height_m":0.150,"fell":false}
+linux_3 {"os":"linux","cycles":10000,"deadline_misses":9054,"skipped_periods":9051,"worst_wake_late_us":21978349.9,"worst_cycle_work_us":21980303.4,"walked_m":0.127,"min_height_m":0.150,"fell":false}
+linux_fix_3 {"os":"linux","cycles":10000,"deadline_misses":123,"skipped_periods":105,"worst_wake_late_us":27599.5,"worst_cycle_work_us":22394.4,"walked_m":1.836,"min_height_m":0.150,"fell":false}
+qnx_3 {"os":"qnx","cycles":10000,"deadline_misses":53,"skipped_periods":21,"worst_wake_late_us":4903.3,"worst_cycle_work_us":2509.5,"walked_m":1.850,"min_height_m":0.150,"fell":false}
+linux_4 {"os":"linux","cycles":10000,"deadline_misses":9201,"skipped_periods":9200,"worst_wake_late_us":21978098.2,"worst_cycle_work_us":21979937.7,"walked_m":0.102,"min_height_m":0.150,"fell":false}
+linux_fix_4 {"os":"linux","cycles":10000,"deadline_misses":272,"skipped_periods":235,"worst_wake_late_us":44035.4,"worst_cycle_work_us":44908.2,"walked_m":1.810,"min_height_m":0.150,"fell":false}
+qnx_4 {"os":"qnx","cycles":10000,"deadline_misses":41,"skipped_periods":19,"worst_wake_late_us":4566.9,"worst_cycle_work_us":3741.0,"walked_m":1.845,"min_height_m":0.150,"fell":false}

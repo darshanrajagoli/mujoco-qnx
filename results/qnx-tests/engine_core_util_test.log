@@ -1,0 +1,149 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 17 tests from 3 test suites.
+[----------] Global test environment set-up.
+[----------] 7 tests from FlexGatherStateTest
+[ RUN      ] FlexGatherStateTest.mju_flexGatherState_Grid
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@273b4761a0 "flex 'flex0' is not rigid and has no equality constraints or passive forces\nElement name 'flex0', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] FlexGatherStateTest.mju_flexGatherState_Grid (56 ms)
+[ RUN      ] FlexGatherStateTest.mju_flexGatherState_ShellMode
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@273b4761d0 "flex 'flex0' is not rigid and has no equality constraints or passive forces\nElement name 'flex0', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] FlexGatherStateTest.mju_flexGatherState_ShellMode (54 ms)
+[ RUN      ] FlexGatherStateTest.InterpWeightsMatchVertexPositions
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@273b475bb0 "flex 'vol1' is not rigid and has no equality constraints or passive forces\nElement name 'vol1', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@273b475bb0 "flex 'vol2' is not rigid and has no equality constraints or passive forces\nElement name 'vol2', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] FlexGatherStateTest.InterpWeightsMatchVertexPositions (122 ms)
+[ RUN      ] FlexGatherStateTest.InterpWeightsUseActiveCell
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@273b475580 "flex 'sliver' is not rigid and has no equality constraints or passive forces\nElement name 'sliver', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@273b475580 "flex 'sliver' is not rigid and has no equality constraints or passive forces\nElement name 'sliver', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] FlexGatherStateTest.InterpWeightsUseActiveCell (107 ms)
+[ RUN      ] FlexGatherStateTest.ShellTFIReproducesAffineMotion
+[       OK ] FlexGatherStateTest.ShellTFIReproducesAffineMotion (163 ms)
+[ RUN      ] FlexGatherStateTest.FlexInterpVertBitExactParity
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@273b475f20 "flex 'vol1' is not rigid and has no equality constraints or passive forces\nElement name 'vol1', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@273b475f20 "flex 'vol2' is not rigid and has no equality constraints or passive forces\nElement name 'vol2', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] FlexGatherStateTest.FlexInterpVertBitExactParity (162 ms)
+[ RUN      ] FlexGatherStateTest.GatherScatterCellInterpolated
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@273b476060 "flex 'f1' is not rigid and has no equality constraints or passive forces\nElement name 'f1', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@273b476060 "flex 'f2' is not rigid and has no equality constraints or passive forces\nElement name 'f2', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@273b476060 "flex 'f1' is not rigid and has no equality constraints or passive forces\nElement name 'f1', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@273b476060 "flex 'f2' is not rigid and has no equality constraints or passive forces\nElement name 'f2', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@273b476060 "flex 'f1' is not rigid and has no equality constraints or passive forces\nElement name 'f1', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@273b476060 "flex 'f2' is not rigid and has no equality constraints or passive forces\nElement name 'f2', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] FlexGatherStateTest.GatherScatterCellInterpolated (367 ms)
+[----------] 7 tests from FlexGatherStateTest (1035 ms total)
+
+[----------] 2 tests from AngMomMatTest
+[ RUN      ] AngMomMatTest.CompareAngMom
+[       OK ] AngMomMatTest.CompareAngMom (52 ms)
+[ RUN      ] AngMomMatTest.CompareAngMomMats
+[       OK ] AngMomMatTest.CompareAngMomMats (50 ms)
+[----------] 2 tests from AngMomMatTest (103 ms total)
+
+[----------] 8 tests from JacobianTest
+[ RUN      ] JacobianTest.SubtreeJac
+[       OK ] JacobianTest.SubtreeJac (50 ms)
+[ RUN      ] JacobianTest.SubtreeJacNoInternalAcc
+[       OK ] JacobianTest.SubtreeJacNoInternalAcc (49 ms)
+[ RUN      ] JacobianTest.JacDot
+[       OK ] JacobianTest.JacDot (252 ms)
+[ RUN      ] JacobianTest.JacDotSparse
+[       OK ] JacobianTest.JacDotSparse (231 ms)
+[ RUN      ] JacobianTest.WeldRotJacobian
+[       OK ] JacobianTest.WeldRotJacobian (40 ms)
+[ RUN      ] JacobianTest.JacDifPairSameSimpleBody
+[       OK ] JacobianTest.JacDifPairSameSimpleBody (56 ms)
+[ RUN      ] JacobianTest.QuadraticFlexContactPreservesNegativeBasisWeights
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@273b476150 "flex 'quad' is not rigid and has no equality constraints or passive forces\nElement name 'quad', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] JacobianTest.QuadraticFlexContactPreservesNegativeBasisWeights (72 ms)
+[ RUN      ] JacobianTest.JacSumSparseMatchesDense
+[       OK ] JacobianTest.JacSumSparseMatchesDense (204 ms)
+[----------] 8 tests from JacobianTest (962 ms total)
+
+[----------] Global test environment tear-down
+[==========] 17 tests from 3 test suites ran. (2102 ms total)
+[  PASSED  ] 17 tests.

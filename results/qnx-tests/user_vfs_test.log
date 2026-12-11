@@ -1,0 +1,61 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 21 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 21 tests from UserVfsTest
+[ RUN      ] UserVfsTest.AddFile
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] UserVfsTest.AddFile (8 ms)
+[ RUN      ] UserVfsTest.AddFileStripPath
+[       OK ] UserVfsTest.AddFileStripPath (0 ms)
+[ RUN      ] UserVfsTest.NullDirectory
+[       OK ] UserVfsTest.NullDirectory (0 ms)
+[ RUN      ] UserVfsTest.AddFileRepeat
+[       OK ] UserVfsTest.AddFileRepeat (1 ms)
+[ RUN      ] UserVfsTest.DeleteFile
+[       OK ] UserVfsTest.DeleteFile (1 ms)
+[ RUN      ] UserVfsTest.DeleteFileStripPath
+[       OK ] UserVfsTest.DeleteFileStripPath (0 ms)
+[ RUN      ] UserVfsTest.DeleteFileRepeat
+[       OK ] UserVfsTest.DeleteFileRepeat (0 ms)
+[ RUN      ] UserVfsTest.ContainsBuffer
+[       OK ] UserVfsTest.ContainsBuffer (0 ms)
+[ RUN      ] UserVfsTest.ContainsFile
+[       OK ] UserVfsTest.ContainsFile (0 ms)
+[ RUN      ] UserVfsTest.AddBuffer
+[       OK ] UserVfsTest.AddBuffer (25 ms)
+[ RUN      ] UserVfsTest.AddBufferRepeat
+[       OK ] UserVfsTest.AddBufferRepeat (0 ms)
+[ RUN      ] UserVfsTest.BufferPath
+[       OK ] UserVfsTest.BufferPath (0 ms)
+[ RUN      ] UserVfsTest.Timestamps
+[       OK ] UserVfsTest.Timestamps (0 ms)
+[ RUN      ] UserVfsTest.MountUnmount
+[       OK ] UserVfsTest.MountUnmount (0 ms)
+[ RUN      ] UserVfsTest.AutoMountProviders
+[       OK ] UserVfsTest.AutoMountProviders (0 ms)
+[ RUN      ] UserVfsTest.StackedMounts
+[       OK ] UserVfsTest.StackedMounts (0 ms)
+[ RUN      ] UserVfsTest.MoveVfs
+[       OK ] UserVfsTest.MoveVfs (0 ms)
+[ RUN      ] UserVfsTest.BufferProviderFnv1aHashAndTimestampSize
+[       OK ] UserVfsTest.BufferProviderFnv1aHashAndTimestampSize (0 ms)
+[ RUN      ] UserVfsTest.MountNullCallbackDoesNotCrash
+[       OK ] UserVfsTest.MountNullCallbackDoesNotCrash (0 ms)
+[ RUN      ] UserVfsTest.DuplicateAndReentrantMountNoDoubleFree
+[       OK ] UserVfsTest.DuplicateAndReentrantMountNoDoubleFree (0 ms)
+[ RUN      ] UserVfsTest.ConcurrentDuplicateBufferMountNoDoubleFree
+[       OK ] UserVfsTest.ConcurrentDuplicateBufferMountNoDoubleFree (18 ms)
+[----------] 21 tests from UserVfsTest (61 ms total)
+
+[----------] Global test environment tear-down
+[==========] 21 tests from 1 test suite ran. (62 ms total)
+[  PASSED  ] 21 tests.

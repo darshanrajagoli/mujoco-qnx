@@ -1,0 +1,39 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 15 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 15 tests from MjdbProviderTest
+[ RUN      ] MjdbProviderTest.ProviderIsRegistered
+[       OK ] MjdbProviderTest.ProviderIsRegistered (5 ms)
+[ RUN      ] MjdbProviderTest.LoadsPinnedVersion
+[       OK ] MjdbProviderTest.LoadsPinnedVersion (33 ms)
+[ RUN      ] MjdbProviderTest.LoadsActiveVersionByDefault
+[       OK ] MjdbProviderTest.LoadsActiveVersionByDefault (31 ms)
+[ RUN      ] MjdbProviderTest.IgnoresOtherQueryParameters
+[       OK ] MjdbProviderTest.IgnoresOtherQueryParameters (32 ms)
+[ RUN      ] MjdbProviderTest.LoadsUidWithSeveralComponents
+[       OK ] MjdbProviderTest.LoadsUidWithSeveralComponents (40 ms)
+[ RUN      ] MjdbProviderTest.LoadsSceneThatAttachesObjects
+[       OK ] MjdbProviderTest.LoadsSceneThatAttachesObjects (39 ms)
+[ RUN      ] MjdbProviderTest.NamesResourceWithItsFormat
+[       OK ] MjdbProviderTest.NamesResourceWithItsFormat (32 ms)
+[ RUN      ] MjdbProviderTest.NamesArchiveWithItsFormat
+[       OK ] MjdbProviderTest.NamesArchiveWithItsFormat (8 ms)
+[ RUN      ] MjdbProviderTest.FailsWhenRootDirIsNotSet
+[       OK ] MjdbProviderTest.FailsWhenRootDirIsNotSet (9 ms)
+[ RUN      ] MjdbProviderTest.FailsForMissingAsset
+[       OK ] MjdbProviderTest.FailsForMissingAsset (8 ms)
+[ RUN      ] MjdbProviderTest.FailsForDirectory
+[       OK ] MjdbProviderTest.FailsForDirectory (8 ms)
+[ RUN      ] MjdbProviderTest.FailsForUnrecognizedFormat
+[       OK ] MjdbProviderTest.FailsForUnrecognizedFormat (7 ms)
+[ RUN      ] MjdbProviderTest.FailsForUriWithTooFewComponents
+[       OK ] MjdbProviderTest.FailsForUriWithTooFewComponents (5 ms)
+[ RUN      ] MjdbProviderTest.DoesNotResolveOutsideRootDir
+[       OK ] MjdbProviderTest.DoesNotResolveOutsideRootDir (6 ms)
+[ RUN      ] MjdbProviderTest.DoesNotResolveVersionWithSeparators
+[       OK ] MjdbProviderTest.DoesNotResolveVersionWithSeparators (6 ms)
+[----------] 15 tests from MjdbProviderTest (279 ms total)
+
+[----------] Global test environment tear-down
+[==========] 15 tests from 1 test suite ran. (280 ms total)
+[  PASSED  ] 15 tests.

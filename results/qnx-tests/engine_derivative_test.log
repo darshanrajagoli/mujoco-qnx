@@ -1,0 +1,443 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 146 tests from 3 test suites.
+[----------] Global test environment set-up.
+[----------] 60 tests from DerivativeTest
+[ RUN      ] DerivativeTest.SmoothDvel
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] DerivativeTest.SmoothDvel (265 ms)
+[ RUN      ] DerivativeTest.FreeBiasVel
+[       OK ] DerivativeTest.FreeBiasVel (44 ms)
+[ RUN      ] DerivativeTest.FreeBiasVelFixedDescendants
+[       OK ] DerivativeTest.FreeBiasVelFixedDescendants (48 ms)
+[ RUN      ] DerivativeTest.FreeBiasVelFusedInertia
+[       OK ] DerivativeTest.FreeBiasVelFusedInertia (87 ms)
+[ RUN      ] DerivativeTest.FreeMhatRejectsArticulatedSubtree
+[       OK ] DerivativeTest.FreeMhatRejectsArticulatedSubtree (40 ms)
+[ RUN      ] DerivativeTest.DisabledActuators
+[       OK ] DerivativeTest.DisabledActuators (90 ms)
+[ RUN      ] DerivativeTest.ActuatorOrder
+[       OK ] DerivativeTest.ActuatorOrder (105 ms)
+[ RUN      ] DerivativeTest.PassiveDvel
+[       OK ] DerivativeTest.PassiveDvel (87 ms)
+[ RUN      ] DerivativeTest.StepSkip
+[       OK ] DerivativeTest.StepSkip (45 ms)
+[ RUN      ] DerivativeTest.StepSkipIPC
+[       OK ] DerivativeTest.StepSkipIPC (103 ms)
+[ RUN      ] DerivativeTest.StepSkipImplicitCtrlActDeriv
+[       OK ] DerivativeTest.StepSkipImplicitCtrlActDeriv (280 ms)
+[ RUN      ] DerivativeTest.StepSkipEulerPolyDamping
+[       OK ] DerivativeTest.StepSkipEulerPolyDamping (164 ms)
+[ RUN      ] DerivativeTest.StepSkipImplicitThermalNoControl
+[       OK ] DerivativeTest.StepSkipImplicitThermalNoControl (113 ms)
+[ RUN      ] DerivativeTest.LinearSystem
+[       OK ] DerivativeTest.LinearSystem (52 ms)
+[ RUN      ] DerivativeTest.ClampedCtrlDerivatives
+[       OK ] DerivativeTest.ClampedCtrlDerivatives (52 ms)
+[ RUN      ] DerivativeTest.SensorDerivatives
+[       OK ] DerivativeTest.SensorDerivatives (45 ms)
+[ RUN      ] DerivativeTest.CenteredSensorControlDerivatives
+[       OK ] DerivativeTest.CenteredSensorControlDerivatives (43 ms)
+[ RUN      ] DerivativeTest.SensorSkip
+[       OK ] DerivativeTest.SensorSkip (46 ms)
+[ RUN      ] DerivativeTest.NoStateMutation
+[       OK ] DerivativeTest.NoStateMutation (322 ms)
+[ RUN      ] DerivativeTest.FiniteDifferenceRejectsSleep
+[       OK ] DerivativeTest.FiniteDifferenceRejectsSleep (56 ms)
+[ RUN      ] DerivativeTest.DenseSparseRneEquivalent
+[       OK ] DerivativeTest.DenseSparseRneEquivalent (263 ms)
+[ RUN      ] DerivativeTest.LinearSystemInverse
+[       OK ] DerivativeTest.LinearSystemInverse (50 ms)
+[ RUN      ] DerivativeTest.InverseFDActuationSensor
+[       OK ] DerivativeTest.InverseFDActuationSensor (49 ms)
+[ RUN      ] DerivativeTest.SubQuat
+[       OK ] DerivativeTest.SubQuat (0 ms)
+[ RUN      ] DerivativeTest.quatIntegrate
+[       OK ] DerivativeTest.quatIntegrate (0 ms)
+[ RUN      ] DerivativeTest.ForcerangeClampedDerivative
+[       OK ] DerivativeTest.ForcerangeClampedDerivative (124 ms)
+[ RUN      ] DerivativeTest.DiscreteStepMapDerivatives
+[       OK ] DerivativeTest.DiscreteStepMapDerivatives (59 ms)
+[ RUN      ] DerivativeTest.ForcerangeClampedAfterSO3
+[       OK ] DerivativeTest.ForcerangeClampedAfterSO3 (49 ms)
+[ RUN      ] DerivativeTest.JointActfrcrangeSaturation
+[       OK ] DerivativeTest.JointActfrcrangeSaturation (877 ms)
+[ RUN      ] DerivativeTest.NonlinearDampingDerivative
+[       OK ] DerivativeTest.NonlinearDampingDerivative (88 ms)
+[ RUN      ] DerivativeTest.ActearlyDerivative
+[       OK ] DerivativeTest.ActearlyDerivative (45 ms)
+[ RUN      ] DerivativeTest.DCMotorStatefulDerivative
+[       OK ] DerivativeTest.DCMotorStatefulDerivative (44 ms)
+[ RUN      ] DerivativeTest.DCMotorStatefulConvergesToStateless
+[       OK ] DerivativeTest.DCMotorStatefulConvergesToStateless (89 ms)
+[ RUN      ] DerivativeTest.DCMotorThermalDerivative
+[       OK ] DerivativeTest.DCMotorThermalDerivative (44 ms)
+[ RUN      ] DerivativeTest.DCMotorLenDerivThermalAndCogging
+[       OK ] DerivativeTest.DCMotorLenDerivThermalAndCogging (101 ms)
+[ RUN      ] DerivativeTest.DCMotorForceClampVsLuGreAndCogging
+[       OK ] DerivativeTest.DCMotorForceClampVsLuGreAndCogging (80 ms)
+[ RUN      ] DerivativeTest.DCMotorTendonActFrcClampVsLuGreAndCogging
+[       OK ] DerivativeTest.DCMotorTendonActFrcClampVsLuGreAndCogging (73 ms)
+[ RUN      ] DerivativeTest.DCMotorJointActFrcClampVsLuGreAndCogging
+[       OK ] DerivativeTest.DCMotorJointActFrcClampVsLuGreAndCogging (48 ms)
+[ RUN      ] DerivativeTest.DCMotorInputsDelayedCtrlAndSlew
+[       OK ] DerivativeTest.DCMotorInputsDelayedCtrlAndSlew (68 ms)
+[ RUN      ] DerivativeTest.DCMotorVoltageAndCurrentRateSaturation
+[       OK ] DerivativeTest.DCMotorVoltageAndCurrentRateSaturation (51 ms)
+[ RUN      ] DerivativeTest.FlexInterpDerivatives
+[       OK ] DerivativeTest.FlexInterpDerivatives (152 ms)
+[ RUN      ] DerivativeTest.FlexInterpDerivativesDeformed
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c04220 "flex 'flex' is not rigid and has no equality constraints or passive forces\nElement name 'flex', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] DerivativeTest.FlexInterpDerivativesDeformed (414 ms)
+[ RUN      ] DerivativeTest.FlexBendDerivativesRotated
+[       OK ] DerivativeTest.FlexBendDerivativesRotated (78 ms)
+[ RUN      ] DerivativeTest.FlexBendMetricDropsConcaveStencils
+[       OK ] DerivativeTest.FlexBendMetricDropsConcaveStencils (109 ms)
+[ RUN      ] DerivativeTest.FlexHessianCacheLifetime
+[       OK ] DerivativeTest.FlexHessianCacheLifetime (209 ms)
+[ RUN      ] DerivativeTest.SNHStiffnessThroughInversion
+[       OK ] DerivativeTest.SNHStiffnessThroughInversion (67 ms)
+[ RUN      ] DerivativeTest.SNHProjectionSpectralReference
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c03ec0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c03ec0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c03ec0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c03ec0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c03ec0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c03ec0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c03ec0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c03ec0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c03ec0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c03ec0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c03ec0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c03ec0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c03ec0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c03ec0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c03ec0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c03ec0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c03ec0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c03ec0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] DerivativeTest.SNHProjectionSpectralReference (958 ms)
+[ RUN      ] DerivativeTest.FlexStretchDerivativesTensile
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c04250 "flex 'cloth' is not rigid and has no equality constraints or passive forces\nElement name 'cloth', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] DerivativeTest.FlexStretchDerivativesTensile (78 ms)
+[ RUN      ] DerivativeTest.FlexStretchDerivatives
+[       OK ] DerivativeTest.FlexStretchDerivatives (75 ms)
+[ RUN      ] DerivativeTest.FlexStiffAssemble
+[       OK ] DerivativeTest.FlexStiffAssemble (58 ms)
+[ RUN      ] DerivativeTest.FlexRodHessianAtRest
+[       OK ] DerivativeTest.FlexRodHessianAtRest (245 ms)
+[ RUN      ] DerivativeTest.FlexRodStiffAssemble
+[       OK ] DerivativeTest.FlexRodStiffAssemble (50 ms)
+[ RUN      ] DerivativeTest.FlexStiffAssembleInterp
+[       OK ] DerivativeTest.FlexStiffAssembleInterp (50 ms)
+[ RUN      ] DerivativeTest.FlexInterpShellDerivatives
+[       OK ] DerivativeTest.FlexInterpShellDerivatives (116 ms)
+[ RUN      ] DerivativeTest.GeneralFlexStiffAssembleAllDimsAndInterp
+[       OK ] DerivativeTest.GeneralFlexStiffAssembleAllDimsAndInterp (78 ms)
+[ RUN      ] DerivativeTest.TendonActfrcrangeSaturation
+[       OK ] DerivativeTest.TendonActfrcrangeSaturation (46 ms)
+[ RUN      ] DerivativeTest.StepFDPlasticityNoOverflow
+[       OK ] DerivativeTest.StepFDPlasticityNoOverflow (47 ms)
+[ RUN      ] DerivativeTest.StepFDIPCRestoresContinuationState
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e84c04250 "flex 's1' is not rigid and has no equality constraints or passive forces\nElement name 's1', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] DerivativeTest.StepFDIPCRestoresContinuationState (45 ms)
+[ RUN      ] DerivativeTest.FreeGyroJointsFiltersCoupledAndSleepingBodies
+[       OK ] DerivativeTest.FreeGyroJointsFiltersCoupledAndSleepingBodies (53 ms)
+[ RUN      ] DerivativeTest.EffMetricPositiveSemidefinite
+[       OK ] DerivativeTest.EffMetricPositiveSemidefinite (463 ms)
+[----------] 60 tests from DerivativeTest (7727 ms total)
+
+[----------] 20 tests from Frames/FlexFrameTest
+[ RUN      ] Frames/FlexFrameTest.RigidTranslationHasNoDamping/Aligned
+[       OK ] Frames/FlexFrameTest.RigidTranslationHasNoDamping/Aligned (48 ms)
+[ RUN      ] Frames/FlexFrameTest.RigidTranslationHasNoDamping/Welded
+[       OK ] Frames/FlexFrameTest.RigidTranslationHasNoDamping/Welded (55 ms)
+[ RUN      ] Frames/FlexFrameTest.RigidTranslationHasNoDamping/RotatedSiblings
+[       OK ] Frames/FlexFrameTest.RigidTranslationHasNoDamping/RotatedSiblings (55 ms)
+[ RUN      ] Frames/FlexFrameTest.RigidTranslationHasNoDamping/SharedFlexBodies
+[       OK ] Frames/FlexFrameTest.RigidTranslationHasNoDamping/SharedFlexBodies (56 ms)
+[ RUN      ] Frames/FlexFrameTest.PositionDerivative/Aligned
+[       OK ] Frames/FlexFrameTest.PositionDerivative/Aligned (60 ms)
+[ RUN      ] Frames/FlexFrameTest.PositionDerivative/Welded
+[       OK ] Frames/FlexFrameTest.PositionDerivative/Welded (60 ms)
+[ RUN      ] Frames/FlexFrameTest.PositionDerivative/RotatedSiblings
+[       OK ] Frames/FlexFrameTest.PositionDerivative/RotatedSiblings (65 ms)
+[ RUN      ] Frames/FlexFrameTest.PositionDerivative/SharedFlexBodies
+[       OK ] Frames/FlexFrameTest.PositionDerivative/SharedFlexBodies (66 ms)
+[ RUN      ] Frames/FlexFrameTest.VelocityDerivativeAtReference/Aligned
+[       OK ] Frames/FlexFrameTest.VelocityDerivativeAtReference/Aligned (70 ms)
+[ RUN      ] Frames/FlexFrameTest.VelocityDerivativeAtReference/Welded
+[       OK ] Frames/FlexFrameTest.VelocityDerivativeAtReference/Welded (80 ms)
+[ RUN      ] Frames/FlexFrameTest.VelocityDerivativeAtReference/RotatedSiblings
+[       OK ] Frames/FlexFrameTest.VelocityDerivativeAtReference/RotatedSiblings (67 ms)
+[ RUN      ] Frames/FlexFrameTest.VelocityDerivativeAtReference/SharedFlexBodies
+[       OK ] Frames/FlexFrameTest.VelocityDerivativeAtReference/SharedFlexBodies (61 ms)
+[ RUN      ] Frames/FlexFrameTest.PositionAssembly/Aligned
+[       OK ] Frames/FlexFrameTest.PositionAssembly/Aligned (50 ms)
+[ RUN      ] Frames/FlexFrameTest.PositionAssembly/Welded
+[       OK ] Frames/FlexFrameTest.PositionAssembly/Welded (59 ms)
+[ RUN      ] Frames/FlexFrameTest.PositionAssembly/RotatedSiblings
+[       OK ] Frames/FlexFrameTest.PositionAssembly/RotatedSiblings (47 ms)
+[ RUN      ] Frames/FlexFrameTest.PositionAssembly/SharedFlexBodies
+[       OK ] Frames/FlexFrameTest.PositionAssembly/SharedFlexBodies (55 ms)
+[ RUN      ] Frames/FlexFrameTest.VelocityAssembly/Aligned
+[       OK ] Frames/FlexFrameTest.VelocityAssembly/Aligned (49 ms)
+[ RUN      ] Frames/FlexFrameTest.VelocityAssembly/Welded
+[       OK ] Frames/FlexFrameTest.VelocityAssembly/Welded (52 ms)
+[ RUN      ] Frames/FlexFrameTest.VelocityAssembly/RotatedSiblings
+[       OK ] Frames/FlexFrameTest.VelocityAssembly/RotatedSiblings (48 ms)
+[ RUN      ] Frames/FlexFrameTest.VelocityAssembly/SharedFlexBodies
+[       OK ] Frames/FlexFrameTest.VelocityAssembly/SharedFlexBodies (49 ms)
+[----------] 20 tests from Frames/FlexFrameTest (1166 ms total)
+
+[----------] 66 tests from Attachments/FlexAttachmentTest
+[ RUN      ] Attachments/FlexAttachmentTest.GatherMatchesPointJacobian/Hinge
+[       OK ] Attachments/FlexAttachmentTest.GatherMatchesPointJacobian/Hinge (50 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.GatherMatchesPointJacobian/Ball
+[       OK ] Attachments/FlexAttachmentTest.GatherMatchesPointJacobian/Ball (52 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.GatherMatchesPointJacobian/Free
+[       OK ] Attachments/FlexAttachmentTest.GatherMatchesPointJacobian/Free (48 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.GatherMatchesPointJacobian/ReorderedSlides
+[       OK ] Attachments/FlexAttachmentTest.GatherMatchesPointJacobian/ReorderedSlides (49 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.GatherMatchesPointJacobian/MovingAncestor
+[       OK ] Attachments/FlexAttachmentTest.GatherMatchesPointJacobian/MovingAncestor (46 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.GatherMatchesPointJacobian/SharedBody
+[       OK ] Attachments/FlexAttachmentTest.GatherMatchesPointJacobian/SharedBody (47 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.ScatterPreservesVirtualWork/Hinge
+[       OK ] Attachments/FlexAttachmentTest.ScatterPreservesVirtualWork/Hinge (50 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.ScatterPreservesVirtualWork/Ball
+[       OK ] Attachments/FlexAttachmentTest.ScatterPreservesVirtualWork/Ball (52 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.ScatterPreservesVirtualWork/Free
+[       OK ] Attachments/FlexAttachmentTest.ScatterPreservesVirtualWork/Free (68 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.ScatterPreservesVirtualWork/ReorderedSlides
+[       OK ] Attachments/FlexAttachmentTest.ScatterPreservesVirtualWork/ReorderedSlides (55 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.ScatterPreservesVirtualWork/MovingAncestor
+[       OK ] Attachments/FlexAttachmentTest.ScatterPreservesVirtualWork/MovingAncestor (49 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.ScatterPreservesVirtualWork/SharedBody
+[       OK ] Attachments/FlexAttachmentTest.ScatterPreservesVirtualWork/SharedBody (46 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingSpringIncludesAttachmentReaction/Hinge
+[       OK ] Attachments/FlexAttachmentTest.BendingSpringIncludesAttachmentReaction/Hinge (145 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingSpringIncludesAttachmentReaction/Ball
+[       OK ] Attachments/FlexAttachmentTest.BendingSpringIncludesAttachmentReaction/Ball (147 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingSpringIncludesAttachmentReaction/Free
+[       OK ] Attachments/FlexAttachmentTest.BendingSpringIncludesAttachmentReaction/Free (132 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingSpringIncludesAttachmentReaction/ReorderedSlides
+[       OK ] Attachments/FlexAttachmentTest.BendingSpringIncludesAttachmentReaction/ReorderedSlides (146 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingSpringIncludesAttachmentReaction/MovingAncestor
+[       OK ] Attachments/FlexAttachmentTest.BendingSpringIncludesAttachmentReaction/MovingAncestor (158 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingSpringIncludesAttachmentReaction/SharedBody
+[       OK ] Attachments/FlexAttachmentTest.BendingSpringIncludesAttachmentReaction/SharedBody (146 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingDampingIncludesAttachmentReaction/Hinge
+[       OK ] Attachments/FlexAttachmentTest.BendingDampingIncludesAttachmentReaction/Hinge (153 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingDampingIncludesAttachmentReaction/Ball
+[       OK ] Attachments/FlexAttachmentTest.BendingDampingIncludesAttachmentReaction/Ball (143 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingDampingIncludesAttachmentReaction/Free
+[       OK ] Attachments/FlexAttachmentTest.BendingDampingIncludesAttachmentReaction/Free (149 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingDampingIncludesAttachmentReaction/ReorderedSlides
+[       OK ] Attachments/FlexAttachmentTest.BendingDampingIncludesAttachmentReaction/ReorderedSlides (145 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingDampingIncludesAttachmentReaction/MovingAncestor
+[       OK ] Attachments/FlexAttachmentTest.BendingDampingIncludesAttachmentReaction/MovingAncestor (140 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingDampingIncludesAttachmentReaction/SharedBody
+[       OK ] Attachments/FlexAttachmentTest.BendingDampingIncludesAttachmentReaction/SharedBody (135 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.StretchSpringIncludesAttachmentReaction/Hinge
+[       OK ] Attachments/FlexAttachmentTest.StretchSpringIncludesAttachmentReaction/Hinge (153 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.StretchSpringIncludesAttachmentReaction/Ball
+[       OK ] Attachments/FlexAttachmentTest.StretchSpringIncludesAttachmentReaction/Ball (152 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.StretchSpringIncludesAttachmentReaction/Free
+[       OK ] Attachments/FlexAttachmentTest.StretchSpringIncludesAttachmentReaction/Free (141 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.StretchSpringIncludesAttachmentReaction/ReorderedSlides
+[       OK ] Attachments/FlexAttachmentTest.StretchSpringIncludesAttachmentReaction/ReorderedSlides (139 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.StretchSpringIncludesAttachmentReaction/MovingAncestor
+[       OK ] Attachments/FlexAttachmentTest.StretchSpringIncludesAttachmentReaction/MovingAncestor (156 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.StretchSpringIncludesAttachmentReaction/SharedBody
+[       OK ] Attachments/FlexAttachmentTest.StretchSpringIncludesAttachmentReaction/SharedBody (148 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.StretchDampingIncludesAttachmentReaction/Hinge
+[       OK ] Attachments/FlexAttachmentTest.StretchDampingIncludesAttachmentReaction/Hinge (138 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.StretchDampingIncludesAttachmentReaction/Ball
+[       OK ] Attachments/FlexAttachmentTest.StretchDampingIncludesAttachmentReaction/Ball (148 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.StretchDampingIncludesAttachmentReaction/Free
+[       OK ] Attachments/FlexAttachmentTest.StretchDampingIncludesAttachmentReaction/Free (145 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.StretchDampingIncludesAttachmentReaction/ReorderedSlides
+[       OK ] Attachments/FlexAttachmentTest.StretchDampingIncludesAttachmentReaction/ReorderedSlides (145 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.StretchDampingIncludesAttachmentReaction/MovingAncestor
+[       OK ] Attachments/FlexAttachmentTest.StretchDampingIncludesAttachmentReaction/MovingAncestor (154 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.StretchDampingIncludesAttachmentReaction/SharedBody
+[       OK ] Attachments/FlexAttachmentTest.StretchDampingIncludesAttachmentReaction/SharedBody (137 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingOperatorMatchesWorldPatch/Hinge
+[       OK ] Attachments/FlexAttachmentTest.BendingOperatorMatchesWorldPatch/Hinge (86 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingOperatorMatchesWorldPatch/Ball
+[       OK ] Attachments/FlexAttachmentTest.BendingOperatorMatchesWorldPatch/Ball (113 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingOperatorMatchesWorldPatch/Free
+[       OK ] Attachments/FlexAttachmentTest.BendingOperatorMatchesWorldPatch/Free (92 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingOperatorMatchesWorldPatch/ReorderedSlides
+[       OK ] Attachments/FlexAttachmentTest.BendingOperatorMatchesWorldPatch/ReorderedSlides (99 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingOperatorMatchesWorldPatch/MovingAncestor
+[       OK ] Attachments/FlexAttachmentTest.BendingOperatorMatchesWorldPatch/MovingAncestor (96 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingOperatorMatchesWorldPatch/SharedBody
+[       OK ] Attachments/FlexAttachmentTest.BendingOperatorMatchesWorldPatch/SharedBody (103 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.StretchOperatorMatchesWorldPatch/Hinge
+[       OK ] Attachments/FlexAttachmentTest.StretchOperatorMatchesWorldPatch/Hinge (90 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.StretchOperatorMatchesWorldPatch/Ball
+[       OK ] Attachments/FlexAttachmentTest.StretchOperatorMatchesWorldPatch/Ball (106 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.StretchOperatorMatchesWorldPatch/Free
+[       OK ] Attachments/FlexAttachmentTest.StretchOperatorMatchesWorldPatch/Free (95 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.StretchOperatorMatchesWorldPatch/ReorderedSlides
+[       OK ] Attachments/FlexAttachmentTest.StretchOperatorMatchesWorldPatch/ReorderedSlides (91 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.StretchOperatorMatchesWorldPatch/MovingAncestor
+[       OK ] Attachments/FlexAttachmentTest.StretchOperatorMatchesWorldPatch/MovingAncestor (91 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.StretchOperatorMatchesWorldPatch/SharedBody
+[       OK ] Attachments/FlexAttachmentTest.StretchOperatorMatchesWorldPatch/SharedBody (95 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingDampingDerivative/Hinge
+[       OK ] Attachments/FlexAttachmentTest.BendingDampingDerivative/Hinge (121 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingDampingDerivative/Ball
+[       OK ] Attachments/FlexAttachmentTest.BendingDampingDerivative/Ball (96 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingDampingDerivative/Free
+[       OK ] Attachments/FlexAttachmentTest.BendingDampingDerivative/Free (101 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingDampingDerivative/ReorderedSlides
+[       OK ] Attachments/FlexAttachmentTest.BendingDampingDerivative/ReorderedSlides (99 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingDampingDerivative/MovingAncestor
+[       OK ] Attachments/FlexAttachmentTest.BendingDampingDerivative/MovingAncestor (109 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.BendingDampingDerivative/SharedBody
+[       OK ] Attachments/FlexAttachmentTest.BendingDampingDerivative/SharedBody (101 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.AttachmentCannotUseFreeGyroShortcut/Hinge
+[       OK ] Attachments/FlexAttachmentTest.AttachmentCannotUseFreeGyroShortcut/Hinge (50 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.AttachmentCannotUseFreeGyroShortcut/Ball
+[       OK ] Attachments/FlexAttachmentTest.AttachmentCannotUseFreeGyroShortcut/Ball (52 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.AttachmentCannotUseFreeGyroShortcut/Free
+[       OK ] Attachments/FlexAttachmentTest.AttachmentCannotUseFreeGyroShortcut/Free (48 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.AttachmentCannotUseFreeGyroShortcut/ReorderedSlides
+[       OK ] Attachments/FlexAttachmentTest.AttachmentCannotUseFreeGyroShortcut/ReorderedSlides (49 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.AttachmentCannotUseFreeGyroShortcut/MovingAncestor
+[       OK ] Attachments/FlexAttachmentTest.AttachmentCannotUseFreeGyroShortcut/MovingAncestor (47 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.AttachmentCannotUseFreeGyroShortcut/SharedBody
+[       OK ] Attachments/FlexAttachmentTest.AttachmentCannotUseFreeGyroShortcut/SharedBody (50 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.GeneralAssembleMatchesMatrixFree/Hinge
+[       OK ] Attachments/FlexAttachmentTest.GeneralAssembleMatchesMatrixFree/Hinge (170 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.GeneralAssembleMatchesMatrixFree/Ball
+[       OK ] Attachments/FlexAttachmentTest.GeneralAssembleMatchesMatrixFree/Ball (157 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.GeneralAssembleMatchesMatrixFree/Free
+[       OK ] Attachments/FlexAttachmentTest.GeneralAssembleMatchesMatrixFree/Free (159 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.GeneralAssembleMatchesMatrixFree/ReorderedSlides
+[       OK ] Attachments/FlexAttachmentTest.GeneralAssembleMatchesMatrixFree/ReorderedSlides (145 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.GeneralAssembleMatchesMatrixFree/MovingAncestor
+[       OK ] Attachments/FlexAttachmentTest.GeneralAssembleMatchesMatrixFree/MovingAncestor (157 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.GeneralAssembleMatchesMatrixFree/SharedBody
+[       OK ] Attachments/FlexAttachmentTest.GeneralAssembleMatchesMatrixFree/SharedBody (152 ms)
+[----------] 66 tests from Attachments/FlexAttachmentTest (7176 ms total)
+
+[----------] Global test environment tear-down
+[==========] 146 tests from 3 test suites ran. (16071 ms total)
+[  PASSED  ] 146 tests.

@@ -1,0 +1,379 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 102 tests from 5 test suites.
+[----------] Global test environment set-up.
+[----------] 14 tests from PassiveTest
+[ RUN      ] PassiveTest.DisableFlags
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] PassiveTest.DisableFlags (44 ms)
+[ RUN      ] PassiveTest.GravcompNestedBody
+[       OK ] PassiveTest.GravcompNestedBody (46 ms)
+[ RUN      ] PassiveTest.PolyStiffnessSlide
+[       OK ] PassiveTest.PolyStiffnessSlide (39 ms)
+[ RUN      ] PassiveTest.PolyStiffnessAntiSymmetric
+[       OK ] PassiveTest.PolyStiffnessAntiSymmetric (42 ms)
+[ RUN      ] PassiveTest.PolyStiffnessTendon
+[       OK ] PassiveTest.PolyStiffnessTendon (38 ms)
+[ RUN      ] PassiveTest.PolyStiffnessEnergy
+[       OK ] PassiveTest.PolyStiffnessEnergy (38 ms)
+[ RUN      ] PassiveTest.PolynomialStiffnessJoint
+[       OK ] PassiveTest.PolynomialStiffnessJoint (39 ms)
+[ RUN      ] PassiveTest.PolynomialStiffnessNegativeDisplacement
+[       OK ] PassiveTest.PolynomialStiffnessNegativeDisplacement (38 ms)
+[ RUN      ] PassiveTest.PolyStiffnessFixedTendon
+[       OK ] PassiveTest.PolyStiffnessFixedTendon (38 ms)
+[ RUN      ] PassiveTest.PolyStiffnessSpatialTendon
+[       OK ] PassiveTest.PolyStiffnessSpatialTendon (38 ms)
+[ RUN      ] PassiveTest.PolynomialDampingJoint
+[       OK ] PassiveTest.PolynomialDampingJoint (36 ms)
+[ RUN      ] PassiveTest.PolynomialDampingNegativeVelocity
+[       OK ] PassiveTest.PolynomialDampingNegativeVelocity (40 ms)
+[ RUN      ] PassiveTest.PolynomialDampingTendon
+[       OK ] PassiveTest.PolynomialDampingTendon (45 ms)
+[ RUN      ] PassiveTest.SleepingFlexDoesNotAccumulateQfrcSpring
+[       OK ] PassiveTest.SleepingFlexDoesNotAccumulateQfrcSpring (80 ms)
+[----------] 14 tests from PassiveTest (612 ms total)
+
+[----------] 3 tests from EllipsoidFluidTest
+[ RUN      ] EllipsoidFluidTest.GeomsEquivalentToBodies
+[       OK ] EllipsoidFluidTest.GeomsEquivalentToBodies (106 ms)
+[ RUN      ] EllipsoidFluidTest.DefaultsPropagate
+[       OK ] EllipsoidFluidTest.DefaultsPropagate (27 ms)
+[ RUN      ] EllipsoidFluidTest.KuttaLiftLowSpeedScaling
+[       OK ] EllipsoidFluidTest.KuttaLiftLowSpeedScaling (38 ms)
+[----------] 3 tests from EllipsoidFluidTest (173 ms total)
+
+[----------] 8 tests from TendonTest
+[ RUN      ] TendonTest.SpringrangeDeadband
+[       OK ] TendonTest.SpringrangeDeadband (44 ms)
+[ RUN      ] TendonTest.CableTension
+[       OK ] TendonTest.CableTension (40 ms)
+[ RUN      ] TendonTest.CableDerivatives
+[       OK ] TendonTest.CableDerivatives (43 ms)
+[ RUN      ] TendonTest.CableDisableAndEdgeCases
+[       OK ] TendonTest.CableDisableAndEdgeCases (40 ms)
+[ RUN      ] TendonTest.CableGateKeepsOtherTendons
+[       OK ] TendonTest.CableGateKeepsOtherTendons (42 ms)
+[ RUN      ] TendonTest.CableDropSettlesDiscrete
+[       OK ] TendonTest.CableDropSettlesDiscrete (44 ms)
+[ RUN      ] TendonTest.CableOverflowNoNaN
+[       OK ] TendonTest.CableOverflowNoNaN (45 ms)
+[ RUN      ] TendonTest.CablePlasticOffset
+[       OK ] TendonTest.CablePlasticOffset (44 ms)
+[----------] 8 tests from TendonTest (348 ms total)
+
+[----------] 61 tests from ElasticityTest
+[ RUN      ] ElasticityTest.FlexCompatibility
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adec210 "flex 'soft' is not rigid and has no equality constraints or passive forces\nElement name 'soft', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ElasticityTest.FlexCompatibility (62 ms)
+[ RUN      ] ElasticityTest.ElasticEnergyShell
+[       OK ] ElasticityTest.ElasticEnergyShell (88 ms)
+[ RUN      ] ElasticityTest.CurvedShell
+[       OK ] ElasticityTest.CurvedShell (50 ms)
+[ RUN      ] ElasticityTest.CurvedShellBendingScaleInvariance
+[       OK ] ElasticityTest.CurvedShellBendingScaleInvariance (151 ms)
+[ RUN      ] ElasticityTest.CurvedShellBendingPlasticScaleInvariance
+[       OK ] ElasticityTest.CurvedShellBendingPlasticScaleInvariance (126 ms)
+[ RUN      ] ElasticityTest.ElasticEnergyMembrane
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adec1e0 "flex 'test' is not rigid and has no equality constraints or passive forces\nElement name 'test', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ElasticityTest.ElasticEnergyMembrane (91 ms)
+[ RUN      ] ElasticityTest.ShellMembranePlaneStress
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adebc80 "flex 'sheet' is not rigid and has no equality constraints or passive forces\nElement name 'sheet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adebc80 "flex 'sheet' is not rigid and has no equality constraints or passive forces\nElement name 'sheet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adebc80 "flex 'sheet' is not rigid and has no equality constraints or passive forces\nElement name 'sheet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ElasticityTest.ShellMembranePlaneStress (149 ms)
+[ RUN      ] ElasticityTest.ElasticEnergySolid
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adec1e0 "flex 'test' is not rigid and has no equality constraints or passive forces\nElement name 'test', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ElasticityTest.ElasticEnergySolid (226 ms)
+[ RUN      ] ElasticityTest.SolidStVKEnergy
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adebff0 "flex 'cube' is not rigid and has no equality constraints or passive forces\nElement name 'cube', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ElasticityTest.SolidStVKEnergy (50 ms)
+[ RUN      ] ElasticityTest.ShellBendingCylinder
+[       OK ] ElasticityTest.ShellBendingCylinder (1050 ms)
+[ RUN      ] ElasticityTest.SNHEnergySolid
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adec5f0 "flex 'test' is not rigid and has no equality constraints or passive forces\nElement name 'test', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ElasticityTest.SNHEnergySolid (42 ms)
+[ RUN      ] ElasticityTest.SNHForceThroughInversion
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adec4b0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adec4b0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ElasticityTest.SNHForceThroughInversion (104 ms)
+[ RUN      ] ElasticityTest.SNHInversionRecovery
+[       OK ] ElasticityTest.SNHInversionRecovery (113 ms)
+[ RUN      ] ElasticityTest.ShellModeZeroForceAtRest
+[       OK ] ElasticityTest.ShellModeZeroForceAtRest (63 ms)
+[ RUN      ] ElasticityTest.StretchDampingZeroVelocity
+[       OK ] ElasticityTest.StretchDampingZeroVelocity (57 ms)
+[ RUN      ] ElasticityTest.StretchDisableFlags
+[       OK ] ElasticityTest.StretchDisableFlags (46 ms)
+[ RUN      ] ElasticityTest.InterpBendingZeroForceAtRest
+[       OK ] ElasticityTest.InterpBendingZeroForceAtRest (71 ms)
+[ RUN      ] ElasticityTest.InterpBendingRigidRotationInvariance
+[       OK ] ElasticityTest.InterpBendingRigidRotationInvariance (60 ms)
+[ RUN      ] ElasticityTest.TrilinearEmptyFirstCell
+[       OK ] ElasticityTest.TrilinearEmptyFirstCell (179 ms)
+[ RUN      ] ElasticityTest.TrilinearShellElastic2d
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adec030 "flex 'softbody' is not rigid and has no equality constraints or passive forces\nElement name 'softbody', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ElasticityTest.TrilinearShellElastic2d (162 ms)
+[ RUN      ] ElasticityTest.PinnedVertexBendingForce
+[       OK ] ElasticityTest.PinnedVertexBendingForce (43 ms)
+[ RUN      ] ElasticityTest.TrilinearParentBodyRotation
+[       OK ] ElasticityTest.TrilinearParentBodyRotation (112 ms)
+[ RUN      ] ElasticityTest.BendParentBodyRotation
+[       OK ] ElasticityTest.BendParentBodyRotation (165 ms)
+[ RUN      ] ElasticityTest.StretchParentBodyRotation
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adec1b0 "flex 'sheet' is not rigid and has no equality constraints or passive forces\nElement name 'sheet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adec1b0 "flex 'sheet' is not rigid and has no equality constraints or passive forces\nElement name 'sheet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ElasticityTest.StretchParentBodyRotation (156 ms)
+[ RUN      ] ElasticityTest.RodBendingCompile
+[       OK ] ElasticityTest.RodBendingCompile (136 ms)
+[ RUN      ] ElasticityTest.RodBendingCurvedReference
+[       OK ] ElasticityTest.RodBendingCurvedReference (247 ms)
+[ RUN      ] ElasticityTest.RodBendingTorsion
+[       OK ] ElasticityTest.RodBendingTorsion (133 ms)
+[ RUN      ] ElasticityTest.RodBendingCurvedPose
+[       OK ] ElasticityTest.RodBendingCurvedPose (93 ms)
+[ RUN      ] ElasticityTest.RodBendingWithEdgeEquality
+[       OK ] ElasticityTest.RodBendingWithEdgeEquality (30 ms)
+[ RUN      ] ElasticityTest.RodBendingZeroForceAtRest
+[       OK ] ElasticityTest.RodBendingZeroForceAtRest (276 ms)
+[ RUN      ] ElasticityTest.RodBendingForceIsEnergyGradient
+[       OK ] ElasticityTest.RodBendingForceIsEnergyGradient (273 ms)
+[ RUN      ] ElasticityTest.RodBendingDamping
+[       OK ] ElasticityTest.RodBendingDamping (224 ms)
+[ RUN      ] ElasticityTest.RodBendingDisableFlags
+[       OK ] ElasticityTest.RodBendingDisableFlags (42 ms)
+[ RUN      ] ElasticityTest.RodBendingCantilever
+[       OK ] ElasticityTest.RodBendingCantilever (1582 ms)
+[ RUN      ] ElasticityTest.RodBendingBoxSection
+[       OK ] ElasticityTest.RodBendingBoxSection (110 ms)
+[ RUN      ] ElasticityTest.RodTwistAndAnisotropicBox
+[       OK ] ElasticityTest.RodTwistAndAnisotropicBox (756 ms)
+[ RUN      ] ElasticityTest.RodContactJacobianMaterialVelocity
+[       OK ] ElasticityTest.RodContactJacobianMaterialVelocity (347 ms)
+[ RUN      ] ElasticityTest.RodTwistMotorSteadyTwist
+[       OK ] ElasticityTest.RodTwistMotorSteadyTwist (570 ms)
+[ RUN      ] ElasticityTest.RodTwistBeyondPiEachHinge
+[       OK ] ElasticityTest.RodTwistBeyondPiEachHinge (245 ms)
+[ RUN      ] ElasticityTest.RodNoStateStartsFromCurrentFrame
+[       OK ] ElasticityTest.RodNoStateStartsFromCurrentFrame (72 ms)
+[ RUN      ] ElasticityTest.RodTailClampTransmitsTorsion
+[       OK ] ElasticityTest.RodTailClampTransmitsTorsion (47 ms)
+[ RUN      ] ElasticityTest.ClampedBoxRodLastEdgeDiscreteStability
+[       OK ] ElasticityTest.ClampedBoxRodLastEdgeDiscreteStability (320 ms)
+[ RUN      ] ElasticityTest.RodStatePlasticRoundTrip
+[       OK ] ElasticityTest.RodStatePlasticRoundTrip (118 ms)
+[ RUN      ] ElasticityTest.RodTwistTwoRods
+[       OK ] ElasticityTest.RodTwistTwoRods (52 ms)
+[ RUN      ] ElasticityTest.RodTwistEuler
+[       OK ] ElasticityTest.RodTwistEuler (152 ms)
+[ RUN      ] ElasticityTest.RodTwistSleep
+[       OK ] ElasticityTest.RodTwistSleep (49 ms)
+[ RUN      ] ElasticityTest.RodVertElemDirectOrder
+[       OK ] ElasticityTest.RodVertElemDirectOrder (38 ms)
+[ RUN      ] ElasticityTest.RodTwistJointStiffnessMetric
+[       OK ] ElasticityTest.RodTwistJointStiffnessMetric (45 ms)
+[ RUN      ] ElasticityTest.RodTwistCoilingBelt
+[       OK ] ElasticityTest.RodTwistCoilingBelt (577 ms)
+[ RUN      ] ElasticityTest.RodBendingSkipsRigid
+[       OK ] ElasticityTest.RodBendingSkipsRigid (76 ms)
+[ RUN      ] ElasticityTest.RodBendingSkipsInterpolated
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adec210 "flex 'rod' is not rigid and has no equality constraints or passive forces\nElement name 'rod', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ElasticityTest.RodBendingSkipsInterpolated (45 ms)
+[ RUN      ] ElasticityTest.RodBendingMocapRequiresZeroDamping
+[       OK ] ElasticityTest.RodBendingMocapRequiresZeroDamping (26 ms)
+[ RUN      ] ElasticityTest.RodBendingMetricCholesky
+[       OK ] ElasticityTest.RodBendingMetricCholesky (100 ms)
+[ RUN      ] ElasticityTest.RodTwistConstraintMetricFold
+[       OK ] ElasticityTest.RodTwistConstraintMetricFold (203 ms)
+[ RUN      ] ElasticityTest.RodCapsuleRollingOnPlane
+[       OK ] ElasticityTest.RodCapsuleRollingOnPlane (135 ms)
+[ RUN      ] ElasticityTest.RodFreeTumblingParallelTransport
+[       OK ] ElasticityTest.RodFreeTumblingParallelTransport (182 ms)
+[ RUN      ] ElasticityTest.InterpPassiveContactForceAndPin
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adec000 "flex 'box' is not rigid and has no equality constraints or passive forces\nElement name 'box', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adec000 "flex 'box' is not rigid and has no equality constraints or passive forces\nElement name 'box', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adec000 "flex 'box' is not rigid and has no equality constraints or passive forces\nElement name 'box', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ElasticityTest.InterpPassiveContactForceAndPin (180 ms)
+[ RUN      ] ElasticityTest.InterpPassiveContactNoJitterAboveMaxConPair
+[       OK ] ElasticityTest.InterpPassiveContactNoJitterAboveMaxConPair (248 ms)
+[ RUN      ] ElasticityTest.InterpPassiveJointedParentSlideReaction
+[       OK ] ElasticityTest.InterpPassiveJointedParentSlideReaction (93 ms)
+[ RUN      ] ElasticityTest.InterpPassivePinnedNodeAtJointedParentOrigin
+[       OK ] ElasticityTest.InterpPassivePinnedNodeAtJointedParentOrigin (92 ms)
+[ RUN      ] ElasticityTest.FcmCutCellPassiveForcesAndSimulation
+[       OK ] ElasticityTest.FcmCutCellPassiveForcesAndSimulation (2104 ms)
+[----------] 61 tests from ElasticityTest (13476 ms total)
+
+[----------] 16 tests from PlasticityTest
+[ RUN      ] PlasticityTest.NonPlasticBackwardCompatibility
+[       OK ] PlasticityTest.NonPlasticBackwardCompatibility (43 ms)
+[ RUN      ] PlasticityTest.NegativeSpringYieldError
+[       OK ] PlasticityTest.NegativeSpringYieldError (11 ms)
+[ RUN      ] PlasticityTest.SlideAndHingeReturnMappingAndState
+[       OK ] PlasticityTest.SlideAndHingeReturnMappingAndState (42 ms)
+[ RUN      ] PlasticityTest.BallAndFreeJointReturnMapping
+[       OK ] PlasticityTest.BallAndFreeJointReturnMapping (42 ms)
+[ RUN      ] PlasticityTest.TendonFixedAndSpatialReturnMapping
+[       OK ] PlasticityTest.TendonFixedAndSpatialReturnMapping (47 ms)
+[ RUN      ] PlasticityTest.XmlAndBinarySaveLoadRoundTrip
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adec1b0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adec1b0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0, line 36")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] PlasticityTest.XmlAndBinarySaveLoadRoundTrip (67 ms)
+[ RUN      ] PlasticityTest.ImplicitIntegratorWithPlasticity
+[       OK ] PlasticityTest.ImplicitIntegratorWithPlasticity (46 ms)
+[ RUN      ] PlasticityTest.DiscreteIntegratorWithPlasticity
+[       OK ] PlasticityTest.DiscreteIntegratorWithPlasticity (43 ms)
+[ RUN      ] PlasticityTest.RecompilePreservesPlasticState
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adebfc0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adebdc0 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] PlasticityTest.RecompilePreservesPlasticState (101 ms)
+[ RUN      ] PlasticityTest.UnilateralTendonAndKeyframesAndSleep
+[       OK ] PlasticityTest.UnilateralTendonAndKeyframesAndSleep (41 ms)
+[ RUN      ] PlasticityTest.Flex3DStretchPlasticity
+[       OK ] PlasticityTest.Flex3DStretchPlasticity (137 ms)
+[ RUN      ] PlasticityTest.Flex2DStretchPlasticity
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adec170 "flex 'tri' is not rigid and has no equality constraints or passive forces\nElement name 'tri', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] PlasticityTest.Flex2DStretchPlasticity (171 ms)
+[ RUN      ] PlasticityTest.Flex2DBendPlasticity
+[       OK ] PlasticityTest.Flex2DBendPlasticity (84 ms)
+[ RUN      ] PlasticityTest.Flex2DSeparateStretchAndBendYield
+[       OK ] PlasticityTest.Flex2DSeparateStretchAndBendYield (356 ms)
+[ RUN      ] PlasticityTest.FlexYieldOfAbsentModeAllocatesNoState
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adec210 "flex 'shell' is not rigid and has no equality constraints or passive forces\nElement name 'shell', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@5e4adec210 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] PlasticityTest.FlexYieldOfAbsentModeAllocatesNoState (29 ms)
+[ RUN      ] PlasticityTest.FlexInterpStretchPlasticity
+[       OK ] PlasticityTest.FlexInterpStretchPlasticity (149 ms)
+[----------] 16 tests from PlasticityTest (1424 ms total)
+
+[----------] Global test environment tear-down
+[==========] 102 tests from 5 test suites ran. (16034 ms total)
+[  PASSED  ] 102 tests.

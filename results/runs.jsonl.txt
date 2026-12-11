@@ -1,0 +1,8 @@
+LINUX_IDLE
+{"os":"linux","cycles":15000,"deadline_misses":3,"skipped_periods":2,"worst_wake_late_us":2485.3,"worst_cycle_work_us":1246.8,"walked_m":2.788,"min_height_m":0.150,"fell":false}
+LINUX_LOAD
+{"os":"linux","cycles":15000,"deadline_misses":370,"skipped_periods":268,"worst_wake_late_us":16263.8,"worst_cycle_work_us":11306.1,"walked_m":2.777,"min_height_m":0.150,"fell":false}
+QNX_IDLE
+{"os":"qnx","cycles":15000,"deadline_misses":20,"skipped_periods":4,"worst_wake_late_us":7148.8,"worst_cycle_work_us":2280.5,"walked_m":2.792,"min_height_m":0.150,"fell":false}
+QNX_LOAD
+{"os":"qnx","cycles":15000,"deadline_misses":59,"skipped_periods":29,"worst_wake_late_us":7981.4,"worst_cycle_work_us":4390.6,"walked_m":2.796,"min_height_m":0.150,"fell":false}

@@ -1,0 +1,203 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 56 tests from 3 test suites.
+[----------] Global test environment set-up.
+[----------] 18 tests from MetricTest
+[ RUN      ] MetricTest.FlexRodTwistHessian
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] MetricTest.FlexRodTwistHessian (969 ms)
+[ RUN      ] MetricTest.FlexInterpPassiveContactDerivatives
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@1f3b64e9a0 "flex 'box' is not rigid and has no equality constraints or passive forces\nElement name 'box', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@1f3b64e9a0 "flex 'box' is not rigid and has no equality constraints or passive forces\nElement name 'box', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@1f3b64e9a0 "flex 'box' is not rigid and has no equality constraints or passive forces\nElement name 'box', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MetricTest.FlexInterpPassiveContactDerivatives (436 ms)
+[ RUN      ] MetricTest.InterpNodeOnWeldedChild
+[       OK ] MetricTest.InterpNodeOnWeldedChild (44 ms)
+[ RUN      ] MetricTest.EffSolve
+[       OK ] MetricTest.EffSolve (153 ms)
+[ RUN      ] MetricTest.EffSolve3DFlexExact
+[       OK ] MetricTest.EffSolve3DFlexExact (251 ms)
+[ RUN      ] MetricTest.EffSolve3DFlexConvergence
+[       OK ] MetricTest.EffSolve3DFlexConvergence (99 ms)
+[ RUN      ] MetricTest.EffSolveCapWarns
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@1f3b64f1d0 "flex 'cloth' is not rigid and has no equality constraints or passive forces\nElement name 'cloth', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MetricTest.EffSolveCapWarns (276 ms)
+[ RUN      ] MetricTest.EffCholDiagFluidAndSkip
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@1f3b64f210 "flex 'cloth' is not rigid and has no equality constraints or passive forces\nElement name 'cloth', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MetricTest.EffCholDiagFluidAndSkip (64 ms)
+[ RUN      ] MetricTest.EffSolvePassiveFlexContact
+[       OK ] MetricTest.EffSolvePassiveFlexContact (152 ms)
+[ RUN      ] MetricTest.EffSolveBendFlapsNewton
+[       OK ] MetricTest.EffSolveBendFlapsNewton (47 ms)
+[ RUN      ] MetricTest.EffPrecIsSymmetric
+[       OK ] MetricTest.EffPrecIsSymmetric (49 ms)
+[ RUN      ] MetricTest.EffPrecFoldMultiIsland
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@1f3b64f190 "flex 's0' is not rigid and has no equality constraints or passive forces\nElement name 's0', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@1f3b64f190 "flex 's1' is not rigid and has no equality constraints or passive forces\nElement name 's1', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MetricTest.EffPrecFoldMultiIsland (167 ms)
+[ RUN      ] MetricTest.EffUseQHDiagExactAndGeneralKDiag
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@1f3b64f1e0 "flex 'cube' is not rigid and has no equality constraints or passive forces\nElement name 'cube', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@1f3b64f1e0 "flex 'cube' is not rigid and has no equality constraints or passive forces\nElement name 'cube', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@1f3b64f1e0 "flex 'cloth' is not rigid and has no equality constraints or passive forces\nElement name 'cloth', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@1f3b64f1e0 "flex 'tri' is not rigid and has no equality constraints or passive forces\nElement name 'tri', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] MetricTest.EffUseQHDiagExactAndGeneralKDiag (158 ms)
+[ RUN      ] MetricTest.EffSolveNewtonDirect
+[       OK ] MetricTest.EffSolveNewtonDirect (224 ms)
+[ RUN      ] MetricTest.PassiveFlexContactMovingBodyMetric
+[       OK ] MetricTest.PassiveFlexContactMovingBodyMetric (61 ms)
+[ RUN      ] MetricTest.ContactAggregationExactness
+[       OK ] MetricTest.ContactAggregationExactness (771 ms)
+[ RUN      ] MetricTest.ContactAggregationEdgeCases
+[       OK ] MetricTest.ContactAggregationEdgeCases (257 ms)
+[ RUN      ] MetricTest.ContactBuildWeightCacheBitExact
+[       OK ] MetricTest.ContactBuildWeightCacheBitExact (203 ms)
+[----------] 18 tests from MetricTest (4394 ms total)
+
+[----------] 8 tests from Frames/FlexFrameTest
+[ RUN      ] Frames/FlexFrameTest.ConstantBendingFactor/Aligned
+[       OK ] Frames/FlexFrameTest.ConstantBendingFactor/Aligned (82 ms)
+[ RUN      ] Frames/FlexFrameTest.ConstantBendingFactor/Welded
+[       OK ] Frames/FlexFrameTest.ConstantBendingFactor/Welded (98 ms)
+[ RUN      ] Frames/FlexFrameTest.ConstantBendingFactor/RotatedSiblings
+[       OK ] Frames/FlexFrameTest.ConstantBendingFactor/RotatedSiblings (85 ms)
+[ RUN      ] Frames/FlexFrameTest.ConstantBendingFactor/SharedFlexBodies
+[       OK ] Frames/FlexFrameTest.ConstantBendingFactor/SharedFlexBodies (89 ms)
+[ RUN      ] Frames/FlexFrameTest.ConstantBendingFactorAfterFrameChange/Aligned
+[       OK ] Frames/FlexFrameTest.ConstantBendingFactorAfterFrameChange/Aligned (90 ms)
+[ RUN      ] Frames/FlexFrameTest.ConstantBendingFactorAfterFrameChange/Welded
+[       OK ] Frames/FlexFrameTest.ConstantBendingFactorAfterFrameChange/Welded (105 ms)
+[ RUN      ] Frames/FlexFrameTest.ConstantBendingFactorAfterFrameChange/RotatedSiblings
+[       OK ] Frames/FlexFrameTest.ConstantBendingFactorAfterFrameChange/RotatedSiblings (94 ms)
+[ RUN      ] Frames/FlexFrameTest.ConstantBendingFactorAfterFrameChange/SharedFlexBodies
+[       OK ] Frames/FlexFrameTest.ConstantBendingFactorAfterFrameChange/SharedFlexBodies (96 ms)
+[----------] 8 tests from Frames/FlexFrameTest (745 ms total)
+
+[----------] 30 tests from Attachments/FlexAttachmentTest
+[ RUN      ] Attachments/FlexAttachmentTest.MatrixFreeMetric/Hinge
+[       OK ] Attachments/FlexAttachmentTest.MatrixFreeMetric/Hinge (87 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.MatrixFreeMetric/Ball
+[       OK ] Attachments/FlexAttachmentTest.MatrixFreeMetric/Ball (85 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.MatrixFreeMetric/Free
+[       OK ] Attachments/FlexAttachmentTest.MatrixFreeMetric/Free (85 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.MatrixFreeMetric/ReorderedSlides
+[       OK ] Attachments/FlexAttachmentTest.MatrixFreeMetric/ReorderedSlides (90 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.MatrixFreeMetric/MovingAncestor
+[       OK ] Attachments/FlexAttachmentTest.MatrixFreeMetric/MovingAncestor (90 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.MatrixFreeMetric/SharedBody
+[       OK ] Attachments/FlexAttachmentTest.MatrixFreeMetric/SharedBody (89 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.MixedAssembledAndMatrixFreeMetric/Hinge
+[       OK ] Attachments/FlexAttachmentTest.MixedAssembledAndMatrixFreeMetric/Hinge (98 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.MixedAssembledAndMatrixFreeMetric/Ball
+[       OK ] Attachments/FlexAttachmentTest.MixedAssembledAndMatrixFreeMetric/Ball (92 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.MixedAssembledAndMatrixFreeMetric/Free
+[       OK ] Attachments/FlexAttachmentTest.MixedAssembledAndMatrixFreeMetric/Free (93 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.MixedAssembledAndMatrixFreeMetric/ReorderedSlides
+[       OK ] Attachments/FlexAttachmentTest.MixedAssembledAndMatrixFreeMetric/ReorderedSlides (87 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.MixedAssembledAndMatrixFreeMetric/MovingAncestor
+[       OK ] Attachments/FlexAttachmentTest.MixedAssembledAndMatrixFreeMetric/MovingAncestor (101 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.MixedAssembledAndMatrixFreeMetric/SharedBody
+[       OK ] Attachments/FlexAttachmentTest.MixedAssembledAndMatrixFreeMetric/SharedBody (82 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.EffectiveSolveResidual/Hinge
+[       OK ] Attachments/FlexAttachmentTest.EffectiveSolveResidual/Hinge (91 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.EffectiveSolveResidual/Ball
+[       OK ] Attachments/FlexAttachmentTest.EffectiveSolveResidual/Ball (88 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.EffectiveSolveResidual/Free
+[       OK ] Attachments/FlexAttachmentTest.EffectiveSolveResidual/Free (100 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.EffectiveSolveResidual/ReorderedSlides
+[       OK ] Attachments/FlexAttachmentTest.EffectiveSolveResidual/ReorderedSlides (98 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.EffectiveSolveResidual/MovingAncestor
+[       OK ] Attachments/FlexAttachmentTest.EffectiveSolveResidual/MovingAncestor (97 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.EffectiveSolveResidual/SharedBody
+[       OK ] Attachments/FlexAttachmentTest.EffectiveSolveResidual/SharedBody (90 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.MetricIsSymmetricAndPositive/Hinge
+[       OK ] Attachments/FlexAttachmentTest.MetricIsSymmetricAndPositive/Hinge (46 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.MetricIsSymmetricAndPositive/Ball
+[       OK ] Attachments/FlexAttachmentTest.MetricIsSymmetricAndPositive/Ball (44 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.MetricIsSymmetricAndPositive/Free
+[       OK ] Attachments/FlexAttachmentTest.MetricIsSymmetricAndPositive/Free (51 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.MetricIsSymmetricAndPositive/ReorderedSlides
+[       OK ] Attachments/FlexAttachmentTest.MetricIsSymmetricAndPositive/ReorderedSlides (42 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.MetricIsSymmetricAndPositive/MovingAncestor
+[       OK ] Attachments/FlexAttachmentTest.MetricIsSymmetricAndPositive/MovingAncestor (43 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.MetricIsSymmetricAndPositive/SharedBody
+[       OK ] Attachments/FlexAttachmentTest.MetricIsSymmetricAndPositive/SharedBody (40 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.SupportsNewtonForDiscreteIntegrator/Hinge
+[       OK ] Attachments/FlexAttachmentTest.SupportsNewtonForDiscreteIntegrator/Hinge (151 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.SupportsNewtonForDiscreteIntegrator/Ball
+[       OK ] Attachments/FlexAttachmentTest.SupportsNewtonForDiscreteIntegrator/Ball (154 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.SupportsNewtonForDiscreteIntegrator/Free
+[       OK ] Attachments/FlexAttachmentTest.SupportsNewtonForDiscreteIntegrator/Free (144 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.SupportsNewtonForDiscreteIntegrator/ReorderedSlides
+[       OK ] Attachments/FlexAttachmentTest.SupportsNewtonForDiscreteIntegrator/ReorderedSlides (149 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.SupportsNewtonForDiscreteIntegrator/MovingAncestor
+[       OK ] Attachments/FlexAttachmentTest.SupportsNewtonForDiscreteIntegrator/MovingAncestor (159 ms)
+[ RUN      ] Attachments/FlexAttachmentTest.SupportsNewtonForDiscreteIntegrator/SharedBody
+[       OK ] Attachments/FlexAttachmentTest.SupportsNewtonForDiscreteIntegrator/SharedBody (154 ms)
+[----------] 30 tests from Attachments/FlexAttachmentTest (2839 ms total)
+
+[----------] Global test environment tear-down
+[==========] 56 tests from 3 test suites ran. (7981 ms total)
+[  PASSED  ] 56 tests.

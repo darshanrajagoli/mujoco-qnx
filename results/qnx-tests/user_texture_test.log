@@ -1,0 +1,52 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 15 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 11 tests from TextureByReferenceTest
+[ RUN      ] TextureByReferenceTest.OnlyPayloadDiffers
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] TextureByReferenceTest.OnlyPayloadDiffers (127 ms)
+[ RUN      ] TextureByReferenceTest.EmbedOverridesPolicy
+[       OK ] TextureByReferenceTest.EmbedOverridesPolicy (67 ms)
+[ RUN      ] TextureByReferenceTest.IneligibleTextures
+[       OK ] TextureByReferenceTest.IneligibleTextures (172 ms)
+[ RUN      ] TextureByReferenceTest.BufferTexture
+[       OK ] TextureByReferenceTest.BufferTexture (39 ms)
+[ RUN      ] TextureByReferenceTest.VfsServedStaysEmbedded
+[       OK ] TextureByReferenceTest.VfsServedStaysEmbedded (108 ms)
+[ RUN      ] TextureByReferenceTest.DefaultClass
+[       OK ] TextureByReferenceTest.DefaultClass (42 ms)
+[ RUN      ] TextureByReferenceTest.AttachFollowsCompilingModel
+[       OK ] TextureByReferenceTest.AttachFollowsCompilingModel (71 ms)
+[ RUN      ] TextureByReferenceTest.MjbRoundTripAndCopy
+[       OK ] TextureByReferenceTest.MjbRoundTripAndCopy (38 ms)
+[ RUN      ] TextureByReferenceTest.RecompileAndSaveXml
+[       OK ] TextureByReferenceTest.RecompileAndSaveXml (240 ms)
+[ RUN      ] TextureByReferenceTest.Defaults
+[       OK ] TextureByReferenceTest.Defaults (6 ms)
+[ RUN      ] TextureByReferenceTest.DedupKeepsDifferentEmbed
+[       OK ] TextureByReferenceTest.DedupKeepsDifferentEmbed (6 ms)
+[----------] 11 tests from TextureByReferenceTest (924 ms total)
+
+[----------] 4 tests from LoadTextureTest
+[ RUN      ] LoadTextureTest.MatchesEagerCompile
+[       OK ] LoadTextureTest.MatchesEagerCompile (320 ms)
+[ RUN      ] LoadTextureTest.Errors
+[       OK ] LoadTextureTest.Errors (87 ms)
+[ RUN      ] LoadTextureTest.EmbedAssetsEqualsEagerCompile
+[       OK ] LoadTextureTest.EmbedAssetsEqualsEagerCompile (368 ms)
+[ RUN      ] LoadTextureTest.EmbedAssetsMissingFile
+[       OK ] LoadTextureTest.EmbedAssetsMissingFile (92 ms)
+[----------] 4 tests from LoadTextureTest (869 ms total)
+
+[----------] Global test environment tear-down
+[==========] 15 tests from 2 test suites ran. (1794 ms total)
+[  PASSED  ] 15 tests.

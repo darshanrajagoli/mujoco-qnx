@@ -1,0 +1,76 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 18 tests from 8 test suites.
+[----------] Global test environment set-up.
+[----------] 2 tests from Quat2MatTest
+[ RUN      ] Quat2MatTest.NoRotation
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] Quat2MatTest.NoRotation (4 ms)
+[ RUN      ] Quat2MatTest.TinyRotation
+[       OK ] Quat2MatTest.TinyRotation (0 ms)
+[----------] 2 tests from Quat2MatTest (4 ms total)
+
+[----------] 2 tests from MulQuatTest
+[ RUN      ] MulQuatTest.TinyRotation
+[       OK ] MulQuatTest.TinyRotation (0 ms)
+[ RUN      ] MulQuatTest.PoseOperationsInPlace
+[       OK ] MulQuatTest.PoseOperationsInPlace (0 ms)
+[----------] 2 tests from MulQuatTest (0 ms total)
+
+[----------] 3 tests from RotVecQuatTest
+[ RUN      ] RotVecQuatTest.NoRotation
+[       OK ] RotVecQuatTest.NoRotation (0 ms)
+[ RUN      ] RotVecQuatTest.TinyRotation
+[       OK ] RotVecQuatTest.TinyRotation (0 ms)
+[ RUN      ] RotVecQuatTest.TestEquivalence
+[       OK ] RotVecQuatTest.TestEquivalence (0 ms)
+[----------] 3 tests from RotVecQuatTest (0 ms total)
+
+[----------] 3 tests from Euler2QuatTest
+[ RUN      ] Euler2QuatTest.BadSeq
+[       OK ] Euler2QuatTest.BadSeq (0 ms)
+[ RUN      ] Euler2QuatTest.BadSeqLength
+[       OK ] Euler2QuatTest.BadSeqLength (0 ms)
+[ RUN      ] Euler2QuatTest.Euler2Quat
+[       OK ] Euler2QuatTest.Euler2Quat (0 ms)
+[----------] 3 tests from Euler2QuatTest (0 ms total)
+
+[----------] 5 tests from Mat2RotTest
+[ RUN      ] Mat2RotTest.RotationFromArbitraryMatrix
+[       OK ] Mat2RotTest.RotationFromArbitraryMatrix (0 ms)
+[ RUN      ] Mat2RotTest.IdentityFromRandomRotation
+[       OK ] Mat2RotTest.IdentityFromRandomRotation (0 ms)
+[ RUN      ] Mat2RotTest.SpecialCases
+[       OK ] Mat2RotTest.SpecialCases (0 ms)
+[ RUN      ] Mat2RotTest.StretchedHalfTurn
+[       OK ] Mat2RotTest.StretchedHalfTurn (0 ms)
+[ RUN      ] Mat2RotTest.HalfTurnFromIdentity
+[       OK ] Mat2RotTest.HalfTurnFromIdentity (0 ms)
+[----------] 5 tests from Mat2RotTest (1 ms total)
+
+[----------] 1 test from DerivExpmapTest
+[ RUN      ] DerivExpmapTest.MatchesFiniteDifference
+[       OK ] DerivExpmapTest.MatchesFiniteDifference (0 ms)
+[----------] 1 test from DerivExpmapTest (0 ms total)
+
+[----------] 1 test from QuatSimdParityTest
+[ RUN      ] QuatSimdParityTest.BitExactWithScalarAndInPlace
+[       OK ] QuatSimdParityTest.BitExactWithScalarAndInPlace (0 ms)
+[----------] 1 test from QuatSimdParityTest (0 ms total)
+
+[----------] 1 test from MakeFrameTest
+[ RUN      ] MakeFrameTest.ParallelAndNearParallelOrthonormal
+[       OK ] MakeFrameTest.ParallelAndNearParallelOrthonormal (0 ms)
+[----------] 1 test from MakeFrameTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 18 tests from 8 test suites ran. (9 ms total)
+[  PASSED  ] 18 tests.

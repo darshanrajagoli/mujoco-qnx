@@ -1,0 +1,158 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 59 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 25 tests from EngineIoTest
+[ RUN      ] EngineIoTest.VerifySizeModel
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] EngineIoTest.VerifySizeModel (43 ms)
+[ RUN      ] EngineIoTest.MakeDataLoadsQpos0
+[       OK ] EngineIoTest.MakeDataLoadsQpos0 (49 ms)
+[ RUN      ] EngineIoTest.MakeDataLoadsMocapBodies
+[       OK ] EngineIoTest.MakeDataLoadsMocapBodies (52 ms)
+[ RUN      ] EngineIoTest.MakeDataReturnsNullOnFailure
+[       OK ] EngineIoTest.MakeDataReturnsNullOnFailure (32 ms)
+[ RUN      ] EngineIoTest.SubTimestepSensorIntervalStrictlyMonotonic
+[       OK ] EngineIoTest.SubTimestepSensorIntervalStrictlyMonotonic (204 ms)
+[ RUN      ] EngineIoTest.ResetVariableSizes
+[       OK ] EngineIoTest.ResetVariableSizes (45 ms)
+[ RUN      ] EngineIoTest.MakeDataResetsAllArenaPointerSizes
+[       OK ] EngineIoTest.MakeDataResetsAllArenaPointerSizes (46 ms)
+[ RUN      ] EngineIoTest.MjvCopyModel
+[       OK ] EngineIoTest.MjvCopyModel (36 ms)
+[ RUN      ] EngineIoTest.MjvCopyData
+[       OK ] EngineIoTest.MjvCopyData (82 ms)
+[ RUN      ] EngineIoTest.MisalignedUserAllocator
+[       OK ] EngineIoTest.MisalignedUserAllocator (109 ms)
+[ RUN      ] EngineIoTest.CanMarkAndFreeStack
+[       OK ] EngineIoTest.CanMarkAndFreeStack (49 ms)
+[ RUN      ] EngineIoTest.LargeMemory
+[       OK ] EngineIoTest.LargeMemory (25792 ms)
+[ RUN      ] EngineIoTest.VeryLargeMemory
+[       OK ] EngineIoTest.VeryLargeMemory (7 ms)
+[ RUN      ] EngineIoTest.TestStackShardingForThreads
+[       OK ] EngineIoTest.TestStackShardingForThreads (55 ms)
+[ RUN      ] EngineIoTest.LoadModelBufferRejectsOverflowingSizes
+[       OK ] EngineIoTest.LoadModelBufferRejectsOverflowingSizes (22 ms)
+[ RUN      ] EngineIoTest.LoadModelBufferRejectsMismatchedNamesMapSize
+[       OK ] EngineIoTest.LoadModelBufferRejectsMismatchedNamesMapSize (26 ms)
+[ RUN      ] EngineIoTest.LoadModelBufferRejectsOutOfRangeSizes
+[       OK ] EngineIoTest.LoadModelBufferRejectsOutOfRangeSizes (25 ms)
+[ RUN      ] EngineIoTest.LoadModelBufferRejectsTooSmallDataSizes
+[       OK ] EngineIoTest.LoadModelBufferRejectsTooSmallDataSizes (24 ms)
+[ RUN      ] EngineIoTest.SaveModelAcceptsLargeBufferSize
+[       OK ] EngineIoTest.SaveModelAcceptsLargeBufferSize (22 ms)
+[ RUN      ] EngineIoTest.ArenaAllocMisalignsPointerWhenBaseNotMultiple
+[       OK ] EngineIoTest.ArenaAllocMisalignsPointerWhenBaseNotMultiple (37 ms)
+[ RUN      ] EngineIoTest.LoadModelBufferTruncatedStructsDoesNotLeak
+[       OK ] EngineIoTest.LoadModelBufferTruncatedStructsDoesNotLeak (25 ms)
+[ RUN      ] EngineIoTest.RecompilePreservesThreadPool
+[       OK ] EngineIoTest.RecompilePreservesThreadPool (111 ms)
+[ RUN      ] EngineIoTest.InitPluginZeroesPluginDataBeforeInit
+[       OK ] EngineIoTest.InitPluginZeroesPluginDataBeforeInit (47 ms)
+[ RUN      ] EngineIoTest.LogTimingDiagnosticsBufferOverflow
+[       OK ] EngineIoTest.LogTimingDiagnosticsBufferOverflow (36 ms)
+[ RUN      ] EngineIoTest.FricMixSaveLoad
+[       OK ] EngineIoTest.FricMixSaveLoad (77 ms)
+[----------] 25 tests from EngineIoTest (27093 ms total)
+
+[----------] 34 tests from ValidateReferencesTest
+[ RUN      ] ValidateReferencesTest.BodyReferences
+[       OK ] ValidateReferencesTest.BodyReferences (29 ms)
+[ RUN      ] ValidateReferencesTest.AddressRange
+[       OK ] ValidateReferencesTest.AddressRange (23 ms)
+[ RUN      ] ValidateReferencesTest.AddressRangeNegativeNum
+[       OK ] ValidateReferencesTest.AddressRangeNegativeNum (22 ms)
+[ RUN      ] ValidateReferencesTest.SpoolHinge
+[       OK ] ValidateReferencesTest.SpoolHinge (23 ms)
+[ RUN      ] ValidateReferencesTest.GeomCondim
+[       OK ] ValidateReferencesTest.GeomCondim (25 ms)
+[ RUN      ] ValidateReferencesTest.OptSolMix
+[       OK ] ValidateReferencesTest.OptSolMix (24 ms)
+[ RUN      ] ValidateReferencesTest.HField
+[       OK ] ValidateReferencesTest.HField (28 ms)
+[ RUN      ] ValidateReferencesTest.Texture
+[       OK ] ValidateReferencesTest.Texture (24 ms)
+[ RUN      ] ValidateReferencesTest.Mesh
+[       OK ] ValidateReferencesTest.Mesh (22 ms)
+[ RUN      ] ValidateReferencesTest.GeomPairs
+[       OK ] ValidateReferencesTest.GeomPairs (24 ms)
+[ RUN      ] ValidateReferencesTest.SensorsAddress
+[       OK ] ValidateReferencesTest.SensorsAddress (243 ms)
+[ RUN      ] ValidateReferencesTest.SensorsAddressUser
+[       OK ] ValidateReferencesTest.SensorsAddressUser (33 ms)
+[ RUN      ] ValidateReferencesTest.SensorsObj
+[       OK ] ValidateReferencesTest.SensorsObj (24 ms)
+[ RUN      ] ValidateReferencesTest.MoreBodiesThanGeoms
+[       OK ] ValidateReferencesTest.MoreBodiesThanGeoms (25 ms)
+[ RUN      ] ValidateReferencesTest.BodyExcludes
+[       OK ] ValidateReferencesTest.BodyExcludes (24 ms)
+[ RUN      ] ValidateReferencesTest.FlexPlasticMode
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e628861a0 "flex 'rope' is not rigid and has no equality constraints or passive forces\nElement name 'rope', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ValidateReferencesTest.FlexPlasticMode (32 ms)
+[ RUN      ] ValidateReferencesTest.EqualityConstraints
+[       OK ] ValidateReferencesTest.EqualityConstraints (24 ms)
+[ RUN      ] ValidateReferencesTest.Tuples
+[       OK ] ValidateReferencesTest.Tuples (23 ms)
+[ RUN      ] ValidateReferencesTest.SparseMatrices
+[       OK ] ValidateReferencesTest.SparseMatrices (23 ms)
+[ RUN      ] ValidateReferencesTest.SiteTransmission
+[       OK ] ValidateReferencesTest.SiteTransmission (24 ms)
+[ RUN      ] ValidateReferencesTest.RequiredReferences
+[       OK ] ValidateReferencesTest.RequiredReferences (24 ms)
+[ RUN      ] ValidateReferencesTest.TreeLayout
+[       OK ] ValidateReferencesTest.TreeLayout (26 ms)
+[ RUN      ] ValidateReferencesTest.TreeBodiesAreContiguous
+[       OK ] ValidateReferencesTest.TreeBodiesAreContiguous (23 ms)
+[ RUN      ] ValidateReferencesTest.SensorObjects
+[       OK ] ValidateReferencesTest.SensorObjects (23 ms)
+[ RUN      ] ValidateReferencesTest.TendonChain
+[       OK ] ValidateReferencesTest.TendonChain (22 ms)
+[ RUN      ] ValidateReferencesTest.SpoolIdler
+[       OK ] ValidateReferencesTest.SpoolIdler (24 ms)
+[ RUN      ] ValidateReferencesTest.TendonsAndActuators
+[       OK ] ValidateReferencesTest.TendonsAndActuators (24 ms)
+[ RUN      ] ValidateReferencesTest.SO3Actuator
+[       OK ] ValidateReferencesTest.SO3Actuator (25 ms)
+[ RUN      ] ValidateReferencesTest.LocalIndices
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e62885f50 "flex 'flex' is not rigid and has no equality constraints or passive forces\nElement name 'flex', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ValidateReferencesTest.LocalIndices (32 ms)
+[ RUN      ] ValidateReferencesTest.FlexNodeBodies
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2e628860a0 "flex 'box' is not rigid and has no equality constraints or passive forces\nElement name 'box', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ValidateReferencesTest.FlexNodeBodies (30 ms)
+[ RUN      ] ValidateReferencesTest.RodPlasticBending
+[       OK ] ValidateReferencesTest.RodPlasticBending (34 ms)
+[ RUN      ] ValidateReferencesTest.HistoryAndMoment
+[       OK ] ValidateReferencesTest.HistoryAndMoment (27 ms)
+[ RUN      ] ValidateReferencesTest.SensorSize
+[       OK ] ValidateReferencesTest.SensorSize (23 ms)
+[ RUN      ] ValidateReferencesTest.ContactAndTactileSensorSize
+[       OK ] ValidateReferencesTest.ContactAndTactileSensorSize (23 ms)
+[----------] 34 tests from ValidateReferencesTest (1102 ms total)
+
+[----------] Global test environment tear-down
+[==========] 59 tests from 2 test suites ran. (28197 ms total)
+[  PASSED  ] 59 tests.

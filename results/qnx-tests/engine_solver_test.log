@@ -1,0 +1,77 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 29 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 29 tests from SolverTest
+[ RUN      ] SolverTest.IslandsEquivalent
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] SolverTest.IslandsEquivalent (632 ms)
+[ RUN      ] SolverTest.IslandsEquivalentForward
+[       OK ] SolverTest.IslandsEquivalentForward (338 ms)
+[ RUN      ] SolverTest.SolversEquivalent
+[       OK ] SolverTest.SolversEquivalent (478 ms)
+[ RUN      ] SolverTest.EllipticLineSearchPrecisionDiagnostics
+[       OK ] SolverTest.EllipticLineSearchPrecisionDiagnostics (43 ms)
+[ RUN      ] SolverTest.EllipticLineSearchCancellation
+[       OK ] SolverTest.EllipticLineSearchCancellation (85 ms)
+[ RUN      ] SolverTest.NewtonDecrementTermination
+[       OK ] SolverTest.NewtonDecrementTermination (253 ms)
+[ RUN      ] SolverTest.WarmstartZeroIterations
+[       OK ] SolverTest.WarmstartZeroIterations (64 ms)
+[ RUN      ] SolverTest.WarmstartZeroIterationsIslands
+[       OK ] SolverTest.WarmstartZeroIterationsIslands (47 ms)
+[ RUN      ] SolverTest.ZeroToleranceDisablesTermination
+[       OK ] SolverTest.ZeroToleranceDisablesTermination (54 ms)
+[ RUN      ] SolverTest.EllipticConeHessianSurvivesFrictionRatios
+[       OK ] SolverTest.EllipticConeHessianSurvivesFrictionRatios (67 ms)
+[ RUN      ] SolverTest.ConeFoldEquivalent
+[       OK ] SolverTest.ConeFoldEquivalent (140 ms)
+[ RUN      ] SolverTest.NewtonHessianSurvivesLostPivot
+[       OK ] SolverTest.NewtonHessianSurvivesLostPivot (787 ms)
+[ RUN      ] SolverTest.NewtonFallsBackToCGOnArenaExhaustion
+[       OK ] SolverTest.NewtonFallsBackToCGOnArenaExhaustion (344 ms)
+[ RUN      ] SolverTest.EllipticConeSmallTangentNoNaN
+[       OK ] SolverTest.EllipticConeSmallTangentNoNaN (83 ms)
+[ RUN      ] SolverTest.UnconstrainedMetricIslandBeyondMaxStat
+[       OK ] SolverTest.UnconstrainedMetricIslandBeyondMaxStat (47 ms)
+[ RUN      ] SolverTest.DiscreteCGCoupledTendonConverges
+[       OK ] SolverTest.DiscreteCGCoupledTendonConverges (118 ms)
+[ RUN      ] SolverTest.Discrete2DFlexNewtonSparseMatchesDense
+[       OK ] SolverTest.Discrete2DFlexNewtonSparseMatchesDense (791 ms)
+[ RUN      ] SolverTest.EdgeEquality2DFlexNewtonSparseMatchesDense
+[       OK ] SolverTest.EdgeEquality2DFlexNewtonSparseMatchesDense (676 ms)
+[ RUN      ] SolverTest.Discrete2DFlexNewtonThreadPool
+[       OK ] SolverTest.Discrete2DFlexNewtonThreadPool (306 ms)
+[ RUN      ] SolverTest.Discrete2DFlexNewtonSparseReorderWithFreeBody
+[       OK ] SolverTest.Discrete2DFlexNewtonSparseReorderWithFreeBody (630 ms)
+[ RUN      ] SolverTest.FlexNewtonIncrementalRefactorAndConeFold
+[       OK ] SolverTest.FlexNewtonIncrementalRefactorAndConeFold (1792 ms)
+[ RUN      ] SolverTest.EllipticConeClosedFormFactorAccuracy
+[       OK ] SolverTest.EllipticConeClosedFormFactorAccuracy (446 ms)
+[ RUN      ] SolverTest.DenseEllipticConeFold
+[       OK ] SolverTest.DenseEllipticConeFold (187 ms)
+[ RUN      ] SolverTest.DiscreteZeroIterationsWithinTolerance
+[       OK ] SolverTest.DiscreteZeroIterationsWithinTolerance (694 ms)
+[ RUN      ] SolverTest.PGSWarmstartDisabled
+[       OK ] SolverTest.PGSWarmstartDisabled (165 ms)
+[ RUN      ] SolverTest.PrimalFrictionLossBatchAndZones
+[       OK ] SolverTest.PrimalFrictionLossBatchAndZones (83 ms)
+[ RUN      ] SolverTest.PrimalEllipticMultiSpanAndCondim46
+[       OK ] SolverTest.PrimalEllipticMultiSpanAndCondim46 (126 ms)
+[ RUN      ] SolverTest.DenseEllipticConeFoldDoesNotLatch
+[       OK ] SolverTest.DenseEllipticConeFoldDoesNotLatch (82 ms)
+[ RUN      ] SolverTest.NewtonLineSearchCrossesEllipticConeBoundaries
+[       OK ] SolverTest.NewtonLineSearchCrossesEllipticConeBoundaries (77 ms)
+[----------] 29 tests from SolverTest (9660 ms total)
+
+[----------] Global test environment tear-down
+[==========] 29 tests from 1 test suite ran. (9661 ms total)
+[  PASSED  ] 29 tests.

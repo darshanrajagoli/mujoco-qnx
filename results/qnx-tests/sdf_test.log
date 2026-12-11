@@ -1,0 +1,31 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from SdfPluginTest
+[ RUN      ] SdfPluginTest.GearAndBoltAabbEncloseSurface
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] SdfPluginTest.GearAndBoltAabbEncloseSurface (5 ms)
+[ RUN      ] SdfPluginTest.GearSmoothUnionNegativeKDoesNotInvert
+[       OK ] SdfPluginTest.GearSmoothUnionNegativeKDoesNotInvert (0 ms)
+[ RUN      ] SdfPluginTest.BowlInvalidHeightFailsWithoutNan
+[       OK ] SdfPluginTest.BowlInvalidHeightFailsWithoutNan (2081 ms)
+[ RUN      ] SdfPluginTest.TorusZAxisGradientIsFiniteUnitVector
+[       OK ] SdfPluginTest.TorusZAxisGradientIsFiniteUnitVector (930 ms)
+[ RUN      ] SdfPluginTest.VisualizerCapacityTailSinglePointDoesNotReadOob
+[       OK ] SdfPluginTest.VisualizerCapacityTailSinglePointDoesNotReadOob (379 ms)
+[ RUN      ] SdfPluginTest.ConcurrentCollisionAndVisualizeThreadSafe
+[       OK ] SdfPluginTest.ConcurrentCollisionAndVisualizeThreadSafe (563 ms)
+[----------] 6 tests from SdfPluginTest (3962 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (3962 ms total)
+[  PASSED  ] 6 tests.

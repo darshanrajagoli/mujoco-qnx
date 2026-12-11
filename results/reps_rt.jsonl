@@ -1,0 +1,10 @@
+{"rep":1,"cond":"linuxrt_idle","r":{"os":"linux","cycles":15000,"deadline_misses":4,"skipped_periods":4,"worst_wake_late_us":3826.5,"worst_cycle_work_us":1584.2,"walked_m":2.790,"min_height_m":0.150,"fell":false}}
+{"rep":1,"cond":"linuxrt_load","r":{"os":"linux","cycles":15000,"deadline_misses":170,"skipped_periods":96,"worst_wake_late_us":9164.0,"worst_cycle_work_us":10814.4,"walked_m":2.782,"min_height_m":0.150,"fell":false}}
+{"rep":2,"cond":"linuxrt_idle","r":{"os":"linux","cycles":15000,"deadline_misses":2,"skipped_periods":1,"worst_wake_late_us":2012.0,"worst_cycle_work_us":2716.4,"walked_m":2.790,"min_height_m":0.150,"fell":false}}
+{"rep":2,"cond":"linuxrt_load","r":{"os":"linux","cycles":15000,"deadline_misses":39,"skipped_periods":29,"worst_wake_late_us":7294.5,"worst_cycle_work_us":3496.2,"walked_m":2.757,"min_height_m":0.150,"fell":false}}
+{"rep":3,"cond":"linuxrt_idle","r":{"os":"linux","cycles":15000,"deadline_misses":1,"skipped_periods":1,"worst_wake_late_us":3020.9,"worst_cycle_work_us":1557.2,"walked_m":2.788,"min_height_m":0.150,"fell":false}}
+{"rep":3,"cond":"linuxrt_load","r":{"os":"linux","cycles":15000,"deadline_misses":25,"skipped_periods":11,"worst_wake_late_us":5972.4,"worst_cycle_work_us":4579.0,"walked_m":2.798,"min_height_m":0.150,"fell":false}}
+{"rep":4,"cond":"linuxrt_idle","r":{"os":"linux","cycles":15000,"deadline_misses":17,"skipped_periods":16,"worst_wake_late_us":15603.0,"worst_cycle_work_us":2115.2,"walked_m":2.789,"min_height_m":0.150,"fell":false}}
+{"rep":4,"cond":"linuxrt_load","r":{"os":"linux","cycles":15000,"deadline_misses":582,"skipped_periods":440,"worst_wake_late_us":14671.9,"worst_cycle_work_us":16626.3,"walked_m":2.714,"min_height_m":0.150,"fell":false}}
+{"rep":5,"cond":"linuxrt_idle","r":{"os":"linux","cycles":15000,"deadline_misses":2,"skipped_periods":2,"worst_wake_late_us":4448.2,"worst_cycle_work_us":1896.7,"walked_m":2.789,"min_height_m":0.150,"fell":false}}
+{"rep":5,"cond":"linuxrt_load","r":{"os":"linux","cycles":15000,"deadline_misses":16,"skipped_periods":11,"worst_wake_late_us":8513.7,"worst_cycle_work_us":2734.2,"walked_m":2.798,"min_height_m":0.150,"fell":false}}

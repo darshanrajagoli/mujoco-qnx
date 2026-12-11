@@ -1,0 +1,372 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 142 tests from 24 test suites.
+[----------] Global test environment set-up.
+[----------] 3 tests from VfsTest
+[ RUN      ] VfsTest.HFieldPngWithVFS
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] VfsTest.HFieldPngWithVFS (6 ms)
+[ RUN      ] VfsTest.HFieldCustomWithVFS
+[       OK ] VfsTest.HFieldCustomWithVFS (0 ms)
+[ RUN      ] VfsTest.TexturePngWithVFS
+[       OK ] VfsTest.TexturePngWithVFS (0 ms)
+[----------] 3 tests from VfsTest (8 ms total)
+
+[----------] 7 tests from ContentTypeTest
+[ RUN      ] ContentTypeTest.HFieldPngWithContentType
+[       OK ] ContentTypeTest.HFieldPngWithContentType (0 ms)
+[ RUN      ] ContentTypeTest.HFieldCustomWithContentType
+[       OK ] ContentTypeTest.HFieldCustomWithContentType (0 ms)
+[ RUN      ] ContentTypeTest.HFieldWithContentTypeError
+[       OK ] ContentTypeTest.HFieldWithContentTypeError (0 ms)
+[ RUN      ] ContentTypeTest.TexturePngWithContentType
+[       OK ] ContentTypeTest.TexturePngWithContentType (0 ms)
+[ RUN      ] ContentTypeTest.TextureWithContentTypeError
+[       OK ] ContentTypeTest.TextureWithContentTypeError (0 ms)
+[ RUN      ] ContentTypeTest.TextureLoadPng
+[       OK ] ContentTypeTest.TextureLoadPng (29 ms)
+[ RUN      ] ContentTypeTest.ImageLightsReferenceTexture
+[       OK ] ContentTypeTest.ImageLightsReferenceTexture (31 ms)
+[----------] 7 tests from ContentTypeTest (64 ms total)
+
+[----------] 6 tests from KeyframeTest
+[ RUN      ] KeyframeTest.CheckValues
+[       OK ] KeyframeTest.CheckValues (34 ms)
+[ RUN      ] KeyframeTest.ResetDataKeyframe
+[       OK ] KeyframeTest.ResetDataKeyframe (42 ms)
+[ RUN      ] KeyframeTest.ResetDataKeyframeAcceptsNegativeKeyframe
+[       OK ] KeyframeTest.ResetDataKeyframeAcceptsNegativeKeyframe (44 ms)
+[ RUN      ] KeyframeTest.BadSize
+[       OK ] KeyframeTest.BadSize (0 ms)
+[ RUN      ] KeyframeTest.JointDefaultOverride
+[       OK ] KeyframeTest.JointDefaultOverride (30 ms)
+[ RUN      ] KeyframeTest.ShortVectorTakesDefaults
+[       OK ] KeyframeTest.ShortVectorTakesDefaults (29 ms)
+[----------] 6 tests from KeyframeTest (183 ms total)
+
+[----------] 7 tests from RelativeFrameSensorParsingTest
+[ RUN      ] RelativeFrameSensorParsingTest.RefTypeNotRequired
+[       OK ] RelativeFrameSensorParsingTest.RefTypeNotRequired (28 ms)
+[ RUN      ] RelativeFrameSensorParsingTest.ReferenceBodyFound
+[       OK ] RelativeFrameSensorParsingTest.ReferenceBodyFound (28 ms)
+[ RUN      ] RelativeFrameSensorParsingTest.MissingRefname
+[       OK ] RelativeFrameSensorParsingTest.MissingRefname (0 ms)
+[ RUN      ] RelativeFrameSensorParsingTest.BadRefName
+[       OK ] RelativeFrameSensorParsingTest.BadRefName (0 ms)
+[ RUN      ] RelativeFrameSensorParsingTest.BadRefType
+[       OK ] RelativeFrameSensorParsingTest.BadRefType (0 ms)
+[ RUN      ] RelativeFrameSensorParsingTest.BadObjName
+[       OK ] RelativeFrameSensorParsingTest.BadObjName (0 ms)
+[ RUN      ] RelativeFrameSensorParsingTest.BadObjRefName
+[       OK ] RelativeFrameSensorParsingTest.BadObjRefName (0 ms)
+[----------] 7 tests from RelativeFrameSensorParsingTest (59 ms total)
+
+[----------] 4 tests from SensorTest
+[ RUN      ] SensorTest.OjbtypeParsedButNotRequired
+[       OK ] SensorTest.OjbtypeParsedButNotRequired (29 ms)
+[ RUN      ] SensorTest.NegativeIntervalError
+[       OK ] SensorTest.NegativeIntervalError (0 ms)
+[ RUN      ] SensorTest.PositivePhaseError
+[       OK ] SensorTest.PositivePhaseError (0 ms)
+[ RUN      ] SensorTest.DelayWithoutHistoryError
+[       OK ] SensorTest.DelayWithoutHistoryError (0 ms)
+[----------] 4 tests from SensorTest (30 ms total)
+
+[----------] 13 tests from MjCGeomTest
+[ RUN      ] MjCGeomTest.CapsuleMass
+[       OK ] MjCGeomTest.CapsuleMass (39 ms)
+[ RUN      ] MjCGeomTest.CapsuleInertiaZ
+[       OK ] MjCGeomTest.CapsuleInertiaZ (31 ms)
+[ RUN      ] MjCGeomTest.CapsuleInertiaX
+[       OK ] MjCGeomTest.CapsuleInertiaX (38 ms)
+[ RUN      ] MjCGeomTest.ShellInertiaSphere
+[       OK ] MjCGeomTest.ShellInertiaSphere (30 ms)
+[ RUN      ] MjCGeomTest.ShellInertiaCapsule
+[       OK ] MjCGeomTest.ShellInertiaCapsule (27 ms)
+[ RUN      ] MjCGeomTest.ShellInertiaCylinder
+[       OK ] MjCGeomTest.ShellInertiaCylinder (31 ms)
+[ RUN      ] MjCGeomTest.ShellInertiaEllipsoid
+[       OK ] MjCGeomTest.ShellInertiaEllipsoid (34 ms)
+[ RUN      ] MjCGeomTest.ShellInertiaBox
+[       OK ] MjCGeomTest.ShellInertiaBox (28 ms)
+[ RUN      ] MjCGeomTest.IgnoreGeomOutsideInertiagrouprange
+[       OK ] MjCGeomTest.IgnoreGeomOutsideInertiagrouprange (29 ms)
+[ RUN      ] MjCGeomTest.IgnoreBadGeomOutsideInertiagrouprange
+[       OK ] MjCGeomTest.IgnoreBadGeomOutsideInertiagrouprange (34 ms)
+[ RUN      ] MjCGeomTest.NanSize
+[       OK ] MjCGeomTest.NanSize (0 ms)
+[ RUN      ] MjCGeomTest.BadMeshZeroMassDensityDoesntError
+[       OK ] MjCGeomTest.BadMeshZeroMassDensityDoesntError (28 ms)
+[ RUN      ] MjCGeomTest.FittedPrimitiveHasNoMeshDataid
+[       OK ] MjCGeomTest.FittedPrimitiveHasNoMeshDataid (28 ms)
+[----------] 13 tests from MjCGeomTest (386 ms total)
+
+[----------] 5 tests from MjCSiteTest
+[ RUN      ] MjCSiteTest.MeshSiteValid
+[       OK ] MjCSiteTest.MeshSiteValid (30 ms)
+[ RUN      ] MjCSiteTest.MeshSiteMissingMesh
+[       OK ] MjCSiteTest.MeshSiteMissingMesh (0 ms)
+[ RUN      ] MjCSiteTest.MeshSiteFromtoDisallowed
+[       OK ] MjCSiteTest.MeshSiteFromtoDisallowed (0 ms)
+[ RUN      ] MjCSiteTest.NonMeshSiteWithMeshDisallowed
+[       OK ] MjCSiteTest.NonMeshSiteWithMeshDisallowed (0 ms)
+[ RUN      ] MjCSiteTest.MeshSiteMaterialInheritance
+[       OK ] MjCSiteTest.MeshSiteMaterialInheritance (34 ms)
+[----------] 5 tests from MjCSiteTest (67 ms total)
+
+[----------] 4 tests from MjCJointTest
+[ RUN      ] MjCJointTest.AlignFree
+[       OK ] MjCJointTest.AlignFree (345 ms)
+[ RUN      ] MjCJointTest.BodySimpleFalse
+[       OK ] MjCJointTest.BodySimpleFalse (83 ms)
+[ RUN      ] MjCJointTest.RepeatedSlideAxisDemotesSimpleBody
+[       OK ] MjCJointTest.RepeatedSlideAxisDemotesSimpleBody (44 ms)
+[ RUN      ] MjCJointTest.TendonArmatureCouplingDemotesSimpleBody
+[       OK ] MjCJointTest.TendonArmatureCouplingDemotesSimpleBody (91 ms)
+[----------] 4 tests from MjCJointTest (565 ms total)
+
+[----------] 3 tests from MjCHFieldTest
+[ RUN      ] MjCHFieldTest.PngMap
+[       OK ] MjCHFieldTest.PngMap (32 ms)
+[ RUN      ] MjCHFieldTest.OverflowUserdata
+[       OK ] MjCHFieldTest.OverflowUserdata (0 ms)
+[ RUN      ] MjCHFieldTest.OverflowCustomFile
+[       OK ] MjCHFieldTest.OverflowCustomFile (0 ms)
+[----------] 3 tests from MjCHFieldTest (33 ms total)
+
+[----------] 4 tests from MjCTextureTest
+[ RUN      ] MjCTextureTest.TexturesLoad
+[       OK ] MjCTextureTest.TexturesLoad (29 ms)
+[ RUN      ] MjCTextureTest.BuiltinMustHaveThreeChannels
+[       OK ] MjCTextureTest.BuiltinMustHaveThreeChannels (0 ms)
+[ RUN      ] MjCTextureTest.CubeFromFileMustHaveThreeChannels
+[       OK ] MjCTextureTest.CubeFromFileMustHaveThreeChannels (0 ms)
+[ RUN      ] MjCTextureTest.PixelsSameAfterRecompile
+[       OK ] MjCTextureTest.PixelsSameAfterRecompile (129 ms)
+[----------] 4 tests from MjCTextureTest (161 ms total)
+
+[----------] 1 test from QuatNorm
+[ RUN      ] QuatNorm.QuatNotNormalized
+[       OK ] QuatNorm.QuatNotNormalized (33 ms)
+[----------] 1 test from QuatNorm (33 ms total)
+
+[----------] 6 tests from CameraSpecTest
+[ RUN      ] CameraSpecTest.FovyLimits
+[       OK ] CameraSpecTest.FovyLimits (0 ms)
+[ RUN      ] CameraSpecTest.DuplicatedFocalIgnorePixel
+[       OK ] CameraSpecTest.DuplicatedFocalIgnorePixel (27 ms)
+[ RUN      ] CameraSpecTest.FovyFromResolution
+[       OK ] CameraSpecTest.FovyFromResolution (27 ms)
+[ RUN      ] CameraSpecTest.FovyFromResolutionPixel
+[       OK ] CameraSpecTest.FovyFromResolutionPixel (27 ms)
+[ RUN      ] CameraSpecTest.ParentTargetingNull
+[       OK ] CameraSpecTest.ParentTargetingNull (44 ms)
+[ RUN      ] CameraSpecTest.ParentTargeting
+[       OK ] CameraSpecTest.ParentTargeting (43 ms)
+[----------] 6 tests from CameraSpecTest (172 ms total)
+
+[----------] 2 tests from ActuatorTest
+[ RUN      ] ActuatorTest.DynamicsRequireMatchingInputs
+[       OK ] ActuatorTest.DynamicsRequireMatchingInputs (0 ms)
+[ RUN      ] ActuatorTest.ActuatorOrderDoesntMatter
+[       OK ] ActuatorTest.ActuatorOrderDoesntMatter (92 ms)
+[----------] 2 tests from ActuatorTest (93 ms total)
+
+[----------] 2 tests from InheritrangeTest
+[ RUN      ] InheritrangeTest.ErrorIfTargetMissingRange
+[       OK ] InheritrangeTest.ErrorIfTargetMissingRange (0 ms)
+[ RUN      ] InheritrangeTest.WorksForDegrees
+[       OK ] InheritrangeTest.WorksForDegrees (29 ms)
+[----------] 2 tests from InheritrangeTest (30 ms total)
+
+[----------] 5 tests from ActRangeTest
+[ RUN      ] ActRangeTest.ActRangeParsed
+[       OK ] ActRangeTest.ActRangeParsed (30 ms)
+[ RUN      ] ActRangeTest.ActRangeBad
+[       OK ] ActRangeTest.ActRangeBad (0 ms)
+[ RUN      ] ActRangeTest.ActRangeUndefined
+[       OK ] ActRangeTest.ActRangeUndefined (0 ms)
+[ RUN      ] ActRangeTest.ActRangeNoDyntype
+[       OK ] ActRangeTest.ActRangeNoDyntype (0 ms)
+[ RUN      ] ActRangeTest.ActRangeDefaultsPropagate
+[       OK ] ActRangeTest.ActRangeDefaultsPropagate (29 ms)
+[----------] 5 tests from ActRangeTest (61 ms total)
+
+[----------] 4 tests from ActDimTest
+[ RUN      ] ActDimTest.BiggerThanOneOnlyForUser
+[       OK ] ActDimTest.BiggerThanOneOnlyForUser (0 ms)
+[ RUN      ] ActDimTest.NonzeroNotAllowedInStateless
+[       OK ] ActDimTest.NonzeroNotAllowedInStateless (0 ms)
+[ RUN      ] ActDimTest.ZeroNotAllowedInStateful
+[       OK ] ActDimTest.ZeroNotAllowedInStateful (0 ms)
+[ RUN      ] ActDimTest.DCMotorMustMatchParameters
+[       OK ] ActDimTest.DCMotorMustMatchParameters (28 ms)
+[----------] 4 tests from ActDimTest (29 ms total)
+
+[----------] 8 tests from UserDataTest
+[ RUN      ] UserDataTest.NBodyTooSmall
+[       OK ] UserDataTest.NBodyTooSmall (0 ms)
+[ RUN      ] UserDataTest.NJointTooSmall
+[       OK ] UserDataTest.NJointTooSmall (0 ms)
+[ RUN      ] UserDataTest.NGeomTooSmall
+[       OK ] UserDataTest.NGeomTooSmall (0 ms)
+[ RUN      ] UserDataTest.NSiteTooSmall
+[       OK ] UserDataTest.NSiteTooSmall (0 ms)
+[ RUN      ] UserDataTest.NCameraTooSmall
+[       OK ] UserDataTest.NCameraTooSmall (0 ms)
+[ RUN      ] UserDataTest.NTendonTooSmall
+[       OK ] UserDataTest.NTendonTooSmall (0 ms)
+[ RUN      ] UserDataTest.NActuatorTooSmall
+[       OK ] UserDataTest.NActuatorTooSmall (0 ms)
+[ RUN      ] UserDataTest.NSensorTooSmall
+[       OK ] UserDataTest.NSensorTooSmall (0 ms)
+[----------] 8 tests from UserDataTest (1 ms total)
+
+[----------] 6 tests from LimitedTest
+[ RUN      ] LimitedTest.JointLimited
+[       OK ] LimitedTest.JointLimited (30 ms)
+[ RUN      ] LimitedTest.ErrorIfLimitedMissingOnJoint
+[       OK ] LimitedTest.ErrorIfLimitedMissingOnJoint (0 ms)
+[ RUN      ] LimitedTest.ExplicitLimitedFalseIsOk
+[       OK ] LimitedTest.ExplicitLimitedFalseIsOk (27 ms)
+[ RUN      ] LimitedTest.ErrorIfLimitedMissingOnTendon
+[       OK ] LimitedTest.ErrorIfLimitedMissingOnTendon (0 ms)
+[ RUN      ] LimitedTest.ErrorIfForceLimitedMissingOnActuator
+[       OK ] LimitedTest.ErrorIfForceLimitedMissingOnActuator (0 ms)
+[ RUN      ] LimitedTest.ErrorIfActuatorForceLimitedMissingOnJoint
+[       OK ] LimitedTest.ErrorIfActuatorForceLimitedMissingOnJoint (0 ms)
+[----------] 6 tests from LimitedTest (59 ms total)
+
+[----------] 27 tests from TendonTest
+[ RUN      ] TendonTest.ZeroStiffnessCableDampingWarns
+[       OK ] TendonTest.ZeroStiffnessCableDampingWarns (109 ms)
+[ RUN      ] TendonTest.ZeroStiffnessCableWarningOnlyWhenDampingIsLost
+[       OK ] TendonTest.ZeroStiffnessCableWarningOnlyWhenDampingIsLost (187 ms)
+[ RUN      ] TendonTest.SiteBetweenPulleyNotAllowed
+[       OK ] TendonTest.SiteBetweenPulleyNotAllowed (0 ms)
+[ RUN      ] TendonTest.PulleyZeroDivisorRejected
+[       OK ] TendonTest.PulleyZeroDivisorRejected (0 ms)
+[ RUN      ] TendonTest.FixedTendonRejectsNegativeArmatureNonScalarAndDuplicateJoints
+[       OK ] TendonTest.FixedTendonRejectsNegativeArmatureNonScalarAndDuplicateJoints (0 ms)
+[ RUN      ] TendonTest.ChainRequiresCylinders
+[       OK ] TendonTest.ChainRequiresCylinders (0 ms)
+[ RUN      ] TendonTest.ChainRequiresSidesite
+[       OK ] TendonTest.ChainRequiresSidesite (0 ms)
+[ RUN      ] TendonTest.ChainSidesiteInside
+[       OK ] TendonTest.ChainSidesiteInside (0 ms)
+[ RUN      ] TendonTest.ChainRepeatedGeom
+[       OK ] TendonTest.ChainRepeatedGeom (0 ms)
+[ RUN      ] TendonTest.ChainRepeatedGeomNotConsecutive
+[       OK ] TendonTest.ChainRepeatedGeomNotConsecutive (0 ms)
+[ RUN      ] TendonTest.ChainSpool
+[       OK ] TendonTest.ChainSpool (0 ms)
+[ RUN      ] TendonTest.SpoolIdler
+[       OK ] TendonTest.SpoolIdler (33 ms)
+[ RUN      ] TendonTest.SpoolIdlerErrors
+[       OK ] TendonTest.SpoolIdlerErrors (1 ms)
+[ RUN      ] TendonTest.SpoolMultiIdlerSubtree
+[       OK ] TendonTest.SpoolMultiIdlerSubtree (103 ms)
+[ RUN      ] TendonTest.SpoolEndSiteSubtree
+[       OK ] TendonTest.SpoolEndSiteSubtree (187 ms)
+[ RUN      ] TendonTest.ChainBodyPlacement
+[       OK ] TendonTest.ChainBodyPlacement (115 ms)
+[ RUN      ] TendonTest.ChainSidesiteOnSurfaceRoundTrip
+[       OK ] TendonTest.ChainSidesiteOnSurfaceRoundTrip (122 ms)
+[ RUN      ] TendonTest.ChainNonParallelAxes
+[       OK ] TendonTest.ChainNonParallelAxes (31 ms)
+[ RUN      ] TendonTest.ChainNonParallelHinge
+[       OK ] TendonTest.ChainNonParallelHinge (29 ms)
+[ RUN      ] TendonTest.ChainNonParallelCumulativeTilt
+[       OK ] TendonTest.ChainNonParallelCumulativeTilt (30 ms)
+[ RUN      ] TendonTest.ChainRotatedAxesRoundTrip
+[       OK ] TendonTest.ChainRotatedAxesRoundTrip (64 ms)
+[ RUN      ] TendonTest.ChainBallJoint
+[       OK ] TendonTest.ChainBallJoint (0 ms)
+[ RUN      ] TendonTest.ChainMocapBody
+[       OK ] TendonTest.ChainMocapBody (0 ms)
+[ RUN      ] TendonTest.ChainNotBracketedBySites
+[       OK ] TendonTest.ChainNotBracketedBySites (0 ms)
+[ RUN      ] TendonTest.ActuatorForceRangeNotAllowed
+[       OK ] TendonTest.ActuatorForceRangeNotAllowed (0 ms)
+[ RUN      ] TendonTest.ActuatorForceRangeAutoLimited
+[       OK ] TendonTest.ActuatorForceRangeAutoLimited (31 ms)
+[ RUN      ] TendonTest.ErrorIfActuatorForceLimitedMissing
+[       OK ] TendonTest.ErrorIfActuatorForceLimitedMissing (0 ms)
+[----------] 27 tests from TendonTest (1057 ms total)
+
+[----------] 2 tests from SpringrangeTest
+[ RUN      ] SpringrangeTest.DefaultsPropagate
+[       OK ] SpringrangeTest.DefaultsPropagate (31 ms)
+[ RUN      ] SpringrangeTest.InvalidRange
+[       OK ] SpringrangeTest.InvalidRange (0 ms)
+[----------] 2 tests from SpringrangeTest (31 ms total)
+
+[----------] 12 tests from UserObjectsTest
+[ RUN      ] UserObjectsTest.Frame
+[       OK ] UserObjectsTest.Frame (41 ms)
+[ RUN      ] UserObjectsTest.FrameTransformsLight
+[       OK ] UserObjectsTest.FrameTransformsLight (28 ms)
+[ RUN      ] UserObjectsTest.RobustBVH
+[       OK ] UserObjectsTest.RobustBVH (60 ms)
+[ RUN      ] UserObjectsTest.BadConnect
+[       OK ] UserObjectsTest.BadConnect (82 ms)
+[ RUN      ] UserObjectsTest.BadWeld
+[       OK ] UserObjectsTest.BadWeld (107 ms)
+[ RUN      ] UserObjectsTest.Inertial
+[       OK ] UserObjectsTest.Inertial (34 ms)
+[ RUN      ] UserObjectsTest.FuseStaticWithRotatedInertial
+[       OK ] UserObjectsTest.FuseStaticWithRotatedInertial (29 ms)
+[ RUN      ] UserObjectsTest.ZeroMass
+[       OK ] UserObjectsTest.ZeroMass (30 ms)
+[ RUN      ] UserObjectsTest.FullInertiaBoundInertia
+[       OK ] UserObjectsTest.FullInertiaBoundInertia (31 ms)
+[ RUN      ] UserObjectsTest.GeomInferredInertiaBoundInertia
+[       OK ] UserObjectsTest.GeomInferredInertiaBoundInertia (28 ms)
+[ RUN      ] UserObjectsTest.PairUndefinedSolrefFromGeoms
+[       OK ] UserObjectsTest.PairUndefinedSolrefFromGeoms (29 ms)
+[ RUN      ] UserObjectsTest.FricMixSpecDefaultsCopyPairAndValidation
+[       OK ] UserObjectsTest.FricMixSpecDefaultsCopyPairAndValidation (110 ms)
+[----------] 12 tests from UserObjectsTest (617 ms total)
+
+[----------] 4 tests from OctreeSDFTest
+[ RUN      ] OctreeSDFTest.TetrahedronSDFSign
+[       OK ] OctreeSDFTest.TetrahedronSDFSign (94 ms)
+[ RUN      ] OctreeSDFTest.BoxSDFCoefficients
+[       OK ] OctreeSDFTest.BoxSDFCoefficients (28 ms)
+[ RUN      ] OctreeSDFTest.SphereSDF
+[       OK ] OctreeSDFTest.SphereSDF (334 ms)
+[ RUN      ] OctreeSDFTest.TorusSDF
+[       OK ] OctreeSDFTest.TorusSDF (555 ms)
+[----------] 4 tests from OctreeSDFTest (1014 ms total)
+
+[----------] 2 tests from ActuatorTransmissionTest
+[ RUN      ] ActuatorTransmissionTest.DampingRejectsSiteTransmission
+[       OK ] ActuatorTransmissionTest.DampingRejectsSiteTransmission (0 ms)
+[ RUN      ] ActuatorTransmissionTest.ArmatureRejectsSiteTransmission
+[       OK ] ActuatorTransmissionTest.ArmatureRejectsSiteTransmission (0 ms)
+[----------] 2 tests from ActuatorTransmissionTest (0 ms total)
+
+[----------] 5 tests from MujocoTest
+[ RUN      ] MujocoTest.CamprojectionAndRangefinderCameraValidation
+[       OK ] MujocoTest.CamprojectionAndRangefinderCameraValidation (8 ms)
+[ RUN      ] MujocoTest.AddBodyChildrenWithDeletedChildclassDoesNotInsertNullDef
+[       OK ] MujocoTest.AddBodyChildrenWithDeletedChildclassDoesNotInsertNullDef (0 ms)
+[ RUN      ] MujocoTest.AddTreeObjectsFastPathAndInteriorFallback
+[       OK ] MujocoTest.AddTreeObjectsFastPathAndInteriorFallback (51 ms)
+[ RUN      ] MujocoTest.AddTreeObjectsAttachByReferenceSkipsFastPath
+[       OK ] MujocoTest.AddTreeObjectsAttachByReferenceSkipsFastPath (25 ms)
+[ RUN      ] MujocoTest.OptionSolMix
+[       OK ] MujocoTest.OptionSolMix (64 ms)
+[----------] 5 tests from MujocoTest (150 ms total)
+
+[----------] Global test environment tear-down
+[==========] 142 tests from 24 test suites ran. (4918 ms total)
+[  PASSED  ] 142 tests.

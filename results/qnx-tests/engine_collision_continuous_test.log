@@ -1,0 +1,183 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 26 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 26 tests from ContinuousCollisionTest
+[ RUN      ] ContinuousCollisionTest.PointTriangleDistance
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] ContinuousCollisionTest.PointTriangleDistance (4 ms)
+[ RUN      ] ContinuousCollisionTest.SegmentSegmentDistance
+[       OK ] ContinuousCollisionTest.SegmentSegmentDistance (0 ms)
+[ RUN      ] ContinuousCollisionTest.GeomDistance
+[       OK ] ContinuousCollisionTest.GeomDistance (53 ms)
+[ RUN      ] ContinuousCollisionTest.BoxFeatures
+[       OK ] ContinuousCollisionTest.BoxFeatures (51 ms)
+[ RUN      ] ContinuousCollisionTest.MeshFeatures
+[       OK ] ContinuousCollisionTest.MeshFeatures (57 ms)
+[ RUN      ] ContinuousCollisionTest.PairGapVertexTriangleGradient
+[       OK ] ContinuousCollisionTest.PairGapVertexTriangleGradient (53 ms)
+[ RUN      ] ContinuousCollisionTest.AdvanceCapsCrossing
+[       OK ] ContinuousCollisionTest.AdvanceCapsCrossing (55 ms)
+[ RUN      ] ContinuousCollisionTest.CandidatesFindApproachingPairs
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4471afecd0 "flex 'lower' is not rigid and has no equality constraints or passive forces\nElement name 'lower', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4471afecd0 "flex 'upper' is not rigid and has no equality constraints or passive forces\nElement name 'upper', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4471afecd0 "flex 'lower' is not rigid and has no equality constraints or passive forces\nElement name 'lower', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4471afecd0 "flex 'upper' is not rigid and has no equality constraints or passive forces\nElement name 'upper', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ContinuousCollisionTest.CandidatesFindApproachingPairs (112 ms)
+[ RUN      ] ContinuousCollisionTest.CandidatesFollowCollisionFiltering
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4471afed00 "flex 'lower' is not rigid and has no equality constraints or passive forces\nElement name 'lower', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4471afed00 "flex 'upper' is not rigid and has no equality constraints or passive forces\nElement name 'upper', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ContinuousCollisionTest.CandidatesFollowCollisionFiltering (53 ms)
+[ RUN      ] ContinuousCollisionTest.CandidatesCoverTheSweep
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4471afebe0 "flex 'cloth' is not rigid and has no equality constraints or passive forces\nElement name 'cloth', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4471afebe0 "flex 'lower' is not rigid and has no equality constraints or passive forces\nElement name 'lower', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4471afebe0 "flex 'upper' is not rigid and has no equality constraints or passive forces\nElement name 'upper', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ContinuousCollisionTest.CandidatesCoverTheSweep (114 ms)
+[ RUN      ] ContinuousCollisionTest.SmoothGeomFeatures
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4471afee00 "flex 'cloth' is not rigid and has no equality constraints or passive forces\nElement name 'cloth', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ContinuousCollisionTest.SmoothGeomFeatures (53 ms)
+[ RUN      ] ContinuousCollisionTest.CandidatesCoverARotatingTriangle
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4471afed30 "flex 'tri' is not rigid and has no equality constraints or passive forces\nElement name 'tri', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4471afed30 "flex 'pt' is not rigid and has no equality constraints or passive forces\nElement name 'pt', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ContinuousCollisionTest.CandidatesCoverARotatingTriangle (58 ms)
+[ RUN      ] ContinuousCollisionTest.GjkDistPositiveDistanceAndWarmstart
+[       OK ] ContinuousCollisionTest.GjkDistPositiveDistanceAndWarmstart (51 ms)
+[ RUN      ] ContinuousCollisionTest.EllipsoidCylinderAndMeshGeomDist
+[       OK ] ContinuousCollisionTest.EllipsoidCylinderAndMeshGeomDist (49 ms)
+[ RUN      ] ContinuousCollisionTest.EllipsoidCenterUnitNormal
+[       OK ] ContinuousCollisionTest.EllipsoidCenterUnitNormal (48 ms)
+[ RUN      ] ContinuousCollisionTest.AdvanceGeomPairFindsTimeOfImpact
+[       OK ] ContinuousCollisionTest.AdvanceGeomPairFindsTimeOfImpact (52 ms)
+[ RUN      ] ContinuousCollisionTest.HighSpeedConvexGeomsDoNotTunnelInMjStep
+[       OK ] ContinuousCollisionTest.HighSpeedConvexGeomsDoNotTunnelInMjStep (52 ms)
+[ RUN      ] ContinuousCollisionTest.SlightlyTiltedThinCardGetsFourFaceContacts
+[       OK ] ContinuousCollisionTest.SlightlyTiltedThinCardGetsFourFaceContacts (50 ms)
+[ RUN      ] ContinuousCollisionTest.RayOcclusionRespectsContactExclude
+[       OK ] ContinuousCollisionTest.RayOcclusionRespectsContactExclude (49 ms)
+[ RUN      ] ContinuousCollisionTest.RayOcclusionRespectsExplicitPair
+[       OK ] ContinuousCollisionTest.RayOcclusionRespectsExplicitPair (47 ms)
+[ RUN      ] ContinuousCollisionTest.RayOcclusionSkipsSameMovingWeld
+[       OK ] ContinuousCollisionTest.RayOcclusionSkipsSameMovingWeld (45 ms)
+[ RUN      ] ContinuousCollisionTest.RayOcclusionUsesSweptTrajectoriesForOrthogonalCatch
+[       OK ] ContinuousCollisionTest.RayOcclusionUsesSweptTrajectoriesForOrthogonalCatch (54 ms)
+[ RUN      ] ContinuousCollisionTest.RayOcclusionIgnoresSupportingFloorWhenPlateSlidesIntoWall
+[       OK ] ContinuousCollisionTest.RayOcclusionIgnoresSupportingFloorWhenPlateSlidesIntoWall (54 ms)
+[ DISABLED ] ContinuousCollisionTest.DISABLED_ThickMovingGeomCatchesThinStationaryGeomAndCardVsMesh
+[ RUN      ] ContinuousCollisionTest.ArenaExhaustionIPC
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4471afefe0 "flex 'f1' is not rigid and has no equality constraints or passive forces\nElement name 'f1', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4471afefe0 "flex 'f2' is not rigid and has no equality constraints or passive forces\nElement name 'f2', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4471afefe0 "flex 'f1' is not rigid and has no equality constraints or passive forces\nElement name 'f1', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4471afefe0 "flex 'f2' is not rigid and has no equality constraints or passive forces\nElement name 'f2', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ContinuousCollisionTest.ArenaExhaustionIPC (88 ms)
+[ RUN      ] ContinuousCollisionTest.ArenaExhaustionIPCMergeActiveSet
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4471afee90 "flex 's1' is not rigid and has no equality constraints or passive forces\nElement name 's1', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@4471afee90 "flex 's2' is not rigid and has no equality constraints or passive forces\nElement name 's2', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ContinuousCollisionTest.ArenaExhaustionIPCMergeActiveSet (4 ms)
+[ RUN      ] ContinuousCollisionTest.WitnessTransportPreservesToiAndMulticontact
+[       OK ] ContinuousCollisionTest.WitnessTransportPreservesToiAndMulticontact (52 ms)
+[----------] 26 tests from ContinuousCollisionTest (1382 ms total)
+
+[----------] Global test environment tear-down
+[==========] 26 tests from 1 test suite ran. (1382 ms total)
+[  PASSED  ] 26 tests.
+
+  YOU HAVE 1 DISABLED TEST
+

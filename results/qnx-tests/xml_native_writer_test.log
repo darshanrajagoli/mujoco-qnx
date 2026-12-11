@@ -1,0 +1,373 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 140 tests from 4 test suites.
+[----------] Global test environment set-up.
+[----------] 113 tests from XMLWriterTest
+[ RUN      ] XMLWriterTest.EmptyModel
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] XMLWriterTest.EmptyModel (53 ms)
+[ RUN      ] XMLWriterTest.KeepsDCMotorNoInputs
+[       OK ] XMLWriterTest.KeepsDCMotorNoInputs (57 ms)
+[ RUN      ] XMLWriterTest.KeepsDeclaredInputs
+[       OK ] XMLWriterTest.KeepsDeclaredInputs (57 ms)
+[ RUN      ] XMLWriterTest.SavesMemory
+[       OK ] XMLWriterTest.SavesMemory (22 ms)
+[ RUN      ] XMLWriterTest.SavesDisableSensor
+[       OK ] XMLWriterTest.SavesDisableSensor (29 ms)
+[ RUN      ] XMLWriterTest.SavesInertial
+[       OK ] XMLWriterTest.SavesInertial (28 ms)
+[ RUN      ] XMLWriterTest.SavingControlsAreNotSaved
+[       OK ] XMLWriterTest.SavingControlsAreNotSaved (29 ms)
+[ RUN      ] XMLWriterTest.EmptyUserSensor
+[       OK ] XMLWriterTest.EmptyUserSensor (27 ms)
+[ RUN      ] XMLWriterTest.KeepsEmptyClasses
+[       OK ] XMLWriterTest.KeepsEmptyClasses (28 ms)
+[ RUN      ] XMLWriterTest.KeepsExplicitInertial
+[       OK ] XMLWriterTest.KeepsExplicitInertial (31 ms)
+[ RUN      ] XMLWriterTest.NotAddsInertial
+[       OK ] XMLWriterTest.NotAddsInertial (51 ms)
+[ RUN      ] XMLWriterTest.KeepsTotalMass
+[       OK ] XMLWriterTest.KeepsTotalMass (123 ms)
+[ RUN      ] XMLWriterTest.KeepsInertiaOfAttachedBodies
+[       OK ] XMLWriterTest.KeepsInertiaOfAttachedBodies (239 ms)
+[ RUN      ] XMLWriterTest.KeepsCompiledInertiaOfEditedSpec
+[       OK ] XMLWriterTest.KeepsCompiledInertiaOfEditedSpec (165 ms)
+[ RUN      ] XMLWriterTest.KeepsBoundMassInertia
+[       OK ] XMLWriterTest.KeepsBoundMassInertia (30 ms)
+[ RUN      ] XMLWriterTest.DropsZeroBoundMassInertia
+[       OK ] XMLWriterTest.DropsZeroBoundMassInertia (47 ms)
+[ RUN      ] XMLWriterTest.KeepsInertiaFromGeomFalse
+[       OK ] XMLWriterTest.KeepsInertiaFromGeomFalse (64 ms)
+[ RUN      ] XMLWriterTest.DropsInertialIfFromGeom
+[       OK ] XMLWriterTest.DropsInertialIfFromGeom (31 ms)
+[ RUN      ] XMLWriterTest.KeepsInertiaGroupRange
+[       OK ] XMLWriterTest.KeepsInertiaGroupRange (61 ms)
+[ RUN      ] XMLWriterTest.KeepsAutoLimitsFalse
+[       OK ] XMLWriterTest.KeepsAutoLimitsFalse (32 ms)
+[ RUN      ] XMLWriterTest.DoesNotKeepInferredJointLimited
+[       OK ] XMLWriterTest.DoesNotKeepInferredJointLimited (28 ms)
+[ RUN      ] XMLWriterTest.KeepsExplicitJointLimited
+[       OK ] XMLWriterTest.KeepsExplicitJointLimited (28 ms)
+[ RUN      ] XMLWriterTest.KeepsJointLimitedFalseIfAutoLimits
+[       OK ] XMLWriterTest.KeepsJointLimitedFalseIfAutoLimits (29 ms)
+[ RUN      ] XMLWriterTest.DoesNotKeepInferredTendonLimited
+[       OK ] XMLWriterTest.DoesNotKeepInferredTendonLimited (27 ms)
+[ RUN      ] XMLWriterTest.KeepsExplicitTendonLimitedIfAutoLimits
+[       OK ] XMLWriterTest.KeepsExplicitTendonLimitedIfAutoLimits (28 ms)
+[ RUN      ] XMLWriterTest.KeepsTendonLimitedFalseIfAutoLimits
+[       OK ] XMLWriterTest.KeepsTendonLimitedFalseIfAutoLimits (27 ms)
+[ RUN      ] XMLWriterTest.DoesNotKeepInferredActlimited
+[       OK ] XMLWriterTest.DoesNotKeepInferredActlimited (28 ms)
+[ RUN      ] XMLWriterTest.KeepsExplicitActlimitedIfAutoLimits
+[       OK ] XMLWriterTest.KeepsExplicitActlimitedIfAutoLimits (28 ms)
+[ RUN      ] XMLWriterTest.KeepsActlimitedFalse
+[       OK ] XMLWriterTest.KeepsActlimitedFalse (36 ms)
+[ RUN      ] XMLWriterTest.DoesNotKeepInferredCtrllimited
+[       OK ] XMLWriterTest.DoesNotKeepInferredCtrllimited (36 ms)
+[ RUN      ] XMLWriterTest.KeepsExplicitCtrllimitedIfAutoLimits
+[       OK ] XMLWriterTest.KeepsExplicitCtrllimitedIfAutoLimits (29 ms)
+[ RUN      ] XMLWriterTest.KeepsCtrllimitedFalse
+[       OK ] XMLWriterTest.KeepsCtrllimitedFalse (29 ms)
+[ RUN      ] XMLWriterTest.DoesNotKeepInferredForcelimited
+[       OK ] XMLWriterTest.DoesNotKeepInferredForcelimited (31 ms)
+[ RUN      ] XMLWriterTest.KeepsExplicitForcelimited
+[       OK ] XMLWriterTest.KeepsExplicitForcelimited (31 ms)
+[ RUN      ] XMLWriterTest.KeepsForcelimitedFalse
+[       OK ] XMLWriterTest.KeepsForcelimitedFalse (31 ms)
+[ RUN      ] XMLWriterTest.WritesGravComp
+[       OK ] XMLWriterTest.WritesGravComp (31 ms)
+[ RUN      ] XMLWriterTest.WritesBodyPos
+[       OK ] XMLWriterTest.WritesBodyPos (35 ms)
+[ RUN      ] XMLWriterTest.UndefinedMassDensity
+[       OK ] XMLWriterTest.UndefinedMassDensity (34 ms)
+[ RUN      ] XMLWriterTest.WritesDefaults
+[       OK ] XMLWriterTest.WritesDefaults (32 ms)
+[ RUN      ] XMLWriterTest.WritesMassOfDefaults
+[       OK ] XMLWriterTest.WritesMassOfDefaults (81 ms)
+[ RUN      ] XMLWriterTest.WritesActuatorDefaults
+[       OK ] XMLWriterTest.WritesActuatorDefaults (33 ms)
+[ RUN      ] XMLWriterTest.WritesFrameDefaults
+[       OK ] XMLWriterTest.WritesFrameDefaults (35 ms)
+[ RUN      ] XMLWriterTest.FramesRoundTrip
+[       OK ] XMLWriterTest.FramesRoundTrip (70 ms)
+[ RUN      ] XMLWriterTest.KeepsOrderAroundFrames
+[       OK ] XMLWriterTest.KeepsOrderAroundFrames (59 ms)
+[ RUN      ] XMLWriterTest.KeepsMainClassUnderChildclass
+[       OK ] XMLWriterTest.KeepsMainClassUnderChildclass (68 ms)
+[ RUN      ] XMLWriterTest.FramesInAlignedBody
+[       OK ] XMLWriterTest.FramesInAlignedBody (60 ms)
+[ RUN      ] XMLWriterTest.BodyPluginWrittenOnce
+[       OK ] XMLWriterTest.BodyPluginWrittenOnce (30 ms)
+[ RUN      ] XMLWriterTest.InertialInFrame
+[       OK ] XMLWriterTest.InertialInFrame (62 ms)
+[ RUN      ] XMLWriterTest.WritesDensity
+[       OK ] XMLWriterTest.WritesDensity (39 ms)
+[ RUN      ] XMLWriterTest.WritesMass
+[       OK ] XMLWriterTest.WritesMass (33 ms)
+[ RUN      ] XMLWriterTest.ZeroMass
+[       OK ] XMLWriterTest.ZeroMass (30 ms)
+[ RUN      ] XMLWriterTest.OverwritesDensity
+[       OK ] XMLWriterTest.OverwritesDensity (38 ms)
+[ RUN      ] XMLWriterTest.SaveDefaultMass
+[       OK ] XMLWriterTest.SaveDefaultMass (34 ms)
+[ RUN      ] XMLWriterTest.SaveMeshSite
+[       OK ] XMLWriterTest.SaveMeshSite (37 ms)
+[ RUN      ] XMLWriterTest.UsesTwoSpaces
+[       OK ] XMLWriterTest.UsesTwoSpaces (38 ms)
+[ RUN      ] XMLWriterTest.WritesSkin
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@199723f250 "flex 'B0' is not rigid and has no equality constraints or passive forces\nElement name 'B0', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@199723f250 "flex 'B0' is not rigid and has no equality constraints or passive forces\nElement name 'B0', id 0, line 106")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] XMLWriterTest.WritesSkin (82 ms)
+[ RUN      ] XMLWriterTest.WritesPinnedFlexNodes
+[       OK ] XMLWriterTest.WritesPinnedFlexNodes (73 ms)
+[ RUN      ] XMLWriterTest.WritesFlexYield
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@199723f1d0 "flex 'box' is not rigid and has no equality constraints or passive forces\nElement name 'box', id 3")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@199723f1d0 "flex 'box' is not rigid and has no equality constraints or passive forces\nElement name 'box', id 3, line 227")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] XMLWriterTest.WritesFlexYield (134 ms)
+[ RUN      ] XMLWriterTest.KeepsEmptyFlexCells
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@199723f660 "flex 'test' is not rigid and has no equality constraints or passive forces\nElement name 'test', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@199723f660 "flex 'turned' is not rigid and has no equality constraints or passive forces\nElement name 'turned', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@199723f660 "flex 'test' is not rigid and has no equality constraints or passive forces\nElement name 'test', id 0, line 336")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@199723f660 "flex 'turned' is not rigid and has no equality constraints or passive forces\nElement name 'turned', id 1, line 340")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] XMLWriterTest.KeepsEmptyFlexCells (134 ms)
+[ RUN      ] XMLWriterTest.WritesHfield
+[       OK ] XMLWriterTest.WritesHfield (94 ms)
+[ RUN      ] XMLWriterTest.WritesHfieldRejectsDimensionOverflow
+[       OK ] XMLWriterTest.WritesHfieldRejectsDimensionOverflow (0 ms)
+[ RUN      ] XMLWriterTest.WritesHfieldRejectsMismatchedElevation
+[       OK ] XMLWriterTest.WritesHfieldRejectsMismatchedElevation (0 ms)
+[ RUN      ] XMLWriterTest.WritesLight
+[       OK ] XMLWriterTest.WritesLight (62 ms)
+[ RUN      ] XMLWriterTest.WritesMaterial
+[       OK ] XMLWriterTest.WritesMaterial (63 ms)
+[ RUN      ] XMLWriterTest.SpringlengthOneValue
+[       OK ] XMLWriterTest.SpringlengthOneValue (34 ms)
+[ RUN      ] XMLWriterTest.SpringlengthTwoValues
+[       OK ] XMLWriterTest.SpringlengthTwoValues (39 ms)
+[ RUN      ] XMLWriterTest.Actdim
+[       OK ] XMLWriterTest.Actdim (35 ms)
+[ RUN      ] XMLWriterTest.ActdimDefaults
+[       OK ] XMLWriterTest.ActdimDefaults (40 ms)
+[ RUN      ] XMLWriterTest.TrimsDefaults
+[       OK ] XMLWriterTest.TrimsDefaults (35 ms)
+[ RUN      ] XMLWriterTest.DoesntSaveGlobal
+[       OK ] XMLWriterTest.DoesntSaveGlobal (32 ms)
+[ RUN      ] XMLWriterTest.InheritrangeSavedAsRange
+[       OK ] XMLWriterTest.InheritrangeSavedAsRange (35 ms)
+[ RUN      ] XMLWriterTest.InheritedInheritrangeSavedAsRange
+[       OK ] XMLWriterTest.InheritedInheritrangeSavedAsRange (31 ms)
+[ RUN      ] XMLWriterTest.SetPrecision
+[       OK ] XMLWriterTest.SetPrecision (85 ms)
+[ RUN      ] XMLWriterTest.ExactPrecision
+[       OK ] XMLWriterTest.ExactPrecision (65 ms)
+[ RUN      ] XMLWriterTest.SetPrecisionVectors
+[       OK ] XMLWriterTest.SetPrecisionVectors (62 ms)
+[ RUN      ] XMLWriterTest.NonRGBTextures
+[       OK ] XMLWriterTest.NonRGBTextures (38 ms)
+[ RUN      ] XMLWriterTest.KeepsTextureChannels
+[       OK ] XMLWriterTest.KeepsTextureChannels (35 ms)
+[ RUN      ] XMLWriterTest.TextureDefaultsRoundTrip
+[       OK ] XMLWriterTest.TextureDefaultsRoundTrip (33 ms)
+[ RUN      ] XMLWriterTest.TextureDefaultsFile
+[       OK ] XMLWriterTest.TextureDefaultsFile (34 ms)
+[ RUN      ] XMLWriterTest.TextureDefaultsRejectFile
+[       OK ] XMLWriterTest.TextureDefaultsRejectFile (0 ms)
+[ RUN      ] XMLWriterTest.TextureWithoutDefaultsUnchanged
+[       OK ] XMLWriterTest.TextureWithoutDefaultsUnchanged (33 ms)
+[ RUN      ] XMLWriterTest.ExpandAttach
+[       OK ] XMLWriterTest.ExpandAttach (28 ms)
+[ RUN      ] XMLWriterTest.WritesCameraOutput
+[       OK ] XMLWriterTest.WritesCameraOutput (30 ms)
+[ RUN      ] XMLWriterTest.WritesCameraOutputDefault
+[       OK ] XMLWriterTest.WritesCameraOutputDefault (72 ms)
+[ RUN      ] XMLWriterTest.WritesCameraDistortion
+[       OK ] XMLWriterTest.WritesCameraDistortion (76 ms)
+[ RUN      ] XMLWriterTest.WritesEnergySensors
+[       OK ] XMLWriterTest.WritesEnergySensors (74 ms)
+[ RUN      ] XMLWriterTest.WritesSensorDelayIntervalHistory
+[       OK ] XMLWriterTest.WritesSensorDelayIntervalHistory (35 ms)
+[ RUN      ] XMLWriterTest.DoesNotWriteDefaultSensorAttributes
+[       OK ] XMLWriterTest.DoesNotWriteDefaultSensorAttributes (31 ms)
+[ RUN      ] XMLWriterTest.WritesActuatorDelayHistory
+[       OK ] XMLWriterTest.WritesActuatorDelayHistory (28 ms)
+[ RUN      ] XMLWriterTest.BodySimpleRoundtrip
+[       OK ] XMLWriterTest.BodySimpleRoundtrip (60 ms)
+[ RUN      ] XMLWriterTest.EmptyFlagsAttribute
+[       OK ] XMLWriterTest.EmptyFlagsAttribute (31 ms)
+[ RUN      ] XMLWriterTest.OmitsDefaultJointPosAxis
+[       OK ] XMLWriterTest.OmitsDefaultJointPosAxis (35 ms)
+[ RUN      ] XMLWriterTest.KeepsAuthoredJointPosAxis
+[       OK ] XMLWriterTest.KeepsAuthoredJointPosAxis (30 ms)
+[ RUN      ] XMLWriterTest.OmitsDefaultEqualityData
+[       OK ] XMLWriterTest.OmitsDefaultEqualityData (40 ms)
+[ RUN      ] XMLWriterTest.WritesDefaultClassJointPosAxis
+[       OK ] XMLWriterTest.WritesDefaultClassJointPosAxis (50 ms)
+[ RUN      ] XMLWriterTest.MeshSiteRoundTripPreservesFrame
+[       OK ] XMLWriterTest.MeshSiteRoundTripPreservesFrame (96 ms)
+[ RUN      ] XMLWriterTest.MeshGeomRoundTripPreservesSurfacevel
+[       OK ] XMLWriterTest.MeshGeomRoundTripPreservesSurfacevel (84 ms)
+[ RUN      ] XMLWriterTest.TextureGridsizeWithoutGridlayoutAndCompiledNchannel
+[       OK ] XMLWriterTest.TextureGridsizeWithoutGridlayoutAndCompiledNchannel (44 ms)
+[ RUN      ] XMLWriterTest.MaterialDefaultLayerRoundtrip
+[       OK ] XMLWriterTest.MaterialDefaultLayerRoundtrip (77 ms)
+[ RUN      ] XMLWriterTest.CameraDefaultSensorsizeAndDefaultLightTexture
+[       OK ] XMLWriterTest.CameraDefaultSensorsizeAndDefaultLightTexture (69 ms)
+[ RUN      ] XMLWriterTest.PluginMeshPreservesAttributes
+[       OK ] XMLWriterTest.PluginMeshPreservesAttributes (1974 ms)
+[ RUN      ] XMLWriterTest.PluginSensorPreservesReftypeRefname
+[       OK ] XMLWriterTest.PluginSensorPreservesReftypeRefname (76 ms)
+[ RUN      ] XMLWriterTest.AttachEmptyAffixWithChildDefaultsRoundTrips
+[       OK ] XMLWriterTest.AttachEmptyAffixWithChildDefaultsRoundTrips (84 ms)
+[ RUN      ] XMLWriterTest.InertiaFromGeomTruePreservesGeomlessInertial
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@199723f240 "flex 'fc' is not rigid and has no equality constraints or passive forces\nElement name 'fc', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@199723f240 "flex 'fc' is not rigid and has no equality constraints or passive forces\nElement name 'fc', id 0, line 36")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] XMLWriterTest.InertiaFromGeomTruePreservesGeomlessInertial (59 ms)
+[ RUN      ] XMLWriterTest.SmallPositiveNumberNotRoundedToZero
+[       OK ] XMLWriterTest.SmallPositiveNumberNotRoundedToZero (49 ms)
+[ RUN      ] XMLWriterTest.QuatTrigNoiseSnapsToZero
+[       OK ] XMLWriterTest.QuatTrigNoiseSnapsToZero (26 ms)
+[ RUN      ] XMLWriterTest.DeleteAttachedSubDefault
+[       OK ] XMLWriterTest.DeleteAttachedSubDefault (24 ms)
+[ RUN      ] XMLWriterTest.BodyToFrameGeomlessBodyPreservesInertial
+[       OK ] XMLWriterTest.BodyToFrameGeomlessBodyPreservesInertial (23 ms)
+[ RUN      ] XMLWriterTest.HeadlightActiveRoundTrip
+[       OK ] XMLWriterTest.HeadlightActiveRoundTrip (446 ms)
+[ RUN      ] XMLWriterTest.MeshFaceTexcoordRoundTrip
+[       OK ] XMLWriterTest.MeshFaceTexcoordRoundTrip (105 ms)
+[ RUN      ] XMLWriterTest.MeshFaceTexcoordSameCountPreservesMapping
+[       OK ] XMLWriterTest.MeshFaceTexcoordSameCountPreservesMapping (46 ms)
+[ RUN      ] XMLWriterTest.FricMixRoundTrip
+[       OK ] XMLWriterTest.FricMixRoundTrip (248 ms)
+[ RUN      ] XMLWriterTest.OptionSolMixRoundTrip
+[       OK ] XMLWriterTest.OptionSolMixRoundTrip (69 ms)
+[----------] 113 tests from XMLWriterTest (8138 ms total)
+
+[----------] 1 test from XMLWriterLocaleTest
+[ RUN      ] XMLWriterLocaleTest.IgnoresLocale
+/home/darshan/qnx/mujoco-src/test/xml/xml_native_writer_test.cc:2286: Skipped
+This system doesn't support the de_DE.UTF-8 locale
+
+[  SKIPPED ] XMLWriterLocaleTest.IgnoresLocale (0 ms)
+[----------] 1 test from XMLWriterLocaleTest (0 ms total)
+
+[----------] 6 tests from DecompilerTest
+[ RUN      ] DecompilerTest.SavesStatistics
+[       OK ] DecompilerTest.SavesStatistics (31 ms)
+[ RUN      ] DecompilerTest.SaveAndReadXml
+[       OK ] DecompilerTest.SaveAndReadXml (60 ms)
+[ RUN      ] DecompilerTest.FreeJointReferencePose
+[       OK ] DecompilerTest.FreeJointReferencePose (28 ms)
+[ RUN      ] DecompilerTest.NumericLargerThanData
+[       OK ] DecompilerTest.NumericLargerThanData (29 ms)
+[ RUN      ] DecompilerTest.DoesntSaveInferredStatistics
+[       OK ] DecompilerTest.DoesntSaveInferredStatistics (27 ms)
+[ RUN      ] DecompilerTest.VeryLargeNumbers
+[       OK ] DecompilerTest.VeryLargeNumbers (26 ms)
+[----------] 6 tests from DecompilerTest (204 ms total)
+
+[----------] 20 tests from AsWrittenTest
+[ RUN      ] AsWrittenTest.UnknownTypeIsWriteError
+[       OK ] AsWrittenTest.UnknownTypeIsWriteError (0 ms)
+[ RUN      ] AsWrittenTest.SavesWhatWasWritten
+[       OK ] AsWrittenTest.SavesWhatWasWritten (12 ms)
+[ RUN      ] AsWrittenTest.SavesFrameScale
+[       OK ] AsWrittenTest.SavesFrameScale (24 ms)
+[ RUN      ] AsWrittenTest.SavesCanonicalNotation
+[       OK ] AsWrittenTest.SavesCanonicalNotation (16 ms)
+[ RUN      ] AsWrittenTest.SavesWhatWasCopiedBack
+[       OK ] AsWrittenTest.SavesWhatWasCopiedBack (25 ms)
+[ RUN      ] AsWrittenTest.SavesUnusedInertial
+[       OK ] AsWrittenTest.SavesUnusedInertial (1 ms)
+[ RUN      ] AsWrittenTest.SavesCalculatedInertialBeforeTotalMass
+[       OK ] AsWrittenTest.SavesCalculatedInertialBeforeTotalMass (60 ms)
+[ RUN      ] AsWrittenTest.SavesInheritedRange
+[       OK ] AsWrittenTest.SavesInheritedRange (58 ms)
+[ RUN      ] AsWrittenTest.SavesShortcuts
+[       OK ] AsWrittenTest.SavesShortcuts (90 ms)
+[ RUN      ] AsWrittenTest.SavesShortcutDefaults
+[       OK ] AsWrittenTest.SavesShortcutDefaults (101 ms)
+[ RUN      ] AsWrittenTest.SavesShortcutsUnderGeneralDefaults
+[       OK ] AsWrittenTest.SavesShortcutsUnderGeneralDefaults (99 ms)
+[ RUN      ] AsWrittenTest.SavesGeneralWhenShortcutDoesNotFit
+[       OK ] AsWrittenTest.SavesGeneralWhenShortcutDoesNotFit (81 ms)
+[ RUN      ] AsWrittenTest.SavesDCMotorZeroOverrides
+[       OK ] AsWrittenTest.SavesDCMotorZeroOverrides (50 ms)
+[ RUN      ] AsWrittenTest.SavesFullInertiaOfRotatedFrame
+[       OK ] AsWrittenTest.SavesFullInertiaOfRotatedFrame (118 ms)
+[ RUN      ] AsWrittenTest.SavesSingularFullInertiaWithBoundInertia
+[       OK ] AsWrittenTest.SavesSingularFullInertiaWithBoundInertia (108 ms)
+[ RUN      ] AsWrittenTest.SavesKeyframeVectorsWhichAreGiven
+[       OK ] AsWrittenTest.SavesKeyframeVectorsWhichAreGiven (72 ms)
+[ RUN      ] AsWrittenTest.SavesLastXML
+[       OK ] AsWrittenTest.SavesLastXML (26 ms)
+[ RUN      ] AsWrittenTest.SavesAttachedInUnitOfParent
+[       OK ] AsWrittenTest.SavesAttachedInUnitOfParent (52 ms)
+[ RUN      ] AsWrittenTest.RefusesAttachedCompilerSettings
+[       OK ] AsWrittenTest.RefusesAttachedCompilerSettings (70 ms)
+[ RUN      ] AsWrittenTest.CompiledValuesNeedCompilation
+[       OK ] AsWrittenTest.CompiledValuesNeedCompilation (23 ms)
+[----------] 20 tests from AsWrittenTest (1100 ms total)
+
+[----------] Global test environment tear-down
+[==========] 140 tests from 4 test suites ran. (9445 ms total)
+[  PASSED  ] 139 tests.
+[  SKIPPED ] 1 test, listed below:
+[  SKIPPED ] XMLWriterLocaleTest.IgnoresLocale

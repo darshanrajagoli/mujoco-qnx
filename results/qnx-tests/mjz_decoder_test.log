@@ -1,0 +1,33 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 7 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 7 tests from MjzTest
+[ RUN      ] MjzTest.ParseWithoutVFS
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] MjzTest.ParseWithoutVFS (245 ms)
+[ RUN      ] MjzTest.ParseMultipleTimesWithoutVFS
+[       OK ] MjzTest.ParseMultipleTimesWithoutVFS (482 ms)
+[ RUN      ] MjzTest.ParseWithVFS
+[       OK ] MjzTest.ParseWithVFS (217 ms)
+[ RUN      ] MjzTest.ParseMultipleTimesSameVFS
+[       OK ] MjzTest.ParseMultipleTimesSameVFS (539 ms)
+[ RUN      ] MjzTest.InvalidPath
+[       OK ] MjzTest.InvalidPath (2 ms)
+[ RUN      ] MjzTest.ParseBackslashEntryNames
+[       OK ] MjzTest.ParseBackslashEntryNames (35 ms)
+[ RUN      ] MjzTest.ParseFromBufferVFS
+[       OK ] MjzTest.ParseFromBufferVFS (255 ms)
+[----------] 7 tests from MjzTest (1780 ms total)
+
+[----------] Global test environment tear-down
+[==========] 7 tests from 1 test suite ran. (1781 ms total)
+[  PASSED  ] 7 tests.

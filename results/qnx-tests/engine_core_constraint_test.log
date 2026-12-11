@@ -1,0 +1,182 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 50 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 46 tests from CoreConstraintTest
+[ RUN      ] CoreConstraintTest.RestPenetration
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] CoreConstraintTest.RestPenetration (1296 ms)
+[ RUN      ] CoreConstraintTest.SurfaceVelocityConveyor
+[       OK ] CoreConstraintTest.SurfaceVelocityConveyor (75 ms)
+[ RUN      ] CoreConstraintTest.SurfaceVelocityTurntable
+[       OK ] CoreConstraintTest.SurfaceVelocityTurntable (94 ms)
+[ RUN      ] CoreConstraintTest.SurfaceVelocityNormalProjected
+[       OK ] CoreConstraintTest.SurfaceVelocityNormalProjected (67 ms)
+[ RUN      ] CoreConstraintTest.SurfaceVelocityFacingBelts
+[       OK ] CoreConstraintTest.SurfaceVelocityFacingBelts (62 ms)
+[ RUN      ] CoreConstraintTest.SurfaceVelocityComposition
+[       OK ] CoreConstraintTest.SurfaceVelocityComposition (67 ms)
+[ RUN      ] CoreConstraintTest.SurfaceVelocityMeshFrame
+[       OK ] CoreConstraintTest.SurfaceVelocityMeshFrame (89 ms)
+[ RUN      ] CoreConstraintTest.SurfaceVelocityExternalContact
+[       OK ] CoreConstraintTest.SurfaceVelocityExternalContact (95 ms)
+[ RUN      ] CoreConstraintTest.JacobianPreAllocate
+[       OK ] CoreConstraintTest.JacobianPreAllocate (673 ms)
+[ RUN      ] CoreConstraintTest.DoflessContactsExcluded
+[       OK ] CoreConstraintTest.DoflessContactsExcluded (66 ms)
+[ RUN      ] CoreConstraintTest.EqualityBodySite
+[       OK ] CoreConstraintTest.EqualityBodySite (50 ms)
+[ RUN      ] CoreConstraintTest.ConstraintUpdateImpl
+[       OK ] CoreConstraintTest.ConstraintUpdateImpl (94 ms)
+[ RUN      ] CoreConstraintTest.ConstraintUpdateEllipticBatchMatchesScalar
+[       OK ] CoreConstraintTest.ConstraintUpdateEllipticBatchMatchesScalar (0 ms)
+[ RUN      ] CoreConstraintTest.ConstraintUpdateEllipticSimdMatchesScalar
+[       OK ] CoreConstraintTest.ConstraintUpdateEllipticSimdMatchesScalar (0 ms)
+[ RUN      ] CoreConstraintTest.BoxShellPinnedParentWithFreejoint
+[       OK ] CoreConstraintTest.BoxShellPinnedParentWithFreejoint (355 ms)
+[ RUN      ] CoreConstraintTest.StrainConstraintNoPinning
+[       OK ] CoreConstraintTest.StrainConstraintNoPinning (79 ms)
+[ RUN      ] CoreConstraintTest.StrainConstraintQuadratic
+[       OK ] CoreConstraintTest.StrainConstraintQuadratic (137 ms)
+[ RUN      ] CoreConstraintTest.ShellModeBendZeroForceAtRest
+[       OK ] CoreConstraintTest.ShellModeBendZeroForceAtRest (62 ms)
+[ RUN      ] CoreConstraintTest.QuadraticPassiveForceStability
+[       OK ] CoreConstraintTest.QuadraticPassiveForceStability (140 ms)
+[ RUN      ] CoreConstraintTest.QuadraticAnisotropicStrain
+[       OK ] CoreConstraintTest.QuadraticAnisotropicStrain (278 ms)
+[ RUN      ] CoreConstraintTest.ContactSharedDofJacobian
+[       OK ] CoreConstraintTest.ContactSharedDofJacobian (48 ms)
+[ RUN      ] CoreConstraintTest.SleepingTendonFrictionAndLimit
+[       OK ] CoreConstraintTest.SleepingTendonFrictionAndLimit (66 ms)
+[ RUN      ] CoreConstraintTest.JdotvFiniteDifference
+[       OK ] CoreConstraintTest.JdotvFiniteDifference (189 ms)
+[ RUN      ] CoreConstraintTest.JdotvFwdInvIdentity
+[       OK ] CoreConstraintTest.JdotvFwdInvIdentity (190 ms)
+[ RUN      ] CoreConstraintTest.ShellModeContactJacobian
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2eb19e8ee0 "flex 'flex' is not rigid and has no equality constraints or passive forces\nElement name 'flex', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] CoreConstraintTest.ShellModeContactJacobian (43 ms)
+[ RUN      ] CoreConstraintTest.FlexElementContactJacobianBarycentric
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2eb19e8b40 "flex 'seg' is not rigid and has no equality constraints or passive forces\nElement name 'seg', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2eb19e8b40 "flex 'tri' is not rigid and has no equality constraints or passive forces\nElement name 'tri', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2eb19e8b40 "flex 'tet' is not rigid and has no equality constraints or passive forces\nElement name 'tet', id 2")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] CoreConstraintTest.FlexElementContactJacobianBarycentric (44 ms)
+[ RUN      ] CoreConstraintTest.AdhesionPulloff
+[       OK ] CoreConstraintTest.AdhesionPulloff (57 ms)
+[ RUN      ] CoreConstraintTest.AdhesionTether
+[       OK ] CoreConstraintTest.AdhesionTether (79 ms)
+[ RUN      ] CoreConstraintTest.AdhesionCapture
+[       OK ] CoreConstraintTest.AdhesionCapture (63 ms)
+[ RUN      ] CoreConstraintTest.AdhesionRestingPenetration
+[       OK ] CoreConstraintTest.AdhesionRestingPenetration (120 ms)
+[ RUN      ] CoreConstraintTest.AdhesionCombination
+[       OK ] CoreConstraintTest.AdhesionCombination (62 ms)
+[ RUN      ] CoreConstraintTest.AdhesionPriority
+[       OK ] CoreConstraintTest.AdhesionPriority (68 ms)
+[ RUN      ] CoreConstraintTest.SparseRotationalJacobianMatchesDense
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2eb19e8850 "flex 'flex' is not rigid and has no equality constraints or passive forces\nElement name 'flex', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2eb19e8850 "flex 'flex' is not rigid and has no equality constraints or passive forces\nElement name 'flex', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] CoreConstraintTest.SparseRotationalJacobianMatchesDense (108 ms)
+[ RUN      ] CoreConstraintTest.SparseYSimpleBodyMatchesDense
+[       OK ] CoreConstraintTest.SparseYSimpleBodyMatchesDense (98 ms)
+[ RUN      ] CoreConstraintTest.ArenaOverflowClearsRowCounts
+[       OK ] CoreConstraintTest.ArenaOverflowClearsRowCounts (6 ms)
+[ RUN      ] CoreConstraintTest.EllipticConeSmallTangent
+[       OK ] CoreConstraintTest.EllipticConeSmallTangent (44 ms)
+[ RUN      ] CoreConstraintTest.TendonEqualitySetsEfcadr
+[       OK ] CoreConstraintTest.TendonEqualitySetsEfcadr (45 ms)
+[ RUN      ] CoreConstraintTest.ZeroJacobianTendonDoesNotSetEfcadr
+[       OK ] CoreConstraintTest.ZeroJacobianTendonDoesNotSetEfcadr (68 ms)
+[ RUN      ] CoreConstraintTest.DiscreteCoarseTimestepTangentialStiction
+[       OK ] CoreConstraintTest.DiscreteCoarseTimestepTangentialStiction (50 ms)
+[ RUN      ] CoreConstraintTest.DenseContactMatchesSparseExact
+[       OK ] CoreConstraintTest.DenseContactMatchesSparseExact (291 ms)
+[ RUN      ] CoreConstraintTest.MakeImpedanceCacheAndEdgeCases
+[       OK ] CoreConstraintTest.MakeImpedanceCacheAndEdgeCases (572 ms)
+[ RUN      ] CoreConstraintTest.ContactInstantiationMatchesReferenceExact
+[       OK ] CoreConstraintTest.ContactInstantiationMatchesReferenceExact (387 ms)
+[ RUN      ] CoreConstraintTest.FlexContactMatchesReferenceExact
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2eb19e9140 "flex 'box' is not rigid and has no equality constraints or passive forces\nElement name 'box', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] CoreConstraintTest.FlexContactMatchesReferenceExact (335 ms)
+[ RUN      ] CoreConstraintTest.RegularizeConstraintMetricDenseMatchesSparseExact
+[       OK ] CoreConstraintTest.RegularizeConstraintMetricDenseMatchesSparseExact (244 ms)
+[ RUN      ] CoreConstraintTest.ContactParamFricMix
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2eb19e9090 "flex 'fl' is not rigid and has no equality constraints or passive forces\nElement name 'fl', id 0, line 28")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2eb19e9090 "flex 'fc1' is not rigid and has no equality constraints or passive forces\nElement name 'fc1', id 1")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@2eb19e9090 "flex 'fc2' is not rigid and has no equality constraints or passive forces\nElement name 'fc2', id 2")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] CoreConstraintTest.ContactParamFricMix (50 ms)
+[ RUN      ] CoreConstraintTest.SolMix
+[       OK ] CoreConstraintTest.SolMix (92 ms)
+[----------] 46 tests from CoreConstraintTest (7237 ms total)
+
+[----------] 4 tests from StrainConstraintRotatedTests/StrainConstraintRotatedTest
+[ RUN      ] StrainConstraintRotatedTests/StrainConstraintRotatedTest.ResidualIsZero/RotatedParent
+[       OK ] StrainConstraintRotatedTests/StrainConstraintRotatedTest.ResidualIsZero/RotatedParent (94 ms)
+[ RUN      ] StrainConstraintRotatedTests/StrainConstraintRotatedTest.ResidualIsZero/RotatedParentAnisotropic
+[       OK ] StrainConstraintRotatedTests/StrainConstraintRotatedTest.ResidualIsZero/RotatedParentAnisotropic (95 ms)
+[ RUN      ] StrainConstraintRotatedTests/StrainConstraintRotatedTest.ResidualIsZero/FlexcompXyaxes
+[       OK ] StrainConstraintRotatedTests/StrainConstraintRotatedTest.ResidualIsZero/FlexcompXyaxes (112 ms)
+[ RUN      ] StrainConstraintRotatedTests/StrainConstraintRotatedTest.ResidualIsZero/RotatedParentPlusXyaxes
+[       OK ] StrainConstraintRotatedTests/StrainConstraintRotatedTest.ResidualIsZero/RotatedParentPlusXyaxes (92 ms)
+[----------] 4 tests from StrainConstraintRotatedTests/StrainConstraintRotatedTest (396 ms total)
+
+[----------] Global test environment tear-down
+[==========] 50 tests from 2 test suites ran. (7635 ms total)
+[  PASSED  ] 50 tests.

@@ -1,0 +1,31 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from InverseTest
+[ RUN      ] InverseTest.ForwardInverseMatch
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] InverseTest.ForwardInverseMatch (967 ms)
+[ RUN      ] InverseTest.DiscreteInverseMatch
+[       OK ] InverseTest.DiscreteInverseMatch (430 ms)
+[ RUN      ] InverseTest.DiscreteInverseFreeBody
+[       OK ] InverseTest.DiscreteInverseFreeBody (52 ms)
+[ RUN      ] InverseTest.DiscreteFreeJointInverseConsistency
+[       OK ] InverseTest.DiscreteFreeJointInverseConsistency (87 ms)
+[ RUN      ] InverseTest.CompareFwdInvPreservesFactoredMass
+[       OK ] InverseTest.CompareFwdInvPreservesFactoredMass (68 ms)
+[ RUN      ] InverseTest.DiscreteInverseEulerDamperDisabled
+[       OK ] InverseTest.DiscreteInverseEulerDamperDisabled (57 ms)
+[----------] 6 tests from InverseTest (1666 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (1667 ms total)
+[  PASSED  ] 6 tests.

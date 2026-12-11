@@ -1,0 +1,53 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 16 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 16 tests from MujocoTest
+[ RUN      ] MujocoTest.ReadsCapsule
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] MujocoTest.ReadsCapsule (31 ms)
+[ RUN      ] MujocoTest.ReadsGeomNames
+[       OK ] MujocoTest.ReadsGeomNames (33 ms)
+[ RUN      ] MujocoTest.CanLoadUrdfWithNonUniqueNamesCollisionBeforeVisual
+WARNING: Geom with duplicate name 'shared_name' encountered in URDF, creating an unnamed geom.
+[       OK ] MujocoTest.CanLoadUrdfWithNonUniqueNamesCollisionBeforeVisual (30 ms)
+[ RUN      ] MujocoTest.CanLoadUrdfWithNonUniqueNamesVisualBeforeCollision
+WARNING: Geom with duplicate name 'shared_name' encountered in URDF, creating an unnamed geom.
+[       OK ] MujocoTest.CanLoadUrdfWithNonUniqueNamesVisualBeforeCollision (28 ms)
+[ RUN      ] MujocoTest.ReadsJointTypes
+[       OK ] MujocoTest.ReadsJointTypes (32 ms)
+[ RUN      ] MujocoTest.UrdfInertialOriginRotation
+[       OK ] MujocoTest.UrdfInertialOriginRotation (76 ms)
+[ RUN      ] MujocoTest.UrdfObliqueInertia
+[       OK ] MujocoTest.UrdfObliqueInertia (78 ms)
+[ RUN      ] MujocoTest.RepeatedMeshName
+[       OK ] MujocoTest.RepeatedMeshName (0 ms)
+[ RUN      ] MujocoTest.StrippathKeepsResourceProviderNames
+[       OK ] MujocoTest.StrippathKeepsResourceProviderNames (0 ms)
+[ RUN      ] MujocoTest.MimicBecomesJointEquality
+[       OK ] MujocoTest.MimicBecomesJointEquality (41 ms)
+[ RUN      ] MujocoTest.MimicTargetingIncompatibleJointIsIgnored
+[       OK ] MujocoTest.MimicTargetingIncompatibleJointIsIgnored (25 ms)
+[ RUN      ] MujocoTest.MeshesWithSameBasenameDifferentDirectories
+[       OK ] MujocoTest.MeshesWithSameBasenameDifferentDirectories (0 ms)
+[ RUN      ] MujocoTest.UnnamedGeomAfterNamedVisualAndMaterialLookup
+[       OK ] MujocoTest.UnnamedGeomAfterNamedVisualAndMaterialLookup (1 ms)
+[ RUN      ] MujocoTest.UrdfJointLimitsEqualPartialAndContinuous
+[       OK ] MujocoTest.UrdfJointLimitsEqualPartialAndContinuous (24 ms)
+[ RUN      ] MujocoTest.UrdfJointLimitsEqualAutolimitsFalse
+[       OK ] MujocoTest.UrdfJointLimitsEqualAutolimitsFalse (30 ms)
+[ RUN      ] MujocoTest.UrdfIndexedMeshNamesAreUnique
+[       OK ] MujocoTest.UrdfIndexedMeshNamesAreUnique (0 ms)
+[----------] 16 tests from MujocoTest (439 ms total)
+
+[----------] Global test environment tear-down
+[==========] 16 tests from 1 test suite ran. (440 ms total)
+[  PASSED  ] 16 tests.

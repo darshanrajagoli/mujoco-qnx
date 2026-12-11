@@ -1,0 +1,61 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 21 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 21 tests from ResourceTest
+[ RUN      ] ResourceTest.RegisterProviderSuccess
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] ResourceTest.RegisterProviderSuccess (10 ms)
+[ RUN      ] ResourceTest.RegisterProviderMultipleSuccess
+[       OK ] ResourceTest.RegisterProviderMultipleSuccess (0 ms)
+[ RUN      ] ResourceTest.RegisterProviderMissingCallbacks
+[       OK ] ResourceTest.RegisterProviderMissingCallbacks (0 ms)
+[ RUN      ] ResourceTest.RegisterProviderMissingPrefix
+[       OK ] ResourceTest.RegisterProviderMissingPrefix (0 ms)
+[ RUN      ] ResourceTest.RegisterProviderInvalidPrefix1
+[       OK ] ResourceTest.RegisterProviderInvalidPrefix1 (0 ms)
+[ RUN      ] ResourceTest.RegisterProviderInvalidPrefix2
+[       OK ] ResourceTest.RegisterProviderInvalidPrefix2 (0 ms)
+[ RUN      ] ResourceTest.RegisterProviderSame
+[       OK ] ResourceTest.RegisterProviderSame (0 ms)
+[ RUN      ] ResourceTest.RegisterProviderSameCase
+[       OK ] ResourceTest.RegisterProviderSameCase (0 ms)
+[ RUN      ] ResourceTest.GeneralTest
+[       OK ] ResourceTest.GeneralTest (0 ms)
+[ RUN      ] ResourceTest.GeneralFailureTest
+[       OK ] ResourceTest.GeneralFailureTest (0 ms)
+[ RUN      ] ResourceTest.NameWithValidPrefix
+[       OK ] ResourceTest.NameWithValidPrefix (0 ms)
+[ RUN      ] ResourceTest.NameWithUpperCasePrefix
+[       OK ] ResourceTest.NameWithUpperCasePrefix (0 ms)
+[ RUN      ] ResourceTest.NameWithInvalidPrefix
+[       OK ] ResourceTest.NameWithInvalidPrefix (0 ms)
+[ RUN      ] ResourceTest.GetResourceDir
+[       OK ] ResourceTest.GetResourceDir (0 ms)
+[ RUN      ] ResourceTest.GetResourceDirProvider
+[       OK ] ResourceTest.GetResourceDirProvider (0 ms)
+[ RUN      ] ResourceTest.GetResourceDirNullResource
+[       OK ] ResourceTest.GetResourceDirNullResource (0 ms)
+[ RUN      ] ResourceTest.GetResourceDirNullName
+[       OK ] ResourceTest.GetResourceDirNullName (0 ms)
+[ RUN      ] ResourceTest.OSFilesystemTimestamps
+[       OK ] ResourceTest.OSFilesystemTimestamps (0 ms)
+[ RUN      ] ResourceTest.WriteResourceWithProvider
+[       OK ] ResourceTest.WriteResourceWithProvider (0 ms)
+[ RUN      ] ResourceTest.WriteResourceDefaultPosix
+[       OK ] ResourceTest.WriteResourceDefaultPosix (7 ms)
+[ RUN      ] ResourceTest.WriteResourceNoWriteCallback
+[       OK ] ResourceTest.WriteResourceNoWriteCallback (0 ms)
+[----------] 21 tests from ResourceTest (23 ms total)
+
+[----------] Global test environment tear-down
+[==========] 21 tests from 1 test suite ran. (23 ms total)
+[  PASSED  ] 21 tests.

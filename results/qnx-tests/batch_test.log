@@ -1,0 +1,177 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 73 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 61 tests from BatchTest
+[ RUN      ] BatchTest.DefaultConfig
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] BatchTest.DefaultConfig (99 ms)
+[ RUN      ] BatchTest.LockstepOneThread
+[       OK ] BatchTest.LockstepOneThread (265 ms)
+[ RUN      ] BatchTest.LockstepThreeThreads
+[       OK ] BatchTest.LockstepThreeThreads (251 ms)
+[ RUN      ] BatchTest.LockstepSevenThreadsMultiStep
+[       OK ] BatchTest.LockstepSevenThreadsMultiStep (347 ms)
+[ RUN      ] BatchTest.LockstepPersistent
+[       OK ] BatchTest.LockstepPersistent (415 ms)
+[ RUN      ] BatchTest.ExpandAndSetConst
+[       OK ] BatchTest.ExpandAndSetConst (350 ms)
+[ RUN      ] BatchTest.GravcompIsPerSimulation
+[       OK ] BatchTest.GravcompIsPerSimulation (71 ms)
+[ RUN      ] BatchTest.ResetExpandedQpos0
+[       OK ] BatchTest.ResetExpandedQpos0 (49 ms)
+[ RUN      ] BatchTest.ErrorKeepsFailingSimulation
+[       OK ] BatchTest.ErrorKeepsFailingSimulation (79 ms)
+[ RUN      ] BatchTest.SleepIsRejected
+[       OK ] BatchTest.SleepIsRejected (173 ms)
+[ RUN      ] BatchTest.OutputsAndExpandRefuse
+[       OK ] BatchTest.OutputsAndExpandRefuse (31 ms)
+[ RUN      ] BatchTest.BadIds
+[       OK ] BatchTest.BadIds (44 ms)
+[ RUN      ] BatchTest.Apply
+[       OK ] BatchTest.Apply (86 ms)
+[ RUN      ] BatchTest.ApplyLeavesOutputsAlone
+[       OK ] BatchTest.ApplyLeavesOutputsAlone (42 ms)
+[ RUN      ] BatchTest.SetConstErrorKeepsOthersComplete
+[       OK ] BatchTest.SetConstErrorKeepsOthersComplete (59 ms)
+[ RUN      ] BatchTest.PersistentSleepMatchesLoop
+[       OK ] BatchTest.PersistentSleepMatchesLoop (257 ms)
+[ RUN      ] BatchTest.ExpandedSleepFlagNeedsPersistent
+[       OK ] BatchTest.ExpandedSleepFlagNeedsPersistent (36 ms)
+[ RUN      ] BatchTest.ExpandOption
+[       OK ] BatchTest.ExpandOption (183 ms)
+[ RUN      ] BatchTest.AllFailuresReported
+[       OK ] BatchTest.AllFailuresReported (70 ms)
+[ RUN      ] BatchTest.RolloutMatchesLoop
+[       OK ] BatchTest.RolloutMatchesLoop (168 ms)
+[ RUN      ] BatchTest.RolloutOnPersistentBatch
+[       OK ] BatchTest.RolloutOnPersistentBatch (77 ms)
+[ RUN      ] BatchTest.RolloutStopsAtWarning
+[       OK ] BatchTest.RolloutStopsAtWarning (35 ms)
+[ RUN      ] BatchTest.AssetsAreShared
+[       OK ] BatchTest.AssetsAreShared (207 ms)
+[ RUN      ] BatchTest.ThreadModelsKeepUnwrittenArrays
+[       OK ] BatchTest.ThreadModelsKeepUnwrittenArrays (62 ms)
+[ RUN      ] BatchTest.SetConstErrorKeepsOptions
+[       OK ] BatchTest.SetConstErrorKeepsOptions (69 ms)
+[ RUN      ] BatchTest.SetConstIgnoresSharedData
+[       OK ] BatchTest.SetConstIgnoresSharedData (46 ms)
+[ RUN      ] BatchTest.SetConstGroupsMatchAllGroups
+[       OK ] BatchTest.SetConstGroupsMatchAllGroups (7993 ms)
+[ RUN      ] BatchTest.ApplyCallsAnotherBatch
+[       OK ] BatchTest.ApplyCallsAnotherBatch (92 ms)
+[ RUN      ] BatchTest.ApplyCallingItsOwnBatchFails
+[       OK ] BatchTest.ApplyCallingItsOwnBatchFails (53 ms)
+[ RUN      ] BatchTest.PersistentSetConstIgnoresSleep
+[       OK ] BatchTest.PersistentSetConstIgnoresSleep (86 ms)
+[ RUN      ] BatchTest.ExpandedSetConstFieldIsAnInput
+[       OK ] BatchTest.ExpandedSetConstFieldIsAnInput (52 ms)
+[ RUN      ] BatchTest.ExpandedReadsWithoutExpanding
+[       OK ] BatchTest.ExpandedReadsWithoutExpanding (37 ms)
+[ RUN      ] BatchTest.StateComponentsAreNotOutputs
+[       OK ] BatchTest.StateComponentsAreNotOutputs (35 ms)
+[ RUN      ] BatchTest.SetConstChangesNoOtherScalar
+[       OK ] BatchTest.SetConstChangesNoOtherScalar (80 ms)
+[ RUN      ] BatchTest.ContactLockstep
+[       OK ] BatchTest.ContactLockstep (1610 ms)
+[ RUN      ] BatchTest.ContinuationMatchesShared
+[       OK ] BatchTest.ContinuationMatchesShared (259 ms)
+[ RUN      ] BatchTest.ContinuationMatchesSharedWithContacts
+[       OK ] BatchTest.ContinuationMatchesSharedWithContacts (324 ms)
+[ RUN      ] BatchTest.ContinuationSkipsPositionPass
+[       OK ] BatchTest.ContinuationSkipsPositionPass (119 ms)
+[ RUN      ] BatchTest.ForwardChecksStateBeforeContinuing
+[       OK ] BatchTest.ForwardChecksStateBeforeContinuing (60 ms)
+[ RUN      ] BatchTest.ContinuationNotWithRungeKutta
+[       OK ] BatchTest.ContinuationNotWithRungeKutta (378 ms)
+[ RUN      ] BatchTest.StepStage
+[       OK ] BatchTest.StepStage (217 ms)
+[ RUN      ] BatchTest.ResetStage
+[       OK ] BatchTest.ResetStage (491 ms)
+[ RUN      ] BatchTest.OutputStartsFromPersistentData
+[       OK ] BatchTest.OutputStartsFromPersistentData (258 ms)
+[ RUN      ] BatchTest.SmallCallsOnManyThreads
+[       OK ] BatchTest.SmallCallsOnManyThreads (554 ms)
+[ RUN      ] BatchTest.StateComponent
+[       OK ] BatchTest.StateComponent (23 ms)
+[ RUN      ] BatchTest.ContinuationSeesForcesOnSleepingTrees
+[       OK ] BatchTest.ContinuationSeesForcesOnSleepingTrees (116 ms)
+[ RUN      ] BatchTest.MakeDataErrorFailsMakeBatch
+[       OK ] BatchTest.MakeDataErrorFailsMakeBatch (290 ms)
+[ RUN      ] BatchTest.PersistentBatchHasPluginInstancesPerSimulation
+[       OK ] BatchTest.PersistentBatchHasPluginInstancesPerSimulation (143 ms)
+[ RUN      ] BatchTest.CallerModels
+[       OK ] BatchTest.CallerModels (247 ms)
+[ RUN      ] BatchTest.CallerModelsPersistent
+[       OK ] BatchTest.CallerModelsPersistent (406 ms)
+[ RUN      ] BatchTest.CallerModelsWithDifferentMeshes
+[       OK ] BatchTest.CallerModelsWithDifferentMeshes (81 ms)
+[ RUN      ] BatchTest.CallerModelsChecks
+[       OK ] BatchTest.CallerModelsChecks (81 ms)
+[ RUN      ] BatchTest.IpcNeedsPersistent
+[       OK ] BatchTest.IpcNeedsPersistent (93 ms)
+[ RUN      ] BatchTest.SetConstRecomputesOnlyItsSimulations
+[       OK ] BatchTest.SetConstRecomputesOnlyItsSimulations (73 ms)
+[ RUN      ] BatchTest.SetConstRefitsBodyHierarchies
+[       OK ] BatchTest.SetConstRefitsBodyHierarchies (327 ms)
+[ RUN      ] BatchTest.FixedSizeOutputs
+[       OK ] BatchTest.FixedSizeOutputs (101 ms)
+[ RUN      ] BatchTest.CountOutputs
+[       OK ] BatchTest.CountOutputs (94 ms)
+[ RUN      ] BatchTest.MaterializedContinues
+[       OK ] BatchTest.MaterializedContinues (97 ms)
+[ RUN      ] BatchTest.MaterializedContinuesPersistent
+[       OK ] BatchTest.MaterializedContinuesPersistent (258 ms)
+[ RUN      ] BatchTest.MaterializeChecksSizes
+[       OK ] BatchTest.MaterializeChecksSizes (63 ms)
+[ RUN      ] BatchTest.ResetKeyframePerSimulation
+[       OK ] BatchTest.ResetKeyframePerSimulation (79 ms)
+[----------] 61 tests from BatchTest (18895 ms total)
+
+[----------] 12 tests from Corpus/SetConstGroupsCorpusTest
+[ RUN      ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/0
+[       OK ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/0 (127861 ms)
+[ RUN      ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/1
+[       OK ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/1 (9154 ms)
+[ RUN      ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/2
+[       OK ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/2 (7797 ms)
+[ RUN      ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/3
+[       OK ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/3 (23755 ms)
+[ RUN      ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/4
+[       OK ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/4 (4109 ms)
+[ RUN      ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/5
+[       OK ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/5 (4442 ms)
+[ RUN      ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/6
+[       OK ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/6 (4259 ms)
+[ RUN      ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/7
+WARNING: flex 'elastic' is not rigid and has no equality constraints or passive forces
+Element name 'elastic', id 1
+
+WARNING: flex 'inelastic' is not rigid and has no equality constraints or passive forces
+Element name 'inelastic', id 2
+
+[       OK ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/7 (17378 ms)
+[ RUN      ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/8
+[       OK ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/8 (14128 ms)
+[ RUN      ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/9
+[       OK ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/9 (8110 ms)
+[ RUN      ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/10
+WARNING: flex 'line' is not rigid and has no equality constraints or passive forces
+Element name 'line', id 0
+
+[       OK ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/10 (4572 ms)
+[ RUN      ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/11
+[       OK ] Corpus/SetConstGroupsCorpusTest.MatchAllGroups/11 (4383 ms)
+[----------] 12 tests from Corpus/SetConstGroupsCorpusTest (229965 ms total)
+
+[----------] Global test environment tear-down
+[==========] 73 tests from 2 test suites ran. (248862 ms total)
+[  PASSED  ] 73 tests.

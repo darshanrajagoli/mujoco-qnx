@@ -1,0 +1,384 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 163 tests from 8 test suites.
+[----------] Global test environment set-up.
+[----------] 87 tests from ForwardTest
+[ RUN      ] ForwardTest.DamperDampens
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] ForwardTest.DamperDampens (55 ms)
+[ RUN      ] ForwardTest.ArmatureEquivalence
+[       OK ] ForwardTest.ArmatureEquivalence (82 ms)
+[ RUN      ] ForwardTest.DegenerateInertia
+[       OK ] ForwardTest.DegenerateInertia (46 ms)
+[ RUN      ] ForwardTest.SingularModifiedInertiaWarns
+[       OK ] ForwardTest.SingularModifiedInertiaWarns (47 ms)
+[ RUN      ] ForwardTest.ControlClamping
+[       OK ] ForwardTest.ControlClamping (47 ms)
+[ RUN      ] ForwardTest.MjcbControlDisabled
+[       OK ] ForwardTest.MjcbControlDisabled (51 ms)
+[ RUN      ] ForwardTest.FilteredPositionBallTracksWindingTarget
+[       OK ] ForwardTest.FilteredPositionBallTracksWindingTarget (77 ms)
+[ RUN      ] ForwardTest.gravcomp
+[       OK ] ForwardTest.gravcomp (45 ms)
+[ RUN      ] ForwardTest.eq_active
+[       OK ] ForwardTest.eq_active (46 ms)
+[ RUN      ] ForwardTest.NormalizeQuats
+[       OK ] ForwardTest.NormalizeQuats (59 ms)
+[ RUN      ] ForwardTest.MocapQuats
+[       OK ] ForwardTest.MocapQuats (43 ms)
+[ RUN      ] ForwardTest.MjcbActDynSecondOrderExpectsActnum
+[       OK ] ForwardTest.MjcbActDynSecondOrderExpectsActnum (82 ms)
+[ RUN      ] ForwardTest.ActuatorDelay
+[       OK ] ForwardTest.ActuatorDelay (41 ms)
+[ RUN      ] ForwardTest.ActuatorDelayLinearInterp
+[       OK ] ForwardTest.ActuatorDelayLinearInterp (47 ms)
+[ RUN      ] ForwardTest.ActuatorDelayMultiInputPID
+[       OK ] ForwardTest.ActuatorDelayMultiInputPID (49 ms)
+[ RUN      ] ForwardTest.ActuatorDelaySO3
+[       OK ] ForwardTest.ActuatorDelaySO3 (47 ms)
+[ RUN      ] ForwardTest.FlexTrilinearInstability
+[       OK ] ForwardTest.FlexTrilinearInstability (1155 ms)
+[ RUN      ] ForwardTest.FlexDampingRigidMotion
+[       OK ] ForwardTest.FlexDampingRigidMotion (55 ms)
+[ RUN      ] ForwardTest.FlexParentCoupling
+[       OK ] ForwardTest.FlexParentCoupling (58 ms)
+[ RUN      ] ForwardTest.TrilinearPinnedParentWithFreejoint
+[       OK ] ForwardTest.TrilinearPinnedParentWithFreejoint (60 ms)
+[ RUN      ] ForwardTest.DiscreteFlexInverseConsistency
+[       OK ] ForwardTest.DiscreteFlexInverseConsistency (59 ms)
+[ RUN      ] ForwardTest.DiscretePassiveDisableFlags
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@482c9d21a0 "flex 'sheet' is not rigid and has no equality constraints or passive forces\nElement name 'sheet', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ForwardTest.DiscretePassiveDisableFlags (109 ms)
+[ RUN      ] ForwardTest.DiscreteFlexDisableFlags
+[       OK ] ForwardTest.DiscreteFlexDisableFlags (102 ms)
+[ RUN      ] ForwardTest.DiscreteMatchesImplicitDampingOnly
+[       OK ] ForwardTest.DiscreteMatchesImplicitDampingOnly (42 ms)
+[ RUN      ] ForwardTest.DiscreteStiffSpringStable
+[       OK ] ForwardTest.DiscreteStiffSpringStable (48 ms)
+[ RUN      ] ForwardTest.DiscreteQaccIsStepMap
+[       OK ] ForwardTest.DiscreteQaccIsStepMap (46 ms)
+[ RUN      ] ForwardTest.Step1Step2MatchesStep
+[       OK ] ForwardTest.Step1Step2MatchesStep (65 ms)
+[ RUN      ] ForwardTest.DiscreteJointInverseConsistency
+[       OK ] ForwardTest.DiscreteJointInverseConsistency (47 ms)
+[ RUN      ] ForwardTest.SNHRequiresDiscreteIntegrator
+[       OK ] ForwardTest.SNHRequiresDiscreteIntegrator (47 ms)
+[ RUN      ] ForwardTest.ImplicitFlexElasticityRequiresMetric
+[       OK ] ForwardTest.ImplicitFlexElasticityRequiresMetric (95 ms)
+[ RUN      ] ForwardTest.FlexEdgeDampingTranslationalInvariance
+[       OK ] ForwardTest.FlexEdgeDampingTranslationalInvariance (44 ms)
+[ RUN      ] ForwardTest.FlexEdgeStiffnessDampingDisallowedInDiscrete
+[       OK ] ForwardTest.FlexEdgeStiffnessDampingDisallowedInDiscrete (92 ms)
+[ RUN      ] ForwardTest.StrainEqualityIsNotElasticity
+[       OK ] ForwardTest.StrainEqualityIsNotElasticity (64 ms)
+[ RUN      ] ForwardTest.DiscreteUnsupportedOptions
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@482c9d2190 "flex 'soft' is not rigid and has no equality constraints or passive forces\nElement name 'soft', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ForwardTest.DiscreteUnsupportedOptions (233 ms)
+[ RUN      ] ForwardTest.DiscreteNewtonMatchesCG
+[       OK ] ForwardTest.DiscreteNewtonMatchesCG (331 ms)
+[ RUN      ] ForwardTest.DiscreteArticulatedFlexNewtonMatchesCG
+[       OK ] ForwardTest.DiscreteArticulatedFlexNewtonMatchesCG (804 ms)
+[ RUN      ] ForwardTest.DiscreteArticulatedFlexNewtonIpcAndSleep
+[       OK ] ForwardTest.DiscreteArticulatedFlexNewtonIpcAndSleep (248 ms)
+[ RUN      ] ForwardTest.DiscreteArticulatedFlexSolverFallbackAndCopy
+[       OK ] ForwardTest.DiscreteArticulatedFlexSolverFallbackAndCopy (86 ms)
+[ RUN      ] ForwardTest.DiscreteImplicitRowMap
+[       OK ] ForwardTest.DiscreteImplicitRowMap (46 ms)
+[ RUN      ] ForwardTest.DiscreteImplicitRowContactStiff
+[       OK ] ForwardTest.DiscreteImplicitRowContactStiff (45 ms)
+[ RUN      ] ForwardTest.DiscreteImplicitRowImpedanceCeiling
+[       OK ] ForwardTest.DiscreteImplicitRowImpedanceCeiling (295 ms)
+[ RUN      ] ForwardTest.DiscreteRefsafeResolvedRow
+[       OK ] ForwardTest.DiscreteRefsafeResolvedRow (206 ms)
+[ RUN      ] ForwardTest.DiscreteImplicitRowEquality
+[       OK ] ForwardTest.DiscreteImplicitRowEquality (45 ms)
+[ RUN      ] ForwardTest.DiscreteImplicitRowNoslip
+[       OK ] ForwardTest.DiscreteImplicitRowNoslip (43 ms)
+[ RUN      ] ForwardTest.DiscreteStiffLegPress
+[       OK ] ForwardTest.DiscreteStiffLegPress (88 ms)
+[ RUN      ] ForwardTest.DiscreteSparseDualMatchesDense
+[       OK ] ForwardTest.DiscreteSparseDualMatchesDense (160 ms)
+[ RUN      ] ForwardTest.DiscreteMuscleStiffnessInMetric
+[       OK ] ForwardTest.DiscreteMuscleStiffnessInMetric (97 ms)
+[ RUN      ] ForwardTest.DiscreteDCMotorStiffnessInMetric
+[       OK ] ForwardTest.DiscreteDCMotorStiffnessInMetric (50 ms)
+[ RUN      ] ForwardTest.DiscreteDCMotorMatchesPid
+[       OK ] ForwardTest.DiscreteDCMotorMatchesPid (48 ms)
+[ RUN      ] ForwardTest.DiscreteStiffMuscleHang
+[       OK ] ForwardTest.DiscreteStiffMuscleHang (89 ms)
+[ RUN      ] ForwardTest.DiscreteTendonStiffStable
+[       OK ] ForwardTest.DiscreteTendonStiffStable (44 ms)
+[ RUN      ] ForwardTest.DiscreteTendonDampingMatchesImplicitfast
+[       OK ] ForwardTest.DiscreteTendonDampingMatchesImplicitfast (49 ms)
+[ RUN      ] ForwardTest.DiscreteIslandsMatchMonolithic
+[       OK ] ForwardTest.DiscreteIslandsMatchMonolithic (53 ms)
+[ RUN      ] ForwardTest.DiscreteTendonThreeTreeIsland
+[       OK ] ForwardTest.DiscreteTendonThreeTreeIsland (62 ms)
+[ RUN      ] ForwardTest.DiscreteFlexIslandsMatchMonolithic
+[       OK ] ForwardTest.DiscreteFlexIslandsMatchMonolithic (123 ms)
+[ RUN      ] ForwardTest.DiscreteSleep
+[       OK ] ForwardTest.DiscreteSleep (54 ms)
+[ RUN      ] ForwardTest.DiscreteActuatorKpStable
+[       OK ] ForwardTest.DiscreteActuatorKpStable (47 ms)
+[ RUN      ] ForwardTest.DiscreteActuatorKvMatchesImplicitfast
+[       OK ] ForwardTest.DiscreteActuatorKvMatchesImplicitfast (44 ms)
+[ RUN      ] ForwardTest.DiscreteWrongSignGainClamped
+[       OK ] ForwardTest.DiscreteWrongSignGainClamped (44 ms)
+[ RUN      ] ForwardTest.DiscreteRefsiteIslandsMatchMonolithic
+[       OK ] ForwardTest.DiscreteRefsiteIslandsMatchMonolithic (45 ms)
+[ RUN      ] ForwardTest.DiscreteActuatorTendonThreeTreeIsland
+[       OK ] ForwardTest.DiscreteActuatorTendonThreeTreeIsland (64 ms)
+[ RUN      ] ForwardTest.DiscreteActuatorInverseConsistency
+[       OK ] ForwardTest.DiscreteActuatorInverseConsistency (48 ms)
+[ RUN      ] ForwardTest.DiscreteTendonInverseConsistency
+[       OK ] ForwardTest.DiscreteTendonInverseConsistency (41 ms)
+[ RUN      ] ForwardTest.DiscreteImpedanceInEffectiveMetric
+[       OK ] ForwardTest.DiscreteImpedanceInEffectiveMetric (82 ms)
+[ RUN      ] ForwardTest.DiscreteFluidMatchesImplicitfast
+[       OK ] ForwardTest.DiscreteFluidMatchesImplicitfast (49 ms)
+[ RUN      ] ForwardTest.DiscreteEllipsoidDragStable
+[       OK ] ForwardTest.DiscreteEllipsoidDragStable (46 ms)
+[ RUN      ] ForwardTest.DiscreteSkipEvaluationAllocationFree
+[       OK ] ForwardTest.DiscreteSkipEvaluationAllocationFree (46 ms)
+[ RUN      ] ForwardTest.DiscretePGSMatchesCG
+[       OK ] ForwardTest.DiscretePGSMatchesCG (47 ms)
+[ RUN      ] ForwardTest.DiscretePGSInverseConsistency
+[       OK ] ForwardTest.DiscretePGSInverseConsistency (47 ms)
+[ RUN      ] ForwardTest.DiscreteGyroMatchesImplicitfast
+[       OK ] ForwardTest.DiscreteGyroMatchesImplicitfast (55 ms)
+[ RUN      ] ForwardTest.DiscreteGyroWithUnrelatedContacts
+[       OK ] ForwardTest.DiscreteGyroWithUnrelatedContacts (48 ms)
+[ RUN      ] ForwardTest.DiscreteImpedanceTendonResidual
+[       OK ] ForwardTest.DiscreteImpedanceTendonResidual (43 ms)
+[ RUN      ] ForwardTest.DiscreteContactCouplingTendon
+[       OK ] ForwardTest.DiscreteContactCouplingTendon (63 ms)
+[ RUN      ] ForwardTest.DiscreteAccelerometerStepMap
+[       OK ] ForwardTest.DiscreteAccelerometerStepMap (54 ms)
+[ RUN      ] ForwardTest.DiscreteClearEfcDeactivatesMetric
+[       OK ] ForwardTest.DiscreteClearEfcDeactivatesMetric (49 ms)
+[ RUN      ] ForwardTest.IntegratorConvergenceOrder
+[       OK ] ForwardTest.IntegratorConvergenceOrder (78 ms)
+[ RUN      ] ForwardTest.IntegratorConvergenceOrderContact
+[       OK ] ForwardTest.IntegratorConvergenceOrderContact (112 ms)
+[ RUN      ] ForwardTest.RungeKuttaOrientationConvergenceOrder
+[       OK ] ForwardTest.RungeKuttaOrientationConvergenceOrder (76 ms)
+[ RUN      ] ForwardTest.RungeKuttaFullTurnStage
+[       OK ] ForwardTest.RungeKuttaFullTurnStage (43 ms)
+[ RUN      ] ForwardTest.DiscreteDissipationAnalytic
+[       OK ] ForwardTest.DiscreteDissipationAnalytic (52 ms)
+[ RUN      ] ForwardTest.IntegratorStabilityEnvelope
+[       OK ] ForwardTest.IntegratorStabilityEnvelope (50 ms)
+[ RUN      ] ForwardTest.DiscreteContactCouplingJointDamping
+[       OK ] ForwardTest.DiscreteContactCouplingJointDamping (62 ms)
+[ RUN      ] ForwardTest.DiscreteLimitVelocitySensors
+[       OK ] ForwardTest.DiscreteLimitVelocitySensors (66 ms)
+[ RUN      ] ForwardTest.CheckWarningCount
+[       OK ] ForwardTest.CheckWarningCount (44 ms)
+[ RUN      ] ForwardTest.RungeKuttaQaccIsEffectiveAcceleration
+[       OK ] ForwardTest.RungeKuttaQaccIsEffectiveAcceleration (46 ms)
+[ RUN      ] ForwardTest.RungeKuttaDelayedAccelerometer
+[       OK ] ForwardTest.RungeKuttaDelayedAccelerometer (91 ms)
+[ RUN      ] ForwardTest.RungeKuttaStage0ActuatorState
+[       OK ] ForwardTest.RungeKuttaStage0ActuatorState (60 ms)
+[----------] 87 tests from ForwardTest (8159 ms total)
+
+[----------] 23 tests from ImplicitIntegratorTest
+[ RUN      ] ImplicitIntegratorTest.EulerDampDisable
+[       OK ] ImplicitIntegratorTest.EulerDampDisable (45 ms)
+[ RUN      ] ImplicitIntegratorTest.EulerDampLimit
+[       OK ] ImplicitIntegratorTest.EulerDampLimit (56 ms)
+[ RUN      ] ImplicitIntegratorTest.EulerImplicitEquivalent
+[       OK ] ImplicitIntegratorTest.EulerImplicitEquivalent (53 ms)
+[ RUN      ] ImplicitIntegratorTest.JointActuatorEquivalent
+[       OK ] ImplicitIntegratorTest.JointActuatorEquivalent (50 ms)
+[ RUN      ] ImplicitIntegratorTest.EnergyConservation
+[       OK ] ImplicitIntegratorTest.EnergyConservation (57 ms)
+[ RUN      ] ImplicitIntegratorTest.FreeBodyMatchesImplicit
+[       OK ] ImplicitIntegratorTest.FreeBodyMatchesImplicit (264 ms)
+[ RUN      ] ImplicitIntegratorTest.FreeBodyGyroStable
+[       OK ] ImplicitIntegratorTest.FreeBodyGyroStable (163 ms)
+[ RUN      ] ImplicitIntegratorTest.FreeRigidSubtreeGyroStable
+[       OK ] ImplicitIntegratorTest.FreeRigidSubtreeGyroStable (119 ms)
+[ RUN      ] ImplicitIntegratorTest.FreeBodyGyroStableContact
+[       OK ] ImplicitIntegratorTest.FreeBodyGyroStableContact (68 ms)
+[ RUN      ] ImplicitIntegratorTest.FreeBodyConservation
+[       OK ] ImplicitIntegratorTest.FreeBodyConservation (97 ms)
+[ RUN      ] ImplicitIntegratorTest.FreeBodyEulerGainsImplicitfastDissipates
+[       OK ] ImplicitIntegratorTest.FreeBodyEulerGainsImplicitfastDissipates (45 ms)
+[ RUN      ] ImplicitIntegratorTest.InvdiscreteForwardNoop
+[       OK ] ImplicitIntegratorTest.InvdiscreteForwardNoop (67 ms)
+[ RUN      ] ImplicitIntegratorTest.PassiveFlexContactInMetric
+[       OK ] ImplicitIntegratorTest.PassiveFlexContactInMetric (2184 ms)
+[ RUN      ] ImplicitIntegratorTest.PassiveFlexContactDenseJacobian
+[       OK ] ImplicitIntegratorTest.PassiveFlexContactDenseJacobian (715 ms)
+[ RUN      ] ImplicitIntegratorTest.PassiveFlexContactMovingBase
+[       OK ] ImplicitIntegratorTest.PassiveFlexContactMovingBase (1381 ms)
+[ RUN      ] ImplicitIntegratorTest.PassiveFlexContactUnsupportedShape
+[       OK ] ImplicitIntegratorTest.PassiveFlexContactUnsupportedShape (48 ms)
+[ RUN      ] ImplicitIntegratorTest.PassiveFlexContactOnlyInMetric
+[       OK ] ImplicitIntegratorTest.PassiveFlexContactOnlyInMetric (130 ms)
+[ RUN      ] ImplicitIntegratorTest.PassiveFlexContactFriction
+[       OK ] ImplicitIntegratorTest.PassiveFlexContactFriction (173 ms)
+[ RUN      ] ImplicitIntegratorTest.PassiveFlexContactMovingPartner
+[       OK ] ImplicitIntegratorTest.PassiveFlexContactMovingPartner (526 ms)
+[ RUN      ] ImplicitIntegratorTest.PassiveFlexContactInterpolated
+[       OK ] ImplicitIntegratorTest.PassiveFlexContactInterpolated (1128 ms)
+[ RUN      ] ImplicitIntegratorTest.FlexContactEnergy
+[       OK ] ImplicitIntegratorTest.FlexContactEnergy (175 ms)
+[ RUN      ] ImplicitIntegratorTest.BendingDampingDecaysEnergy
+[       OK ] ImplicitIntegratorTest.BendingDampingDecaysEnergy (67 ms)
+[ RUN      ] ImplicitIntegratorTest.InterpStretchEnergy
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/darshan/qnx/mujoco-src/test/fixture.cc:77:
+    Function call: Warn(@482c9d2240 "flex 'cube' is not rigid and has no equality constraints or passive forces\nElement name 'cube', id 0")
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+[       OK ] ImplicitIntegratorTest.InterpStretchEnergy (79 ms)
+[----------] 23 tests from ImplicitIntegratorTest (7708 ms total)
+
+[----------] 8 tests from ActuatorTest
+[ RUN      ] ActuatorTest.ExpectedAdhesionForce
+[       OK ] ActuatorTest.ExpectedAdhesionForce (73 ms)
+[ RUN      ] ActuatorTest.ActuatorForceClamping
+[       OK ] ActuatorTest.ActuatorForceClamping (55 ms)
+[ RUN      ] ActuatorTest.ActuatorGravcomp
+[       OK ] ActuatorTest.ActuatorGravcomp (42 ms)
+[ RUN      ] ActuatorTest.DampRatio
+[       OK ] ActuatorTest.DampRatio (62 ms)
+[ RUN      ] ActuatorTest.DampRatioTendon
+[       OK ] ActuatorTest.DampRatioTendon (63 ms)
+[ RUN      ] ActuatorTest.DisableActuator
+[       OK ] ActuatorTest.DisableActuator (46 ms)
+[ RUN      ] ActuatorTest.DisableActuatorOutOfRange
+[       OK ] ActuatorTest.DisableActuatorOutOfRange (45 ms)
+[ RUN      ] ActuatorTest.TendonActuatorForceRange
+[       OK ] ActuatorTest.TendonActuatorForceRange (55 ms)
+[----------] 8 tests from ActuatorTest (447 ms total)
+
+[----------] 26 tests from DCMotorTest
+[ RUN      ] DCMotorTest.SetpointMatchesPid
+[       OK ] DCMotorTest.SetpointMatchesPid (48 ms)
+[ RUN      ] DCMotorTest.StatelessSteadyState
+[       OK ] DCMotorTest.StatelessSteadyState (43 ms)
+[ RUN      ] DCMotorTest.CurrentFilterConverges
+[       OK ] DCMotorTest.CurrentFilterConverges (63 ms)
+[ RUN      ] DCMotorTest.CurrentFilterExactIntegration
+[       OK ] DCMotorTest.CurrentFilterExactIntegration (45 ms)
+[ RUN      ] DCMotorTest.CoggingTorque
+[       OK ] DCMotorTest.CoggingTorque (51 ms)
+[ RUN      ] DCMotorTest.CoggingBypassesSaturation
+[       OK ] DCMotorTest.CoggingBypassesSaturation (51 ms)
+[ RUN      ] DCMotorTest.LuGreViscousFriction
+[       OK ] DCMotorTest.LuGreViscousFriction (46 ms)
+[ RUN      ] DCMotorTest.LuGreBristleVelocityOrderInvariance
+[       OK ] DCMotorTest.LuGreBristleVelocityOrderInvariance (101 ms)
+[ RUN      ] DCMotorTest.PassiveNoInputs
+[       OK ] DCMotorTest.PassiveNoInputs (57 ms)
+[ RUN      ] DCMotorTest.NoInputsCompileErrors
+[       OK ] DCMotorTest.NoInputsCompileErrors (0 ms)
+[ RUN      ] DCMotorTest.ThermalRiseAndFall
+[       OK ] DCMotorTest.ThermalRiseAndFall (50 ms)
+[ RUN      ] DCMotorTest.ThermalSteadyState
+[       OK ] DCMotorTest.ThermalSteadyState (62 ms)
+[ RUN      ] DCMotorTest.ThermalAffectsForce
+[       OK ] DCMotorTest.ThermalAffectsForce (50 ms)
+[ RUN      ] DCMotorTest.ThermalAffectsForceWithController
+[       OK ] DCMotorTest.ThermalAffectsForceWithController (43 ms)
+[ RUN      ] DCMotorTest.StatelessPositionMode
+[       OK ] DCMotorTest.StatelessPositionMode (52 ms)
+[ RUN      ] DCMotorTest.StatelessVelocityMode
+[       OK ] DCMotorTest.StatelessVelocityMode (53 ms)
+[ RUN      ] DCMotorTest.StatefulPositionMode
+[       OK ] DCMotorTest.StatefulPositionMode (53 ms)
+[ RUN      ] DCMotorTest.StatefulPositionWithCurrentMode
+[       OK ] DCMotorTest.StatefulPositionWithCurrentMode (43 ms)
+[ RUN      ] DCMotorTest.StatefulVelocityMode
+[       OK ] DCMotorTest.StatefulVelocityMode (57 ms)
+[ RUN      ] DCMotorTest.CurrentPlusThermal
+[       OK ] DCMotorTest.CurrentPlusThermal (46 ms)
+[ RUN      ] DCMotorTest.CurrentRateLimit
+[       OK ] DCMotorTest.CurrentRateLimit (48 ms)
+[ RUN      ] DCMotorTest.VoltageLimit
+[       OK ] DCMotorTest.VoltageLimit (44 ms)
+[ RUN      ] DCMotorTest.IntegralClamp
+[       OK ] DCMotorTest.IntegralClamp (44 ms)
+[ RUN      ] DCMotorTest.LuGreExactIntegration
+[       OK ] DCMotorTest.LuGreExactIntegration (43 ms)
+[ RUN      ] DCMotorTest.LuGreSteadyState
+[       OK ] DCMotorTest.LuGreSteadyState (76 ms)
+[ RUN      ] DCMotorTest.LuGreBristleSpring
+[       OK ] DCMotorTest.LuGreBristleSpring (47 ms)
+[----------] 26 tests from DCMotorTest (1332 ms total)
+
+[----------] 3 tests from FilterExactTest
+[ RUN      ] FilterExactTest.ApproximatesContinuousTime
+[       OK ] FilterExactTest.ApproximatesContinuousTime (49 ms)
+[ RUN      ] FilterExactTest.TimestepIndependent
+[       OK ] FilterExactTest.TimestepIndependent (52 ms)
+[ RUN      ] FilterExactTest.ActEqualsCtrlWhenTauIsZero
+[       OK ] FilterExactTest.ActEqualsCtrlWhenTauIsZero (51 ms)
+[----------] 3 tests from FilterExactTest (154 ms total)
+
+[----------] 2 tests from ActEarlyTest
+[ RUN      ] ActEarlyTest.RemovesOneStepDelay
+[       OK ] ActEarlyTest.RemovesOneStepDelay (59 ms)
+[ RUN      ] ActEarlyTest.DoesntChangeStateInMjForward
+[       OK ] ActEarlyTest.DoesntChangeStateInMjForward (80 ms)
+[----------] 2 tests from ActEarlyTest (141 ms total)
+
+[----------] 9 tests from ActuatorDampingTest
+[ RUN      ] ActuatorDampingTest.SingleActuatorJointDamping
+[       OK ] ActuatorDampingTest.SingleActuatorJointDamping (163 ms)
+[ RUN      ] ActuatorDampingTest.SingleActuatorTendonDamping
+[       OK ] ActuatorDampingTest.SingleActuatorTendonDamping (168 ms)
+[ RUN      ] ActuatorDampingTest.SingleActuatorArmature
+[       OK ] ActuatorDampingTest.SingleActuatorArmature (93 ms)
+[ RUN      ] ActuatorDampingTest.MultipleActuatorsAccumulate
+[       OK ] ActuatorDampingTest.MultipleActuatorsAccumulate (93 ms)
+[ RUN      ] ActuatorDampingTest.DampingSimulationEquivalence
+[       OK ] ActuatorDampingTest.DampingSimulationEquivalence (108 ms)
+[ RUN      ] ActuatorDampingTest.ArmatureSimulationEquivalence
+[       OK ] ActuatorDampingTest.ArmatureSimulationEquivalence (119 ms)
+[ RUN      ] ActuatorDampingTest.UtilityFunctionValues
+[       OK ] ActuatorDampingTest.UtilityFunctionValues (34 ms)
+[ RUN      ] ActuatorDampingTest.NonlinearDamping
+[       OK ] ActuatorDampingTest.NonlinearDamping (32 ms)
+[ RUN      ] ActuatorDampingTest.DampingVsKvGearScaling
+[       OK ] ActuatorDampingTest.DampingVsKvGearScaling (56 ms)
+[----------] 9 tests from ActuatorDampingTest (873 ms total)
+
+[----------] 5 tests from ParametrizedForwardTest/ParametrizedForwardTest
+[ RUN      ] ParametrizedForwardTest/ParametrizedForwardTest.ActLimited/Euler
+[       OK ] ParametrizedForwardTest/ParametrizedForwardTest.ActLimited/Euler (65 ms)
+[ RUN      ] ParametrizedForwardTest/ParametrizedForwardTest.ActLimited/Implicit
+[       OK ] ParametrizedForwardTest/ParametrizedForwardTest.ActLimited/Implicit (56 ms)
+[ RUN      ] ParametrizedForwardTest/ParametrizedForwardTest.ActLimited/Implicitfast
+[       OK ] ParametrizedForwardTest/ParametrizedForwardTest.ActLimited/Implicitfast (59 ms)
+[ RUN      ] ParametrizedForwardTest/ParametrizedForwardTest.ActLimited/RK4
+[       OK ] ParametrizedForwardTest/ParametrizedForwardTest.ActLimited/RK4 (63 ms)
+[ RUN      ] ParametrizedForwardTest/ParametrizedForwardTest.ActLimited/Discrete
+[       OK ] ParametrizedForwardTest/ParametrizedForwardTest.ActLimited/Discrete (54 ms)
+[----------] 5 tests from ParametrizedForwardTest/ParametrizedForwardTest (301 ms total)
+
+[----------] Global test environment tear-down
+[==========] 163 tests from 8 test suites ran. (19119 ms total)
+[  PASSED  ] 163 tests.

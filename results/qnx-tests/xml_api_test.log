@@ -1,0 +1,60 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 15 tests from 3 test suites.
+[----------] Global test environment set-up.
+[----------] 5 tests from LoadXmlTest
+[ RUN      ] LoadXmlTest.EmptyModel
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] LoadXmlTest.EmptyModel (50 ms)
+[ RUN      ] LoadXmlTest.InvalidXmlFailsToLoad
+[       OK ] LoadXmlTest.InvalidXmlFailsToLoad (0 ms)
+[ RUN      ] LoadXmlTest.MultipleBodies
+[       OK ] LoadXmlTest.MultipleBodies (41 ms)
+[ RUN      ] LoadXmlTest.NullFileFails
+[       OK ] LoadXmlTest.NullFileFails (0 ms)
+[ RUN      ] LoadXmlTest.InvalidFileFails
+[       OK ] LoadXmlTest.InvalidFileFails (0 ms)
+[----------] 5 tests from LoadXmlTest (93 ms total)
+
+[----------] 1 test from SaveLastXmlTest
+[ RUN      ] SaveLastXmlTest.EmptyModel
+[       OK ] SaveLastXmlTest.EmptyModel (48 ms)
+[----------] 1 test from SaveLastXmlTest (48 ms total)
+
+[----------] 9 tests from MujocoTest
+[ RUN      ] MujocoTest.SaveXmlShortString
+[       OK ] MujocoTest.SaveXmlShortString (29 ms)
+[ RUN      ] MujocoTest.SaveXml
+[       OK ] MujocoTest.SaveXml (57 ms)
+[ RUN      ] MujocoTest.SaveXmlWithDefaultMesh
+[       OK ] MujocoTest.SaveXmlWithDefaultMesh (56 ms)
+[ RUN      ] MujocoTest.SaveXmlAfterAttachNeedsRecompile
+[       OK ] MujocoTest.SaveXmlAfterAttachNeedsRecompile (117 ms)
+[ RUN      ] MujocoTest.SaveXmlAfterDeleteNeedsRecompile
+[       OK ] MujocoTest.SaveXmlAfterDeleteNeedsRecompile (128 ms)
+[ RUN      ] MujocoTest.SaveXmlAfterAddNeedsRecompile
+[       OK ] MujocoTest.SaveXmlAfterAddNeedsRecompile (124 ms)
+[ RUN      ] MujocoTest.FreeLastXml
+<mujoco model="MuJoCo Model">
+  <compiler angle="radian"/>
+
+  <worldbody/>
+</mujoco>
+[       OK ] MujocoTest.FreeLastXml (46 ms)
+[ RUN      ] MujocoTest.PrintSchemaDeterministic
+[       OK ] MujocoTest.PrintSchemaDeterministic (3 ms)
+[ RUN      ] MujocoTest.SchemaValidationErrors
+[       OK ] MujocoTest.SchemaValidationErrors (0 ms)
+[----------] 9 tests from MujocoTest (565 ms total)
+
+[----------] Global test environment tear-down
+[==========] 15 tests from 3 test suites ran. (708 ms total)
+[  PASSED  ] 15 tests.

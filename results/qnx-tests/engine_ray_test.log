@@ -1,0 +1,61 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 21 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 21 tests from RayTest
+[ RUN      ] RayTest.NoExclusions
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] RayTest.NoExclusions (56 ms)
+[ RUN      ] RayTest.Exclusions
+[       OK ] RayTest.Exclusions (43 ms)
+[ RUN      ] RayTest.ExcludeStatic
+[       OK ] RayTest.ExcludeStatic (42 ms)
+[ RUN      ] RayTest.MultiRayEqualsSingleRay
+[       OK ] RayTest.MultiRayEqualsSingleRay (43 ms)
+[ RUN      ] RayTest.MultiRayNormalEqualsSingleRayNormal
+[       OK ] RayTest.MultiRayNormalEqualsSingleRayNormal (47 ms)
+[ RUN      ] RayTest.EdgeCases
+[       OK ] RayTest.EdgeCases (48 ms)
+[ RUN      ] RayTest.RayMeshPruning
+[       OK ] RayTest.RayMeshPruning (1070 ms)
+[ RUN      ] RayTest.RayAxisAlignedMesh
+[       OK ] RayTest.RayAxisAlignedMesh (46 ms)
+[ RUN      ] RayTest.RayHfield
+[       OK ] RayTest.RayHfield (49 ms)
+[ RUN      ] RayTest.RayNormal
+[       OK ] RayTest.RayNormal (2633 ms)
+[ RUN      ] RayTest.MultiRayCutoffInfinitePlane
+[       OK ] RayTest.MultiRayCutoffInfinitePlane (45 ms)
+[ RUN      ] RayTest.SingleRayRotatedBodyBvh
+[       OK ] RayTest.SingleRayRotatedBodyBvh (41 ms)
+[ RUN      ] RayTest.MultiRayOffsetAABBFromGeomOrigin
+[       OK ] RayTest.MultiRayOffsetAABBFromGeomOrigin (36 ms)
+[ RUN      ] RayTest.RaySdfNonUnitVector
+[       OK ] RayTest.RaySdfNonUnitVector (839 ms)
+[ RUN      ] RayTest.MultiRayShortRayOutputsInitialized
+[       OK ] RayTest.MultiRayShortRayOutputsInitialized (35 ms)
+[ RUN      ] RayTest.RayTriangleBehindOriginReturnsMinusOne
+[       OK ] RayTest.RayTriangleBehindOriginReturnsMinusOne (0 ms)
+[ RUN      ] RayTest.RayFlexAndSkinInitializeVertidAndCheckEdgelessVertices
+[       OK ] RayTest.RayFlexAndSkinInitializeVertidAndCheckEdgelessVertices (46 ms)
+[ RUN      ] RayTest.RayHfieldDegenerateDimensions
+[       OK ] RayTest.RayHfieldDegenerateDimensions (37 ms)
+[ RUN      ] RayTest.RayCullBehindOriginAndCloserHit
+[       OK ] RayTest.RayCullBehindOriginAndCloserHit (42 ms)
+[ RUN      ] RayTest.RayCullOffsetMeshVertices
+[       OK ] RayTest.RayCullOffsetMeshVertices (43 ms)
+[ RUN      ] RayTest.RayTreeRotatedAndBvActive
+[       OK ] RayTest.RayTreeRotatedAndBvActive (40 ms)
+[----------] 21 tests from RayTest (5296 ms total)
+
+[----------] Global test environment tear-down
+[==========] 21 tests from 1 test suite ran. (5297 ms total)
+[  PASSED  ] 21 tests.

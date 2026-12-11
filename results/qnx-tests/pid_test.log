@@ -1,0 +1,49 @@
+Running main() from /home/darshan/qnx/build-qnx-x86_64/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 15 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 15 tests from PidTest
+[ RUN      ] PidTest.PGain
+Plugins registered by library 'libsdf_plugin.so':
+    mujoco.sdf.bolt
+    mujoco.sdf.bowl
+    mujoco.sdf.gear
+    mujoco.sdf.nut
+    mujoco.sdf.torus
+Plugins registered by library 'libsensor.so':
+    mujoco.sensor.touch_grid
+Plugins registered by library 'libactuator.so':
+    mujoco.pid
+[       OK ] PidTest.PGain (60 ms)
+[ RUN      ] PidTest.PGainWithFilterExact
+[       OK ] PidTest.PGainWithFilterExact (65 ms)
+[ RUN      ] PidTest.SlewMaxRate
+[       OK ] PidTest.SlewMaxRate (59 ms)
+[ RUN      ] PidTest.IntegratedVelocitySlewMaxRate
+[       OK ] PidTest.IntegratedVelocitySlewMaxRate (55 ms)
+[ RUN      ] PidTest.SlewMaxRateUsesFirstCtrl
+[       OK ] PidTest.SlewMaxRateUsesFirstCtrl (66 ms)
+[ RUN      ] PidTest.ITerm
+[       OK ] PidTest.ITerm (130 ms)
+[ RUN      ] PidTest.FiniteDifferencing
+[       OK ] PidTest.FiniteDifferencing (63 ms)
+[ RUN      ] PidTest.CtrlClamp
+[       OK ] PidTest.CtrlClamp (144 ms)
+[ RUN      ] PidTest.CopyData
+[       OK ] PidTest.CopyData (79 ms)
+[ RUN      ] PidTest.MultipleActuatorsSamePlugin
+[       OK ] PidTest.MultipleActuatorsSamePlugin (39 ms)
+[ RUN      ] PidTest.InvalidClamp
+[       OK ] PidTest.InvalidClamp (25 ms)
+[ RUN      ] PidTest.InvalidSlew
+[       OK ] PidTest.InvalidSlew (29 ms)
+[ RUN      ] PidTest.WrongActdim
+[       OK ] PidTest.WrongActdim (80 ms)
+[ RUN      ] PidTest.Keyframe
+[       OK ] PidTest.Keyframe (44 ms)
+[ RUN      ] PidTest.MultiIoPrecedingActuator
+[       OK ] PidTest.MultiIoPrecedingActuator (51 ms)
+[----------] 15 tests from PidTest (1001 ms total)
+
+[----------] Global test environment tear-down
+[==========] 15 tests from 1 test suite ran. (1001 ms total)
+[  PASSED  ] 15 tests.
