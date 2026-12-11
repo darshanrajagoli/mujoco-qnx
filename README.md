@@ -24,7 +24,7 @@ Upstream: https://github.com/google-deepmind/mujoco, tag `4.1.0` · License: Apa
 
 <!-- VIDEO: YouTube link goes here -->
 
-**Contents:** [Why](#why-a-real-time-os-for-robot-physics) · [Demo](#the-demo-duckrt) · [Experiment](#priority-inversion-the-experiment) · [strtod bug](#bug-found-qnx-80-strtod-is-not-correctly-rounded) · [Build](#build) · [Tests](#run-the-tests-on-qnx) · [Run](#run-the-demo) · [For judges](#for-judges-criteria-and-evidence) · [Limitations](#known-limitations)
+**Contents:** [Verify in 10 s](#verify-every-number-in-10-seconds) · [Why](#why-a-real-time-os-for-robot-physics) · [Demo](#the-demo-duckrt) · [Experiment](#priority-inversion-the-experiment) · [strtod bug](#bug-found-qnx-80-strtod-is-not-correctly-rounded) · [Build](#build) · [Tests](#run-the-tests-on-qnx) · [Run](#run-the-demo) · [For judges](#for-judges-criteria-and-evidence) · [Limitations](#known-limitations)
 
 ### Repository map
 
@@ -37,6 +37,17 @@ Upstream: https://github.com/google-deepmind/mujoco, tag `4.1.0` · License: Apa
 | [`docs/codelab/`](docs/codelab/mujoco-realtime-qnx.md) | a step-by-step QNX codelab: build, test, run the duck |
 
 ---
+
+## Verify every number in 10 seconds
+
+No QNX licence, no build, no dependencies. Clone the repo and recompute every headline figure from the raw logs:
+
+```sh
+git clone https://github.com/darshanrajagoli/mujoco-qnx && cd mujoco-qnx
+python3 results/verify.py
+```
+
+It re-derives the inversion medians from the 12 raw run files, recounts all 4,779 passes in the 66 QNX test logs, and checks the strtod result. It exits non-zero if any number disagrees with this README. The strtod test itself is one portable C file, `results/strtod_roundtrip.c`, so you can run the Linux side on your own machine.
 
 ## Why a real-time OS for robot physics
 
