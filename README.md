@@ -3,14 +3,14 @@
 [![QNX 8.0](https://img.shields.io/badge/QNX-8.0-76B900)](https://www.qnx.com/products/everywhere/)
 [![MuJoCo 4.1.0](https://img.shields.io/badge/MuJoCo-4.1.0-black)](https://github.com/google-deepmind/mujoco)
 [![tests](https://img.shields.io/badge/upstream%20tests-4%2C779%20pass-76B900)](results/qnx-tests)
-[![arch](https://img.shields.io/badge/arch-x86__64%20%7C%20aarch64le-555)](#build)
+[![arch](https://img.shields.io/badge/arch-x86__64%20tested%20%7C%20aarch64le%20built-555)](#build)
 [![license](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 
 ![Three runs of the same walking robot under CPU load: Linux default freezes, hand-tuned Linux walks, QNX walks](media/hero.gif)
 
 **Starve a robot's brain of CPU and it falls silent. On Linux, the walking robot below froze until the CPU load ended (22 s, longer than the 20 s run) and moved 0.12 m. On QNX 8.0, the same code kept walking: 1.84 m, normal gait. The reason is a single QNX feature, priority inheritance through message passing.**
 
-This repo is the first port of [MuJoCo](https://github.com/google-deepmind/mujoco) (DeepMind's robot physics engine) to QNX 8.0. It includes a real-time demo of a walking robot whose physics and neural-network brain both run as QNX processes.
+This repo is, as far as we know, the first public port of [MuJoCo](https://github.com/google-deepmind/mujoco) (DeepMind's robot physics engine) to QNX 8.0. It includes a real-time demo of a walking robot whose physics and neural-network brain both run as QNX processes.
 
 | | |
 |---|---|
@@ -75,6 +75,8 @@ Three priorities, the textbook setup:
 | brain | SCHED_FIFO 10 | **SCHED_FIFO 70** | priority 10 |
 | CPU hogs, one per CPU or more | SCHED_FIFO 30 | SCHED_FIFO 30 | priority 30 |
 | body ↔ brain | UNIX socket (closest Linux analog) | UNIX socket | `MsgSend` / `MsgReply` |
+
+**Why the hogs are real-time.** They stand in for the other real-time work a robot runs at mid priority (perception, planning, logging to flash). If they ran as ordinary SCHED_OTHER tasks, nothing would starve on either OS and there would be nothing to measure. The setup is the textbook priority-inversion case: high (body) waits on low (brain) while medium (hogs) runs. The Linux kernel is the stock WSL2 6.18 kernel, not PREEMPT_RT. PREEMPT_RT bounds kernel latency but does not pass priority through a UNIX socket, so the inversion would remain. PI futexes exist on Linux, but they apply to locks, not to a request sent to another process.
 
 Three conditions, 4 runs each, 20 s per run. Medians, with the range across runs in brackets ([raw results](results/inversion/), [script](results/inversion.sh)):
 
