@@ -99,7 +99,9 @@ Three conditions, 4 runs each, 20 s per run. Medians, with the range across runs
 | Longest stall | **22.0 s** [21.9–22.0] | 34.5 ms [27.6–44.0] | **6.4 ms** [4.6–11.4] |
 | Deadline misses / 10,000 cycles | 9,064 [9,025–9,201] | 182 [123–272] | **51** [41–98] |
 
-**Can Linux be fixed?** Yes, and the middle column shows it: raise the brain above the hogs by hand and the robot walks. But then the brain outranks everything else on the machine all the time, not just while it serves the body, and every engineer on the project has to know to do it. In this experiment QNX needed no tuning and still had about 3.6x fewer misses and a 5x shorter worst stall than hand-tuned Linux.
+**Can Linux be fixed?** Yes, and the middle column shows it: raise the brain above the hogs by hand and the robot walks. But then the brain outranks everything else on the machine all the time, not just while it serves the body, and every engineer on the project has to know to do it. QNX needed no tuning to get the same result.
+
+**Matched-load rerun.** The QNX VM above had 2 vCPUs and 6 hogs, Linux 8 CPUs and 10 hogs. We reran QNX with 8 vCPUs and 10 hogs (`QHOGS=10 ONLY=qnx`, [`results/inversion_matched/`](results/inversion_matched)). Medians of 4: **walked 1.74 m, 566 misses, worst stall 24.2 ms**. It still walks with no tuning, but it now misses more deadlines than hand-tuned Linux (182), while its worst stall stays lower (24.2 vs 34.5 ms). An 8-vCPU guest saturated with real-time spinners on an 8-thread host competes with the host itself, so we treat QNX vs tuned Linux as a draw within VM noise. The finding that holds in every run: default Linux freezes, QNX does not.
 
 On Linux, the body waits on a brain that the medium-priority hogs never let run. This is the Mars Pathfinder bug. On QNX, the kernel runs the server **at the priority of the client that sent the message**, so the brain effectively runs at 60 and the hogs can't block it. No code changes are needed: it is how QNX message passing works.
 

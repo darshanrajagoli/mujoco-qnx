@@ -152,10 +152,10 @@ footer a{color:var(--sub)}
 
 <section id="numbers">
   <div class="lbl">Medians of 4 runs × 20 s</div>
-  <h2>QNX needed no tuning, and still beat hand-tuned Linux.</h2>
+  <h2>QNX kept walking with no tuning at all.</h2>
   <div class="stats">
     <div class="stat"><div class="lbl">Default Linux, worst stall</div><div class="v r">22.0 s</div><p>Longer than the 20 s run: the brain only ran again once the load ended.</p></div>
-    <div class="stat"><div class="lbl">QNX, worst stall</div><div class="v g">6.4 ms</div><p>5× smaller than Linux with the brain raised to priority 70 by hand.</p></div>
+    <div class="stat"><div class="lbl">QNX, worst stall</div><div class="v g">6.4 ms</div><p>Hand-tuned Linux: 34.5 ms. Rerun with load matched to Linux (8 vCPUs, 10 hogs): 24.2 ms.</p></div>
     <div class="stat"><div class="lbl">Upstream tests on QNX</div><div class="v">4,779</div><p>MuJoCo's own test suite: 4,779 passed, 0 failed, 2 skipped.</p></div>
   </div>
   <div class="tbl" style="margin-top:12px">
@@ -166,7 +166,7 @@ footer a{color:var(--sub)}
   <tr class="q"><td><b>QNX 8.0, default</b></td><td class="n g">1.84 m</td><td class="n g">51</td><td class="n g">6.4 ms</td></tr>
   </table>
   </div>
-  <p class="fine">Linux is the stock WSL2 kernel, not PREEMPT_RT, and every run is in a nested VM, so read the tuned-Linux vs QNX gap as indicative. The default-Linux freeze is not subtle.</p>
+  <p class="fine">Linux is the stock WSL2 kernel, not PREEMPT_RT, and every run is in a nested VM, so read the tuned-Linux vs QNX gap as indicative: with load matched to Linux (8 vCPUs, 10 hogs) QNX still walked 1.74 m but missed 566 deadlines, more than tuned Linux's 182. The default-Linux freeze is not subtle.</p>
 </section>
 
 <section id="verify">

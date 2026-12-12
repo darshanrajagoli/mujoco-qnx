@@ -39,8 +39,11 @@ check("Linux walked (m)", f"{med['linux']['walked']:.2f}", "0.12")
 check("QNX walked (m)", f"{med['qnx']['walked']:.2f}", "1.84")
 check("Linux worst stall (s)", f"{med['linux']['stall_ms'] / 1000:.1f}", "22.0")
 check("QNX worst stall (ms)", f"{med['qnx']['stall_ms']:.1f}", "6.4")
-check("misses, tuned Linux / QNX", f"{med['linux_fix']['misses'] / med['qnx']['misses']:.1f}x", "3.6x")
-check("worst stall, tuned Linux / QNX", f"{med['linux_fix']['stall_ms'] / med['qnx']['stall_ms']:.0f}x", "5x")
+mr = [json.load(open(f)) for f in sorted(glob.glob(os.path.join(HERE, "inversion_matched", "qnx_[0-9].json")))]
+print(f"  QNX, matched load (8 vCPU, 10 hogs) n={len(mr)}")
+check("QNX matched: walked (m)", f"{st.median(r['walked_m'] for r in mr):.2f}", "1.74")
+check("QNX matched: misses", f"{st.median(r['deadline_misses'] for r in mr):.0f}", "566")
+check("QNX matched: worst stall (ms)", f"{st.median(r['worst_wake_late_us'] for r in mr) / 1000:.1f}", "24.2")
 
 print("\n2. Upstream MuJoCo tests on QNX 8.0 (results/qnx-tests/*.log)")
 passed = failed = skipped = 0
