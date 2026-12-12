@@ -1,0 +1,26 @@
+{
+  "environment": "web",
+  "format": "html",
+  "prefix": "https://storage.googleapis.com",
+  "mainga": "UA-49880327-14",
+  "updated": "2026-12-12T00:09:38Z",
+  "id": "mujoco-realtime-qnx",
+  "duration": 57,
+  "title": "Run MuJoCo Robot Physics in a Real-Time Loop on QNX 8.0",
+  "authors": "Darshan Rajagoli",
+  "summary": "Cross-compile the MuJoCo physics engine for QNX 8.0, prove it with the upstream test suite, and drive a walking robot from a 500 Hz timer pulse with a neural-network brain in a separate process talking over QNX message passing.",
+  "source": "mujoco-realtime-qnx.md",
+  "theme": "",
+  "status": [
+    "published"
+  ],
+  "category": [
+    "robotics",
+    "ai\u0026ml"
+  ],
+  "tags": [
+    "intermediate"
+  ],
+  "feedback": "https://github.com/qnx/codelabs/issues",
+  "url": "mujoco-realtime-qnx"
+}

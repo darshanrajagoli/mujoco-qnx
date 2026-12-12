@@ -6,7 +6,9 @@
 [![arch](https://img.shields.io/badge/arch-x86__64%20tested%20%7C%20aarch64le%20built-555)](#build)
 [![license](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 
-![Three runs of the same walking robot under CPU load: Linux default freezes, hand-tuned Linux walks, QNX walks](media/hero.gif)
+[![Three runs of the same walking robot under CPU load: Linux default freezes, hand-tuned Linux walks, QNX walks](media/hero.gif)](https://darshanrajagoli.github.io/mujoco-qnx/demo/)
+
+**[▶ Live replay in your browser](https://darshanrajagoli.github.io/mujoco-qnx/demo/)** (no install) · **[Codelab](https://darshanrajagoli.github.io/mujoco-qnx/codelab/)** (build it yourself)
 
 **Starve a robot's brain of CPU and it falls silent. On Linux, the walking robot below froze until the CPU load ended (22 s, longer than the 20 s run) and moved 0.12 m. On QNX 8.0, the same code kept walking: 1.84 m, normal gait. The reason is a single QNX feature, priority inheritance through message passing.**
 
@@ -15,8 +17,8 @@ This repo is, as far as we know, the first public port of [MuJoCo](https://githu
 | | |
 |---|---|
 | Upstream tests passing on QNX 8.0 x86_64 | **4,779 / 4,779** (0 failures, 2 skipped upstream) |
-| Architectures | x86_64 and aarch64le |
-| Bug found in QNX libc | `strtod` returns the wrong double for **51%** of printed values (Linux: 0%). Fixed in this port |
+| Architectures | x86_64 (built and tested), aarch64le (built) |
+| QNX 8.0 libc `strtod` | not correctly rounded for **51%** of 200,000 random doubles in our round-trip test (glibc: 0%). The port ships a correctly rounded replacement |
 | Priority inversion: Linux socket vs QNX `MsgSend` | robot froze 22 s vs kept walking (median of 4 runs; hand-tuned Linux also walks) |
 | Source patch to MuJoCo | 5 files, +129 / -2 lines |
 

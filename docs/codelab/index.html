@@ -1,0 +1,222 @@
+
+<!doctype html>
+
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, minimum-scale=1.0, initial-scale=1.0, user-scalable=yes">
+  <meta name="theme-color" content="#4F7DC9">
+  <meta charset="UTF-8">
+  <title>Run MuJoCo Robot Physics in a Real-Time Loop on QNX 8.0</title>
+  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Source+Code+Pro:400|Roboto:400,300,400italic,500,700|Roboto+Mono">
+  <link rel="stylesheet" href="//fonts.googleapis.com/icon?family=Material+Icons">
+  <link rel="stylesheet" href="https://storage.googleapis.com/claat-public/codelab-elements.css">
+  <style>
+    .success {
+      color: #1e8e3e;
+    }
+    .error {
+      color: red;
+    }
+  </style>
+</head>
+<body>
+  <google-codelab-analytics gaid="UA-49880327-14" ga4id=""></google-codelab-analytics>
+  <google-codelab codelab-gaid=""
+                  codelab-ga4id=""
+                  id="mujoco-realtime-qnx"
+                  title="Run MuJoCo Robot Physics in a Real-Time Loop on QNX 8.0"
+                  environment="web"
+                  feedback-link="https://github.com/qnx/codelabs/issues">
+    
+      <google-codelab-step label="Overview" duration="3">
+        <p><a href="https://github.com/google-deepmind/mujoco" target="_blank">MuJoCo</a> is the physics engine behind much of today&#39;s robot-learning research. Policies are trained in it, then deployed to real robots. Those robots usually run a real-time OS, but as far as we know MuJoCo had never been built for one.</p>
+<p>In this codelab you will:</p>
+<ol type="1">
+<li>Cross-compile MuJoCo 4.1.0 for QNX 8.0 (x86_64 and aarch64le).</li>
+<li>Run MuJoCo&#39;s own test suite (4,779 tests) on a QNX target and see it pass.</li>
+<li>Learn about a QNX libc pitfall, <code>strtod</code> not correctly rounded, and how the port fixes it.</li>
+<li>Build <code>duckrt</code>: a walking robot whose <strong>body</strong> (MuJoCo physics, 500 Hz) and <strong>brain</strong> (a neural-network policy, 50 Hz) are two QNX processes. A timer <strong>pulse</strong> releases the body every 2 ms, and the body asks the brain with <strong><code>MsgSend</code></strong>.</li>
+<li>Measure deadline misses and wake-up latency, and compare them with Linux.</li>
+</ol>
+<h2 is-upgraded>What you&#39;ll need</h2>
+<ul>
+<li>A QNX Everywhere (non-commercial) license and QNX SDP 8.0 installed with QNX Software Center</li>
+<li>A Linux host or WSL2 (Ubuntu 22.04+), with <code>cmake</code> ≥ 3.24, <code>git</code>, <code>ninja</code> or <code>make</code></li>
+<li>A QNX 8.0 target: the QEMU x86_64 image made with <code>mkqnximage</code> works (use at least 4 GB RAM for the full test suite)</li>
+<li>About 10 GB of disk space and an internet connection (CMake fetches MuJoCo&#39;s small dependencies)</li>
+</ul>
+<h2 class="checklist" is-upgraded>What you&#39;ll learn</h2>
+<ul class="checklist">
+<li>How a CMake project with many <code>FetchContent</code> dependencies is cross-built in the <code>qnx-ports</code> layout</li>
+<li>Which POSIX/libc differences on QNX 8.0 bite C/C++ code, and the minimal fixes</li>
+<li>Periodic real-time release with <code>timer_create</code> + <code>SIGEV_PULSE_INIT</code> + <code>MsgReceivePulse</code></li>
+<li>Client/server with <code>name_attach</code> / <code>name_open</code> / <code>MsgSend</code> / <code>MsgReceive</code> / <code>MsgReply</code></li>
+</ul>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Get the sources" duration="3">
+        <pre><code language="language-bash" class="language-bash">mkdir -p ~/qnx-ws &amp;&amp; cd ~/qnx-ws
+git clone https://github.com/qnx-ports/build-files.git
+git clone https://github.com/darshanrajagoli/mujoco-qnx.git
+git clone --branch 4.1.0 --depth 1 https://github.com/google-deepmind/mujoco.git
+cd mujoco &amp;&amp; git apply ../mujoco-qnx/ports/mujoco/qnx-port.patch &amp;&amp; cd ..
+cp -r mujoco-qnx/ports/mujoco build-files/ports/
+</code></pre>
+<p>The patch is small (5 files). It covers:</p>
+<table>
+<tr><td colspan="1" rowspan="1"><p>File</p>
+</td><td colspan="1" rowspan="1"><p>Why</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p><code>engine_util_errmem.c</code></p>
+</td><td colspan="1" rowspan="1"><p>QNX has <code>localtime_r</code>; the <code>#if</code> list did not know <code>__QNX__</code></p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p><code>glad.c</code></p>
+</td><td colspan="1" rowspan="1"><p><code><link.h></code> lives at <code><sys/link.h></code> on QNX</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p><code>engine_qnx_strtod.cc</code> (new)</p>
+</td><td colspan="1" rowspan="1"><p>Correctly rounded <code>strtod</code>/<code>strtof</code> (see the step &#34;A libc pitfall&#34;)</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p><code>mujoco_qnx.lds</code> (new)</p>
+</td><td colspan="1" rowspan="1"><p>Exports those two symbols from <code>libmujoco.so</code></p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p><code>CMakeLists.txt</code></p>
+</td><td colspan="1" rowspan="1"><p>Wires the two files in on QNX only</p>
+</td></tr>
+</table>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Cross-compile" duration="15">
+        <pre><code language="language-bash" class="language-bash">source ~/qnx800/qnxsdp-env.sh
+cd ~/qnx-ws/build-files/ports/mujoco
+make -C nto-x86_64-o install -j$(nproc)          # x86_64
+make -C nto-aarch64-le install -j$(nproc)        # aarch64le (Raspberry Pi 4/5, etc.)
+</code></pre>
+<p>The interesting part is <code>common.mk</code>. Each flag fixes one specific problem:</p>
+<pre><code language="language-make" class="language-make">-DEXTRA_CMAKE_C_FLAGS=&#34;$(CFLAGS) -Dinline=__inline__&#34;   # miniz is C90; QNX headers use &#39;static inline&#39;
+-DEXTRA_CMAKE_CXX_FLAGS=&#34;$(CFLAGS) -D_QNX_SOURCE&#34;       # abseil/gtest need POSIX decls
+-DLIBM_LIBRARY=$(QNX_TARGET)/$(CPUVARDIR)/lib/libm.so   # libccd&#39;s FindLibM misses QNX_TARGET
+-DCMAKE_CXX_STANDARD_LIBRARIES=-lregex                  # POSIX regex is a separate lib on QNX
+-DCMAKE_GTEST_DISCOVER_TESTS_DISCOVERY_MODE=PRE_TEST    # don&#39;t run QNX binaries on the host
+</code></pre>
+<p>Positive : For aarch64, the CMake processor name must be <code>aarch64le</code> (that is what <code>qcc -Vgcc_ntoaarch64le</code> expects), while the binutils prefix is <code>ntoaarch64-</code> without <code>le</code>. Mixing them up gives a confusing &#34;compiler is broken&#34; error.</p>
+<p>Check the result:</p>
+<pre><code language="language-bash" class="language-bash">file $QNX_TARGET/../stage/x86_64/usr/local/lib/libmujoco.so.4.1.0
+# ELF 64-bit LSB shared object, x86-64 ... interpreter /usr/lib/ldqnx-64.so.2
+</code></pre>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Run the upstream tests on QNX" duration="15">
+        <p>Build with tests on (<code>BUILD_TESTING=ON make ...</code>), then copy the library, the plugins, the test binaries and MuJoCo&#39;s <code>test/</code> and <code>model/</code> folders to the target:</p>
+<pre><code language="language-bash" class="language-bash">TARGET=root@localhost; P=&#34;-P 2222&#34;           # QEMU image with hostfwd 2222-&gt;22
+ssh -p 2222 $TARGET mkdir -p /data/mj/{bin,lib/mujoco_plugin}
+scp $P build/lib/libmujoco.so*          $TARGET:/data/mj/lib/
+scp $P build/lib/mujoco_plugin/*.so     $TARGET:/data/mj/lib/mujoco_plugin/
+scp $P build/bin/*_test                 $TARGET:/data/mj/bin/
+scp $P -r ~/qnx-ws/mujoco/test ~/qnx-ws/mujoco/model $TARGET:/data/mj/
+</code></pre>
+<p>On the target, run every test binary from the <code>test/</code> folder:</p>
+<pre><code language="language-sh" class="language-sh">export LD_LIBRARY_PATH=/data/mj/lib:/data/mj/lib/mujoco_plugin
+export MUJOCO_PLUGIN_DIR=/data/mj/lib/mujoco_plugin
+cd /data/mj/test
+for t in /data/mj/bin/*_test; do $t &gt; /data/mj/$(basename $t).log 2&gt;&amp;1 || echo &#34;FAIL $t&#34;; done
+grep -h &#34;^\[  PASSED  \]&#34; /data/mj/*.log | awk &#39;{s+=$4} END {print s &#34; passed&#34;}&#39;
+</code></pre>
+<p>Expected: no <code>FAIL</code> lines and <strong>4779 passed</strong> (2 tests are skipped upstream on every platform).</p>
+<p>Negative : <code>package_uri_test</code> expects its plugin in <code>MUJOCO_PLUGIN_DIR=/data/mj/lib</code> (this mirrors MuJoCo&#39;s own CTest setup). Two tests allocate more than 2 GB, so give the QEMU VM 4 GB or more.</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="A libc pitfall: strtod" duration="5">
+        <p>The first test run on QNX failed 6 XML round-trip tests by one unit in the last place. The cause: <strong>QNX 8.0&#39;s </strong></p>
+<p><strong><code>strtod</code></strong></p>
+<p><strong>/</strong></p>
+<p><strong><code>strtof</code></strong></p>
+<p><strong> are not correctly rounded.</strong></p>
+<p>Try it on your target:</p>
+<pre><code language="language-c" class="language-c">#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+int main(void) { printf(&#34;%.9g\n&#34;, strtof(&#34;2.1&#34;, NULL)); }   /* prints 2.10000014, not 2.0999999 */
+</code></pre>
+<p>Print 200,000 random doubles with <code>%.17g</code> and parse them back: on QNX 8.0 <strong>51% come back different</strong>, and 34% of floats with <code>%.9g</code>. On Linux it is 0%. Every model that is saved and re-loaded drifts.</p>
+<p>The port adds <code>engine_qnx_strtod.cc</code>, a QNX-only <code>strtod</code>/<code>strtof</code> built on the correctly rounded <a href="https://github.com/fastfloat/fast_float" target="_blank">fast_float</a> parser. It is exported from <code>libmujoco.so</code>, so it also covers C++ streams inside MuJoCo. After the fix: <strong>0 of 200,000</strong> differ.</p>
+<p>Positive : If you port other software that saves and re-loads floating-point text (configs, models, logs), check for the same problem.</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Build duckrt: body and brain" duration="10">
+        <p><code>duckrt</code> uses the open-source Open Duck Mini v2 robot model and its walking policy. The policy (a small MLP) is exported to plain C and matches the ONNX original to 4.6e-6.</p>
+<pre><code language="language-bash" class="language-bash">cd ~/qnx-ws/mujoco-qnx/demo/duckrt
+qcc -Vgcc_ntox86_64 -O2 -o duckrt duckrt.c policy.c \
+    -I ~/qnx-ws/mujoco/include -L &lt;stage&gt;/x86_64/usr/local/lib -lmujoco -lm
+scp -P 2222 duckrt root@localhost:/data/duck/
+</code></pre>
+<h2 is-upgraded>The brain: a message-passing server</h2>
+<pre><code language="language-c" class="language-c">name_attach_t *att = name_attach(NULL, &#34;duckrt-brain&#34;, 0);
+for (;;) {
+    int rcvid = MsgReceive(att-&gt;chid, &amp;rq, sizeof rq, NULL);
+    if (rcvid == 0) continue;                        /* pulse */
+    brain_handle(&amp;rq, &amp;rp);                          /* run the policy */
+    MsgReply(rcvid, EOK, &amp;rp, sizeof rp);
+}
+</code></pre>
+<p>The client blocks in <code>MsgSend</code> until the reply arrives. The server runs at the <strong>client&#39;s priority</strong> (QNX priority inheritance), so a 60-priority body never waits behind a lower-priority brain.</p>
+<h2 is-upgraded>The body: released by a timer pulse</h2>
+<pre><code language="language-c" class="language-c">SIGEV_PULSE_INIT(&amp;ev, coid, prio, PULSE_TICK, 0);
+timer_create(CLOCK_MONOTONIC, &amp;ev, &amp;tid);
+/* absolute first expiry on the same grid we measure against */
+timer_settime(tid, TIMER_ABSTIME, &amp;it, NULL);
+for (;;) {
+    MsgReceivePulse(chid, &amp;p, sizeof p, NULL);       /* every 2 ms */
+    mj_step(m, d);                                   /* 500 Hz physics */
+    if (c % 10 == 0) MsgSend(brain, &amp;rq, sizeof rq, &amp;rp, sizeof rp);   /* 50 Hz brain */
+}
+</code></pre>
+<p>The body also calls <code>mlockall()</code> and runs with <code>SCHED_FIFO</code>. It logs each cycle into a pre-allocated buffer, so there is no I/O in the loop.</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Run it and measure" duration="5">
+        <pre><code language="language-sh" class="language-sh">cd /data/duck/xmls
+export LD_LIBRARY_PATH=/data/mj/lib
+/data/duck/duckrt brain -p 50 &amp;
+/data/duck/duckrt body -m scene_flat_terrain.xml -t 30 -p 60 -o /data/duck/run.csv
+</code></pre>
+<p>Output:</p>
+<pre><code language="language-json" class="language-json">{&#34;os&#34;:&#34;qnx&#34;,&#34;cycles&#34;:15000,&#34;deadline_misses&#34;:...,&#34;worst_wake_late_us&#34;:...,&#34;walked_m&#34;:2.79,&#34;fell&#34;:false}
+</code></pre>
+<p>The duck walks about 2.8 m in 30 s on QNX, the same as on Linux, so the port gives the same physics. Now start eight CPU hogs (<code>sh -c 'while :; do :; done' &</code>) and run again. The <code>results/</code> folder of the repo has the charts and the script (<code>bench.sh</code>) to reproduce the Linux comparison.</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Recap" duration="1">
+        <p>You built MuJoCo for QNX 8.0 on two architectures and verified it with 4,779 upstream tests. You found and fixed a libc rounding problem. You also ran a robot with QNX-native real-time primitives: timer pulses, <code>MsgSend</code> with priority inheritance, <code>SCHED_FIFO</code> and locked memory.</p>
+<p>Next ideas:</p>
+<ul>
+<li>Run on a Raspberry Pi 5 (aarch64le build) instead of QEMU, for real hardware timing</li>
+<li>Replace the duck with your own MJCF model, and the brain with an ONNX Runtime policy (also in <code>qnx-ports</code>)</li>
+<li>Use MuJoCo as a model-predictive controller inside a QNX control loop</li>
+</ul>
+
+
+      </google-codelab-step>
+    
+  </google-codelab>
+
+  <script src="https://storage.googleapis.com/claat-public/native-shim.js"></script>
+  <script src="https://storage.googleapis.com/claat-public/custom-elements.min.js"></script>
+  <script src="https://storage.googleapis.com/claat-public/prettify.js"></script>
+  <script src="https://storage.googleapis.com/claat-public/codelab-elements.js"></script>
+  <script src="//support.google.com/inapp/api.js"></script>
+
+</body>
+</html>

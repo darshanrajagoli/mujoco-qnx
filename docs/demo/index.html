@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MuJoCo on QNX 8.0 · Live replay</title>
+<meta name="description" content="Three robots, same physics, same walking policy, same laptop. At second two every CPU is flooded with busy work. Linux freezes. QNX keeps walking.">
+<meta property="og:title" content="Same code. Linux froze. QNX kept walking.">
+<meta property="og:description" content="MuJoCo 4.1.0 ported to QNX 8.0. A live replay of real runs under full CPU load.">
+<meta property="og:image" content="https://darshanrajagoli.github.io/mujoco-qnx/demo/og.png">
+<link rel="preload" href="fonts/PlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Plex;src:url(fonts/PlexSans.woff2) format('woff2');font-weight:100 700;font-display:swap}
+@font-face{font-family:PlexMono;src:url(fonts/PlexMono-Regular.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:PlexMono;src:url(fonts/PlexMono-SemiBold.woff2) format('woff2');font-weight:600;font-display:swap}
+:root{--bg:#000;--p1:#0b0b0c;--p2:#121214;--line:#1f1f23;--line2:#2c2c32;--fg:#f4f4f5;--sub:#a1a1aa;--mute:#6b6b74;--g:#76b900;--g2:#9fd82a;--r:#ff4d4f;--mono:PlexMono,ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box;margin:0}
+html{background:var(--bg)}
+body{color:var(--fg);font:400 16px/1.6 Plex,system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+ background:radial-gradient(1100px 520px at 50% -140px,rgba(118,185,0,.13),transparent 70%),
+ linear-gradient(var(--bg),var(--bg));min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;
+ background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);
+ background-size:64px 64px;mask-image:linear-gradient(#000,transparent 75%);-webkit-mask-image:linear-gradient(#000,transparent 75%)}
+.wrap{position:relative;max-width:1240px;margin:0 auto;padding:0 28px}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px;border-bottom:1px solid var(--line)}
+.mark{display:flex;align-items:center;gap:10px;font:600 14px var(--mono);letter-spacing:.02em;text-decoration:none;color:var(--fg)}
+.mark i{width:10px;height:10px;background:var(--g);box-shadow:0 0 14px var(--g)}
+nav .nl{display:flex;gap:26px}
+nav .nl a{font:500 13px var(--mono);color:var(--sub);text-decoration:none;letter-spacing:.04em}
+nav .nl a:hover{color:var(--fg)}
+.lbl{font:600 11.5px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--sub)}
+.lbl.g{color:var(--g)}
+header{padding:72px 0 40px}
+h1{font-weight:600;font-size:clamp(36px,5.6vw,72px);line-height:1.02;letter-spacing:-.035em;margin:18px 0 22px;max-width:1000px}
+h1 em{font-style:normal;color:var(--g)} h1 s{text-decoration:none;color:var(--r)}
+.lede{font-size:19px;color:var(--sub);max-width:720px;font-weight:300}
+.lede b{color:var(--fg);font-weight:500}
+/* player */
+.player{border:1px solid var(--line);background:linear-gradient(180deg,var(--p1),#060607);border-radius:16px;padding:18px;box-shadow:0 40px 120px -40px rgba(118,185,0,.18)}
+.ctl{display:flex;align-items:center;gap:16px;padding:4px 4px 16px}
+.btn{display:inline-flex;align-items:center;gap:9px;height:40px;padding:0 18px;border-radius:9px;border:0;cursor:pointer;font:600 14px Plex,sans-serif;background:var(--g);color:#000;transition:filter .15s}
+.btn:hover{filter:brightness(1.1)} .btn svg{width:13px;height:13px}
+.btn.q{background:transparent;color:var(--fg);border:1px solid var(--line2)}
+.btn.q:hover{border-color:var(--sub)}
+.time{font:600 14px var(--mono);font-variant-numeric:tabular-nums;color:var(--fg);margin-left:6px}
+.time span{color:var(--mute)}
+.load{margin-left:auto;display:flex;align-items:center;gap:10px;font:600 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);border:1px solid var(--line2);padding:8px 12px;border-radius:8px;transition:all .25s}
+.load i{width:7px;height:7px;border-radius:50%;background:var(--mute)}
+.load.on{color:#fff;border-color:rgba(255,77,79,.55);background:rgba(255,77,79,.10)}
+.load.on i{background:var(--r);box-shadow:0 0 10px var(--r);animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.track{position:relative;height:28px;margin:0 4px 16px;cursor:pointer}
+.track .rail{position:absolute;left:0;right:0;top:12px;height:4px;border-radius:2px;background:var(--line2);overflow:hidden}
+.track .rail i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,var(--g),var(--g2))}
+.track .hog{position:absolute;left:10%;right:0;top:12px;height:4px;background:repeating-linear-gradient(135deg,rgba(255,77,79,.35) 0 4px,transparent 4px 8px);border-radius:2px}
+.track .tick{position:absolute;left:10%;top:4px;width:1px;height:20px;background:var(--r)}
+.track .tl{position:absolute;left:calc(10% + 8px);top:-2px;font:600 10.5px var(--mono);letter-spacing:.12em;color:var(--r)}
+.track .knob{position:absolute;top:7px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.12)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.pane{position:relative;border-radius:11px;overflow:hidden;background:#050505;border:1px solid var(--line);transition:border-color .25s,box-shadow .25s}
+.pane video{display:block;width:100%;aspect-ratio:480/640;object-fit:cover;object-position:50% 60%;transition:filter .3s}
+.pane:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.75) 0,transparent 26%,transparent 62%,rgba(0,0,0,.85) 100%)}
+.cap,.read,.stamp,.meter{z-index:2}
+.cap{position:absolute;left:18px;top:16px;right:18px}
+.cap b{display:flex;align-items:center;gap:8px;font-weight:600;font-size:21px;letter-spacing:-.01em}
+.cap b i{width:8px;height:8px;border-radius:2px}
+.cap span{display:block;margin-top:3px;font:500 10.5px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--sub)}
+.read{position:absolute;left:18px;right:18px;bottom:22px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.read div{font:600 10.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.read b{display:block;margin-top:2px;font:600 26px var(--mono);letter-spacing:-.02em;color:var(--fg);font-variant-numeric:tabular-nums;text-transform:none}
+.read b small{font-size:14px;color:var(--sub);margin-left:3px}
+.meter{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.06)}
+.meter i{position:absolute;inset:0;transform-origin:left;transform:scaleX(0)}
+.stamp{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%) scale(.9);font:600 30px var(--mono);letter-spacing:.24em;color:#fff;background:var(--r);padding:8px 16px 8px 22px;border-radius:4px;opacity:0;transition:opacity .2s,transform .2s;box-shadow:0 10px 40px rgba(255,77,79,.45)}
+.pane.frozen{border-color:rgba(255,77,79,.8);box-shadow:0 0 0 1px rgba(255,77,79,.6),0 0 60px -10px rgba(255,77,79,.5)}
+.pane.frozen video{filter:grayscale(1) brightness(.55) contrast(1.1)}
+.pane.frozen .stamp{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.fine{font-size:13.5px;color:var(--mute);margin:16px 4px 2px;line-height:1.55}
+/* sections */
+section{padding:96px 0 0}
+h2{font-weight:600;font-size:clamp(26px,3.2vw,38px);letter-spacing:-.025em;line-height:1.1;margin:14px 0 30px;max-width:780px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--p1)}
+.stat{padding:28px 28px 26px;border-right:1px solid var(--line)}
+.stat:last-child{border:0}
+.stat .v{font:600 clamp(38px,4.6vw,56px)/1 Plex,sans-serif;letter-spacing:-.04em;margin:14px 0 10px;font-variant-numeric:tabular-nums}
+.stat p{color:var(--sub);font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card{background:var(--p1);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card h3{font-size:18px;font-weight:600;letter-spacing:-.01em;margin:12px 0 8px}
+.card p{color:var(--sub);font-size:15px}
+.tbl{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--p1)}
+table{width:100%;border-collapse:collapse}
+th{font:600 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);text-align:left;padding:16px 22px;border-bottom:1px solid var(--line);font-weight:600}
+td{padding:18px 22px;border-bottom:1px solid var(--line);font-size:16px}
+tr:last-child td{border:0}
+td.n{font:600 17px var(--mono);font-variant-numeric:tabular-nums;text-align:right}
+th.n{text-align:right}
+tr.q td{background:linear-gradient(90deg,rgba(118,185,0,.08),transparent)}
+.r{color:var(--r)} .g{color:var(--g)}
+.code{background:#060607;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.code .bar{display:flex;gap:7px;padding:13px 16px;border-bottom:1px solid var(--line)}
+.code .bar i{width:10px;height:10px;border-radius:50%;background:var(--line2)}
+pre{padding:20px 22px;font:14.5px/1.75 var(--mono);color:var(--sub);overflow:auto}
+pre b{color:var(--fg);font-weight:400} pre em{color:var(--g);font-style:normal}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.two p{color:var(--sub);font-size:16px;margin-bottom:12px}
+.cta{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.cta a{display:block;padding:20px 22px;border:1px solid var(--line);border-radius:14px;background:var(--p1);text-decoration:none;color:var(--fg);transition:border-color .2s,transform .2s}
+.cta a:hover{border-color:var(--g);transform:translateY(-2px)}
+.cta b{display:block;font-weight:600;font-size:16px;margin-top:10px}
+.cta span{color:var(--sub);font-size:14px}
+footer{margin-top:96px;padding:28px 0 40px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font:500 12px var(--mono);color:var(--mute);letter-spacing:.04em}
+footer a{color:var(--sub)}
+@media(max-width:900px){html,body{overflow-x:hidden}.wrap{padding:0 18px}header{padding:44px 0 28px}.lede{font-size:17px}.player{padding:12px;border-radius:14px}.grid{grid-template-columns:repeat(3,1fr)!important;gap:6px}.pane{border-radius:8px}.pane video{aspect-ratio:480/820;object-position:50% 55%}.cap{left:8px;top:8px;right:6px}.cap b{font-size:13px;gap:5px}.cap b i{width:6px;height:6px}.cap span{display:none}.read{left:8px;right:6px;bottom:10px;grid-template-columns:1fr;gap:4px}.read div{font-size:8.5px;letter-spacing:.1em}.read b{font-size:16px}.read b small{font-size:10px}.tbl{overflow-x:auto}th,td{padding:12px 10px;font-size:14px}td.n{font-size:14px;white-space:nowrap}.cap b .full{display:none}.cap b .short{display:inline!important}.stamp{font-size:11px;letter-spacing:.14em;padding:4px 7px 4px 9px}.track{margin:0 2px 14px}section{padding-top:72px}.ctl{gap:10px}.cols,.stats,.cta,.two{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--line)}nav .nl{display:none}.load{margin-left:0}.ctl{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="mark" href="https://github.com/darshanrajagoli/mujoco-qnx"><i></i>mujoco-qnx</a>
+  <div class="nl"><a href="#why">Why</a><a href="#numbers">Numbers</a><a href="#verify">Verify</a><a href="../codelab/">Codelab</a><a href="https://github.com/darshanrajagoli/mujoco-qnx">GitHub ↗</a></div>
+</nav>
+
+<header>
+  <div class="lbl g">MuJoCo 4.1.0 · QNX 8.0 · live replay</div>
+  <h1>Same code. Linux <s>froze</s>.<br>QNX kept <em>walking</em>.</h1>
+  <p class="lede">Three robots: <b>same physics, same walking policy, same laptop.</b> At second two, every CPU is flooded with real-time busy work. This is what each operating system does with the robot's brain.</p>
+</header>
+
+<div class="player">
+  <div class="ctl">
+    <button class="btn" id="play"></button>
+    <button class="btn q" id="restart">Restart</button>
+    <span class="time" id="clock"></span>
+    <span class="load" id="load"><i></i><span>CPU load off</span></span>
+  </div>
+  <div class="track" id="track"><div class="rail"><i id="fill"></i></div><div class="hog"></div><div class="tick"></div><div class="tl">CPU LOAD · 2 S</div><div class="knob" id="knob"></div></div>
+  <div class="grid" id="grid"></div>
+  <p class="fine">Real 20 s runs on QEMU/KVM, replayed from logged robot poses. Nothing is re-simulated. "Stalled" is the time since that robot last moved. The Linux brain stayed blocked until the CPU load ended.</p>
+</div>
+
+<section id="why">
+  <div class="lbl">Why it happens</div>
+  <h2>Priority inversion: the bug that nearly lost Mars Pathfinder.</h2>
+  <div class="cols">
+    <div class="card"><div class="lbl g">01 · The body</div><h3>Physics at 500 Hz</h3><p>Runs MuJoCo at high priority. Fifty times a second it asks a separate brain process for the next action, then waits for the answer.</p></div>
+    <div class="card"><div class="lbl r">02 · Linux</div><h3>The brain starves</h3><p>The brain runs at normal priority. The busy work outranks it, so the body waits on a brain that never gets the CPU.</p></div>
+    <div class="card"><div class="lbl g">03 · QNX</div><h3>Priority travels with the message</h3><p>A Neutrino message carries the sender's priority. The brain runs at the body's priority, only while it serves the body. No tuning.</p></div>
+  </div>
+</section>
+
+<section id="numbers">
+  <div class="lbl">Medians of 4 runs × 20 s</div>
+  <h2>QNX needed no tuning, and still beat hand-tuned Linux.</h2>
+  <div class="stats">
+    <div class="stat"><div class="lbl">Default Linux, worst stall</div><div class="v r">22.0 s</div><p>Longer than the 20 s run: the brain only ran again once the load ended.</p></div>
+    <div class="stat"><div class="lbl">QNX, worst stall</div><div class="v g">6.4 ms</div><p>5× smaller than Linux with the brain raised to priority 70 by hand.</p></div>
+    <div class="stat"><div class="lbl">Upstream tests on QNX</div><div class="v">4,779</div><p>MuJoCo's own test suite: 4,779 passed, 0 failed, 2 skipped.</p></div>
+  </div>
+  <div class="tbl" style="margin-top:12px">
+  <table>
+  <tr><th>Condition</th><th class="n">Walked</th><th class="n">Missed deadlines / 10,000</th><th class="n">Worst stall</th></tr>
+  <tr><td>Linux, default</td><td class="n r">0.12 m</td><td class="n r">9,064</td><td class="n r">21,978 ms</td></tr>
+  <tr><td>Linux, brain raised to prio 70 by hand</td><td class="n">1.83 m</td><td class="n">182</td><td class="n">34.5 ms</td></tr>
+  <tr class="q"><td><b>QNX 8.0, default</b></td><td class="n g">1.84 m</td><td class="n g">51</td><td class="n g">6.4 ms</td></tr>
+  </table>
+  </div>
+  <p class="fine">Linux is the stock WSL2 kernel, not PREEMPT_RT, and every run is in a nested VM, so read the tuned-Linux vs QNX gap as indicative. The default-Linux freeze is not subtle.</p>
+</section>
+
+<section id="verify">
+  <div class="two">
+    <div>
+      <div class="lbl">Don't trust us. Check.</div>
+      <h2>Every number, reproduced in 10 seconds.</h2>
+      <p>One standard-library script recomputes the medians from the raw run logs, sums the upstream test results captured on QNX, and checks the strtod round-trip data. It exits non-zero on any mismatch.</p>
+      <p>On the way we found that QNX 8.0's <code style="font-family:var(--mono);color:var(--fg)">strtod</code> rounded 102,248 of 200,000 random doubles wrong. The port ships a fix and the test that proves it.</p>
+    </div>
+    <div class="code"><div class="bar"><i></i><i></i><i></i></div>
+<pre><em>$</em> <b>git clone https://github.com/darshanrajagoli/mujoco-qnx</b>
+<em>$</em> <b>cd mujoco-qnx && python3 results/verify.py</b>
+1. Priority inversion: medians of 4 runs x 20 s
+  [ok] Linux worst stall (s): 22.0
+  [ok] QNX worst stall (ms): 6.4
+2. Upstream MuJoCo tests on QNX 8.0
+  [ok] tests passed: 4779
+3. QNX libc strtod round-trip
+  [ok] 102,248 wrong doubles reported: True
+<em>All numbers match the README.</em></pre></div>
+  </div>
+</section>
+
+<section>
+  <div class="lbl">Open source</div>
+  <h2>Built to be upstreamed.</h2>
+  <div class="cta">
+    <a href="https://github.com/darshanrajagoli/mujoco-qnx"><div class="lbl g">Source</div><b>mujoco-qnx ↗</b><span>Port, demo, raw logs</span></a>
+    <a href="../codelab/"><div class="lbl g">Tutorial</div><b>Codelab ↗</b><span>Build and run it yourself</span></a>
+    <a href="https://github.com/qnx-ports/build-files/pull/376"><div class="lbl g">Upstream</div><b>qnx-ports #376 ↗</b><span>MuJoCo build files</span></a>
+    <a href="https://github.com/qnx/codelabs/pull/128"><div class="lbl g">Upstream</div><b>qnx/codelabs #128 ↗</b><span>The codelab, proposed</span></a>
+  </div>
+</section>
+
+<footer><span>MuJoCo 4.1.0 on QNX 8.0 · QNX Global Hackathon 2026</span><span>Apache-2.0 · <a href="https://github.com/darshanrajagoli/mujoco-qnx">github.com/darshanrajagoli/mujoco-qnx</a></span></footer>
+</div>
+
+<script src="vdata.js"></script>
+<script>
+const RUNS=[
+ {id:'linux',title:'Linux',sub:'default · brain prio 10 · unix socket',col:'var(--r)',stamp:1},
+ {id:'linux_fix',title:'<span class="full">Linux, hand-tuned</span><span class="short" style="display:none">Tuned Linux</span>',sub:'brain raised to prio 70 by hand',col:'#a1a1aa'},
+ {id:'qnx',title:'QNX 8.0',sub:'default · brain prio 10 · MsgSend',col:'var(--g)'}];
+const DUR=20,$=id=>document.getElementById(id),grid=$('grid');
+const PLAY='<svg viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>Play',PAUSE='<svg viewBox="0 0 12 12"><path d="M2 1h3v10H2zM7 1h3v10H7z" fill="currentColor"/></svg>Pause';
+const P=RUNS.map(r=>{
+  const d=document.createElement('div');d.className='pane';
+  d.innerHTML=`<video src="${r.id}.mp4" poster="${r.id}.jpg" muted playsinline preload="metadata"></video><div class="cap"><b><i style="background:${r.col}"></i>${r.title}</b><span>${r.sub}</span></div><div class="read"><div>Walked<b class="w"></b></div><div>Stalled<b class="s"></b></div></div><div class="meter"><i style="background:${r.col}"></i></div>${r.stamp?'<div class="stamp">FROZEN</div>':''}`;
+  grid.appendChild(d);
+  return {r,d,v:d.querySelector('video'),w:d.querySelector('.w'),s:d.querySelector('.s'),m:d.querySelector('.meter i'),D:VD[r.id]};
+});
+let t=0,playing=false,last=0;
+function draw(){
+  $('clock').innerHTML=`${t.toFixed(1).padStart(4,'0')}<span> / 20.0 s</span>`;
+  $('fill').style.width=$('knob').style.left=(t/DUR*100)+'%';
+  const on=t>=2;$('load').classList.toggle('on',on);$('load').lastChild.textContent=on?'Every core busy':'CPU load off';
+  for(const p of P){
+    const i=Math.min(p.D.x.length-1,Math.floor(t*p.D.hz)),st=p.D.stall[i],x=Math.max(0,p.D.x[i]);
+    p.w.innerHTML=`${x.toFixed(2)}<small>m</small>`;
+    p.s.innerHTML=`${st.toFixed(1)}<small>s</small>`;p.s.style.color=st>.2?'var(--r)':'';
+    p.m.style.transform=`scaleX(${(x/1.85).toFixed(4)})`;
+    if(p.r.stamp)p.d.classList.toggle('frozen',st>.6);
+  }
+}
+function seekAll(){for(const p of P)p.v.currentTime=Math.min(t,(p.v.duration||DUR)-.01)}
+function loop(now){
+  if(!playing)return;
+  t=Math.min(DUR,t+(now-last)/1000);last=now;
+  for(const p of P)if(Math.abs(p.v.currentTime-t)>.15&&t<DUR)p.v.currentTime=t;
+  draw();
+  if(t>=DUR){pause();return}
+  requestAnimationFrame(loop);
+}
+function play(){if(t>=DUR){t=0;seekAll()}playing=true;$('play').innerHTML=PAUSE;for(const p of P)p.v.play().catch(()=>{});last=performance.now();requestAnimationFrame(loop)}
+function pause(){playing=false;$('play').innerHTML=PLAY;for(const p of P)p.v.pause()}
+$('play').innerHTML=PLAY;
+$('play').onclick=()=>playing?pause():play();
+$('restart').onclick=()=>{t=0;seekAll();draw();if(!playing)play()};
+$('track').onclick=e=>{const b=e.currentTarget.getBoundingClientRect();t=DUR*Math.max(0,Math.min(1,(e.clientX-b.left)/b.width));seekAll();draw()};
+{const m=location.hash.match(/t=([\d.]+)/);if(m){t=Math.min(DUR,+m[1]);seekAll()}}
+draw();
+// Plays only on request. Pauses when the player leaves the screen or the tab is hidden: nothing runs in the background.
+new IntersectionObserver(es=>{if(!es[0].isIntersecting&&playing)pause()},{threshold:0}).observe(grid);
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)pause()});
+</script>
+</body>
+</html>
