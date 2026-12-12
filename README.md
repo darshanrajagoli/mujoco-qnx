@@ -86,7 +86,7 @@ Three priorities, the textbook setup:
 |---|---|---|---|
 | body | SCHED_FIFO 60 | SCHED_FIFO 60 | priority 60 |
 | brain | SCHED_FIFO 10 | **SCHED_FIFO 70** | priority 10 |
-| CPU hogs, one per CPU or more | SCHED_FIFO 30 | SCHED_FIFO 30 | priority 30 |
+| CPU hogs, more than CPUs (every core saturated) | SCHED_FIFO 30, 10 hogs on 8 CPUs | SCHED_FIFO 30, 10 hogs on 8 CPUs | priority 30, 6 hogs on 2 vCPUs |
 | body ↔ brain | UNIX socket (closest Linux analog) | UNIX socket | `MsgSend` / `MsgReply` |
 
 **Why the hogs are real-time.** They stand in for the other real-time work a robot runs at mid priority (perception, planning, logging to flash). If they ran as ordinary SCHED_OTHER tasks, nothing would starve on either OS and there would be nothing to measure. The setup is the textbook priority-inversion case: high (body) waits on low (brain) while medium (hogs) runs. The Linux kernel is the stock WSL2 6.18 kernel, not PREEMPT_RT. PREEMPT_RT bounds kernel latency but does not pass priority through a UNIX socket, so the inversion would remain. PI futexes exist on Linux, but they apply to locks, not to a request sent to another process.
@@ -103,7 +103,7 @@ Three conditions, 4 runs each, 20 s per run. Medians, with the range across runs
 
 On Linux, the body waits on a brain that the medium-priority hogs never let run. This is the Mars Pathfinder bug. On QNX, the kernel runs the server **at the priority of the client that sent the message**, so the brain effectively runs at 60 and the hogs can't block it. No code changes are needed: it is how QNX message passing works.
 
-### Plain latency, honest numbers
+### Plain latency (no inversion): QNX is not faster here, nested-VM jitter dominates
 
 The same loop without inversion, 5 runs × 30 s (15,000 cycles) each. Median over runs:
 
