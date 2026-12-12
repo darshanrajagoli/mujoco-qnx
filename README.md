@@ -26,7 +26,7 @@ Upstream: https://github.com/google-deepmind/mujoco, tag `4.1.0` · License: Apa
 
 <!-- VIDEO: YouTube link goes here -->
 
-**Contents:** [Verify in 10 s](#verify-every-number-in-10-seconds) · [Why](#why-a-real-time-os-for-robot-physics) · [Demo](#the-demo-duckrt) · [Experiment](#priority-inversion-the-experiment) · [strtod bug](#bug-found-qnx-80-strtod-is-not-correctly-rounded) · [Build](#build) · [Tests](#run-the-tests-on-qnx) · [Run](#run-the-demo) · [For judges](#for-judges-criteria-and-evidence) · [Limitations](#known-limitations)
+**Contents:** [Verify in 10 s](#verify-every-number-in-10-seconds) · [Why](#why-a-real-time-os-for-robot-physics) · [Demo](#the-demo-duckrt) · [Experiment](#priority-inversion-the-experiment) · [strtod finding](#finding-qnx-80-strtod-is-not-correctly-rounded) · [Build](#build) · [Tests](#run-the-tests-on-qnx) · [Run](#run-the-demo) · [For judges](#for-judges-criteria-and-evidence) · [Limitations](#known-limitations)
 
 ### Repository map
 
@@ -118,7 +118,7 @@ QNX here runs inside KVM inside WSL2 (nested virtualization). Its timer jitter i
 
 ![worst-case latency](results/worst_latency.png)
 
-## Bug found: QNX 8.0 `strtod` is not correctly rounded
+## Finding: QNX 8.0 `strtod` is not correctly rounded
 
 MuJoCo's XML round-trip tests failed on QNX by 1 ULP. The cause is in libc:
 
@@ -128,10 +128,12 @@ printf("%.9g\n", strtof("2.1", NULL));   // QNX 8.0: 2.10000014   correct: 2.099
 
 | 200,000 random values, print then parse | QNX 8.0 libc | this port | Linux glibc |
 |---|---|---|---|
-| double, `%.17g` | **102,248 wrong (51%)** | 0 | 0 |
-| float, `%.9g` | **68,186 wrong (34%)** | 0 | 0 |
+| double, `%.17g` | **102,248 differ (51%)** | 0 | 0 |
+| float, `%.9g` | **68,186 differ (34%)** | 0 | 0 |
 
 Reproduce: [`results/strtod_roundtrip.c`](results/strtod_roundtrip.c), output in [`strtod_results.txt`](results/strtod_results.txt). The fix, [`engine_qnx_strtod.cc`](ports/mujoco/qnx-port.patch), is a QNX-only `strtod`/`strtof` built on [fast_float](https://github.com/fastfloat/fast_float) (correctly rounded, Apache-2.0/MIT). It is exported from `libmujoco.so` through a version script, so the C++ streams inside MuJoCo use it too. Any QNX program that saves and re-loads floating-point text is affected.
+
+**Independent check.** A second tool logs every string and the exact bits returned, and judges each case against a correctly rounded reference computed in Python, separately from either libc. QNX `printf` was right in all 400,000 cases. Every difference comes from parsing, by up to 4 ulp. Full write-up, raw QNX log and scripts: [`results/strtod_audit/REPORT.md`](results/strtod_audit/REPORT.md). Not yet confirmed by QNX; we are happy to be corrected.
 
 ![strtod round-trip](results/strtod_roundtrip.png)
 
@@ -188,7 +190,7 @@ for i in 1 2 3 4 5 6; do on -p 30 duckrt hog -p 30 -t 22 & done
 | Criterion | Where to look |
 |---|---|
 | Runs on QNX 8.0 | test logs in [`results/qnx-tests`](results/qnx-tests), video |
-| Technological implementation | 4,779/4,779 tests; two architectures; [`common.mk`](ports/mujoco/common.mk); libc bug root-caused and fixed |
+| Technological implementation | 4,779/4,779 tests; two architectures; [`common.mk`](ports/mujoco/common.mk); libc `strtod` rounding issue measured, independently checked and fixed |
 | Design / completeness | qnx-ports layout, codelab, reproducible benchmark script and raw CSVs |
 | Impact, and why real-time | priority-inversion experiment above: same code, Linux robot stops, QNX robot walks |
 | Innovation / QNX-specific tech | pulses, `MsgSend` priority inheritance, `name_attach`, `on -p`, `SCHED_FIFO`, `mlockall` |

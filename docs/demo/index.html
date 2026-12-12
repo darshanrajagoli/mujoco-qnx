@@ -175,7 +175,7 @@ footer a{color:var(--sub)}
       <div class="lbl">Don't trust us. Check.</div>
       <h2>Every number, reproduced in 10 seconds.</h2>
       <p>One standard-library script recomputes the medians from the raw run logs, sums the upstream test results captured on QNX, and checks the strtod round-trip data. It exits non-zero on any mismatch.</p>
-      <p>On the way we found that QNX 8.0's <code style="font-family:var(--mono);color:var(--fg)">strtod</code> rounded 102,248 of 200,000 random doubles wrong. The port ships a fix and the test that proves it.</p>
+      <p>On the way we found that QNX 8.0's <code style="font-family:var(--mono);color:var(--fg)">strtod</code> parsed 102,248 of 200,000 printed doubles to a different value than correct rounding gives. The port ships a fix, the test that proves it, and an <a href="https://github.com/darshanrajagoli/mujoco-qnx/blob/main/results/strtod_audit/REPORT.md" style="color:var(--g)">independent check</a>.</p>
     </div>
     <div class="code"><div class="bar"><i></i><i></i><i></i></div>
 <pre><em>$</em> <b>git clone https://github.com/darshanrajagoli/mujoco-qnx</b>
