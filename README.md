@@ -24,7 +24,7 @@ This repo is, as far as we know, the first public port of [MuJoCo](https://githu
 
 Upstream: https://github.com/google-deepmind/mujoco, tag `4.1.0` · License: Apache-2.0 (this repo and MuJoCo)
 
-<!-- VIDEO: YouTube link goes here -->
+**Video (2 min):** https://youtu.be/Exk5ghMIYO8
 
 **Contents:** [Verify in 10 s](#verify-every-number-in-10-seconds) · [Why](#why-a-real-time-os-for-robot-physics) · [Demo](#the-demo-duckrt) · [Experiment](#priority-inversion-the-experiment) · [strtod finding](#finding-qnx-80-strtod-is-not-correctly-rounded) · [Build](#build) · [Tests](#run-the-tests-on-qnx) · [Run](#run-the-demo) · [For judges](#for-judges-criteria-and-evidence) · [Limitations](#known-limitations)
 
